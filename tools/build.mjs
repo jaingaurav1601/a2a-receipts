@@ -1,5 +1,5 @@
 // Builds dist/<site>/ for the five origins. No network, no model.
-//   node tools/build.mjs [--env prod|local]
+//   node tools/build.mjs [--env prod|next|local]
 // Peers: manifest, network (HOCON as JSON), self-contained coded-tool bundle with SRI,
 // a signed attestation, _headers. The desk adds the app, verifier and workbench.
 import fs from "node:fs";

@@ -16,7 +16,7 @@
     }
   ],
   "llm_router": {
-    "base_url": "https://a2a-receipts-desk.netlify.app/rules/v1",
+    "base_url": "https://main-next--a2a-receipts-desk.netlify.app/rules/v1",
     "mock": false,
     "publisher_funded": true,
     "byok_router": "https://openrouter.ai/api/v1"

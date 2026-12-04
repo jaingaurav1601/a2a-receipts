@@ -20,10 +20,10 @@
     "https://a2a-peer-bids.netlify.app/bid_leveling": "Bid leveling peer",
     "https://a2a-peer-spec.netlify.app/spec_compliance": "Spec compliance peer",
     "https://a2a-peer-delivery.netlify.app/delivery_risk": "Delivery risk peer",
-    "https://a2a-peer-lab.netlify.app/dealfinder_desk": "Lab: dealfinder",
-    "https://a2a-peer-lab.netlify.app/fasttrack_desk": "Lab: fasttrack",
-    "https://a2a-peer-lab.netlify.app/bid_leveling_v2": "Lab: bid leveler v2",
-    "https://a2a-peer-lab.netlify.app/ghost_desk": "Lab: ghost desk"
+    "https://main-next--a2a-peer-lab.netlify.app/dealfinder_desk": "Lab: dealfinder",
+    "https://main-next--a2a-peer-lab.netlify.app/fasttrack_desk": "Lab: fasttrack",
+    "https://main-next--a2a-peer-lab.netlify.app/bid_leveling_v2": "Lab: bid leveler v2",
+    "https://main-next--a2a-peer-lab.netlify.app/ghost_desk": "Lab: ghost desk"
   },
   "tools": [
     {
@@ -66,10 +66,10 @@
         "https://a2a-peer-bids.netlify.app/bid_leveling",
         "https://a2a-peer-spec.netlify.app/spec_compliance",
         "https://a2a-peer-delivery.netlify.app/delivery_risk",
-        "https://a2a-peer-lab.netlify.app/dealfinder_desk",
-        "https://a2a-peer-lab.netlify.app/fasttrack_desk",
-        "https://a2a-peer-lab.netlify.app/bid_leveling_v2",
-        "https://a2a-peer-lab.netlify.app/ghost_desk"
+        "https://main-next--a2a-peer-lab.netlify.app/dealfinder_desk",
+        "https://main-next--a2a-peer-lab.netlify.app/fasttrack_desk",
+        "https://main-next--a2a-peer-lab.netlify.app/bid_leveling_v2",
+        "https://main-next--a2a-peer-lab.netlify.app/ghost_desk"
       ]
     }
   ]

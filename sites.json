@@ -14,5 +14,13 @@
     "delivery": "http://localhost:9103",
     "lab": "http://localhost:9104",
     "check": "http://localhost:9105"
+  },
+  "next": {
+    "desk": "https://main-next--a2a-receipts-desk.netlify.app",
+    "bids": "https://a2a-peer-bids.netlify.app",
+    "spec": "https://a2a-peer-spec.netlify.app",
+    "delivery": "https://a2a-peer-delivery.netlify.app",
+    "lab": "https://main-next--a2a-peer-lab.netlify.app",
+    "check": "https://jaingaurav1601.github.io/a2a-receipts"
   }
 }
