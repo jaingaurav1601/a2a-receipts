@@ -2,7 +2,11 @@
 
 Receipts for the open agentic web. A trust layer that runs in the browser runtime of the [agentic web profile](https://github.com/cognizant-ai-labs/agentic-web): a visitor's policy is checked before any peer agent site is called, and every call returns an Ed25519-signed receipt of who authorised what.
 
-Built for the [Open Agentic Web Challenge](https://cognizant-agenticweb.devpost.com/). MIT licensed.
+Built for the [Open Agentic Web Challenge](https://cognizant-agenticweb.devpost.com/).
+
+## License
+
+MIT, Copyright (c) 2026 Gaurav Jain. See [LICENSE](LICENSE). `vendor/agentify-website` and the `runtime/` folders in `dist/` are the reference runtime from the agentic-web repo, Apache-2.0, with its `LICENSE.txt` kept intact beside it. That code remains under its own licence.
 
 ## What is in it
 
