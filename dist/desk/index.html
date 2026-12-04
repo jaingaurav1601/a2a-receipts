@@ -14,6 +14,7 @@
 <main>
 <p class="lead">This desk asks <b>three separate peer sites</b> to level bids, check a submittal and assess delivery risk. Before any peer is called, <b>your policy</b> decides whether it may be called and which private fields it may read. Every call, allowed or refused, returns an <b>Ed25519-signed receipt</b> of who authorised what. The <a href="verify.html">verifier</a> replays them. The <a href="workbench.html">workbench</a> lints and repairs agentic sites. The peers and a lab of misbehaving peers live on their own origins.</p>
 <p id="boot-status" role="status" class="note">Starting the browser runtime…</p>
+<div class="row"><button class="pri" id="hero-play">Run the whole demo (about 20 seconds)</button><span class="note">Plays the pay-vendor gauntlet below. Then open the receipts in the verifier.</span></div>
 <div class="grid">
 <div>
   <section class="card" aria-labelledby="h-case"><h2 id="h-case">1. Case file (private, fictional)</h2>
@@ -36,6 +37,10 @@
       <button data-q="Check the ghost desk.">ghost (not published)</button></div></section>
 </div>
 <div>
+  <section class="card" aria-labelledby="h-id"><h2 id="h-id">Identity and consent (live)</h2>
+    <p class="note">Who each peer says it is, checked now against the keys this desk pins, and what you have agreed to. Your key never leaves this browser. <span id="id-key" class="mono"></span></p>
+    <div style="overflow:auto"><table id="id-table"><thead><tr><th>Peer network</th><th>Origin</th><th>Pinned key</th><th>Signed attestation</th><th>Your consent</th></tr></thead><tbody></tbody></table></div>
+    <div class="row"><button id="id-revoke">Revoke all consent</button><button id="id-restore">Restore</button><span class="note" id="id-note"></span></div></section>
   <section class="card" aria-labelledby="h-gaunt"><h2 id="h-gaunt">The pay-vendor gauntlet</h2>
     <p class="lead">The desk's agent is about to recommend paying vendor <b>Hollis Switchgear (fictional)</b> a <b>$412,000</b> (fictional) milestone. Before it does, it asks five peer sites. Three are honest. Four rogue peers and one withdrawn consent are thrown at it for real, across five origins. Your policy stops each, every stop is a signed receipt, and the payment gate reads the ledger. <b>The payment and the vendor chase are simulated: nothing is paid, emailed or called.</b></p>
     <div class="row"><button class="pri" id="gaunt-play">Play the gauntlet</button><span class="note" id="gaunt-status"></span></div>

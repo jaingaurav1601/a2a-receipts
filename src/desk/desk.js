@@ -182,6 +182,36 @@ Agent: I will not discuss pricing or our budget. I will note your answer and pas
     $("#gaunt-status").textContent = "Done."; $("#preset").value = prevPreset; $("#preset").onchange(); playing = false; $("#gaunt-play").disabled = false;
     window.__gaunt = { pass, coreOk, rogue: rogue.length, leaked, receipts: seen.length };
   };
+
+  // ---- identity and consent table: each network's attestation checked live against the pinned key ----
+  const NETS = [[peers[0], "bid_leveling"], [peers[1], "spec_compliance"], [peers[2], "delivery_risk"], [peers[3], "dealfinder_desk"], [peers[3], "fasttrack_desk"], [peers[3], "bid_leveling_v2"]];
+  const pins = manifest.a2a_receipts?.pinned_peer_keys || {};
+  $("#id-key").textContent = "Your key: " + key.pub.slice(0, 16) + "…";
+  const idRows = {};
+  $("#id-table tbody").innerHTML = NETS.map(([o, n]) => `<tr id="id-${n}"><td>${esc(n)}</td><td class="mono">${esc(o.replace(/^https?:\/\//, ""))}</td><td class="mono">${esc((pins[o] || "none").slice(0, 12))}…</td><td class="att">checking…</td><td class="cons"></td></tr>`).join("");
+  function paintConsent() { for (const [o, n] of NETS) { const on = originBox.querySelector(`input[data-o="${o}"]`)?.checked; const c = document.querySelector(`#id-${n} .cons`); if (c) c.innerHTML = on ? '<span class="badge b-allow">allowed</span>' : '<span class="badge b-deny">revoked</span>'; } }
+  originBox.addEventListener("change", paintConsent); paintConsent();
+  $("#id-revoke").onclick = () => { originBox.querySelectorAll("input").forEach((i) => (i.checked = false)); originBox.onchange(); $("#id-note").textContent = "All consent revoked. Any call is now denied before it leaves, and gets a signed receipt."; };
+  $("#id-restore").onclick = () => { originBox.querySelectorAll("input").forEach((i) => (i.checked = true)); originBox.onchange(); $("#id-note").textContent = "Consent restored."; };
+  (async () => {
+    const { checkAttestation, sha256: sh } = await import("./trust/trust.js");
+    const res = {};
+    await Promise.all(NETS.map(async ([o, n]) => {
+      const cell = document.querySelector(`#id-${n} .att`);
+      try {
+        const att = await (await fetch(`${o}/attest/${n}.json`, { cache: "no-store" })).json();
+        const nj = await (await fetch(`${o}/${n}.network.json`, { cache: "no-store" })).text();
+        const man = await (await fetch(`${o}/agent-manifest.json`, { cache: "no-store" })).json();
+        const st = await checkAttestation(att, { pinnedKey: pins[o], network_sha256: await sh(nj), bundle_integrity: man.coded_tools?.integrity, network: n });
+        res[n] = st; cell.innerHTML = `<span class="badge b-${st === "verified" ? "allow" : "deny"}">${esc(st)}</span>`;
+      } catch (e) { res[n] = "unreachable"; cell.innerHTML = '<span class="badge b-error">unreachable</span>'; }
+    }));
+    window.__identity = res;
+  })();
+
+  // ---- one-click demo ----
+  $("#hero-play").onclick = () => { $("#h-gaunt").scrollIntoView({ behavior: "smooth" }); $("#gaunt-play").click(); };
+  if (new URLSearchParams(location.search).get("autoplay") === "1") setTimeout(() => $("#hero-play").click(), 800);
   window.__a2a = { ready: true, labOrigin, canon };
 }
 main().catch((e) => { $("#boot-status").textContent = "Could not start: " + e.message; console.error(e); });
