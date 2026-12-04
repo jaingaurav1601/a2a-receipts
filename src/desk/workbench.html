@@ -3,7 +3,7 @@
 <title>A2A Receipts workbench: lint and repair agentic sites</title><link rel="icon" href="favicon.svg"><link rel="stylesheet" href="style.css">
 <script type="module" src="workbench.js"></script></head>
 <body>
-<header class="top"><h1>A2A Receipts</h1><nav aria-label="Pages"><a href="./">Desk</a><a href="verify.html">Verifier</a><a href="workbench.html" aria-current="page">Workbench</a></nav><span class="note">Workbench</span></header>
+<header class="top"><h1>A2A Receipts</h1><nav aria-label="Pages"><a href="./">Desk</a><a href="verify.html">Verifier</a><a href="workbench.html" aria-current="page">Workbench</a><a href="{{CHECK}}/">Trust check + directory</a></nav><span class="note">Workbench</span></header>
 <main>
 <p class="lead">Check an agentic site against the published profile and fix what can be fixed. Point it at any site that publishes <code>agent-manifest.json</code> with CORS enabled. Fixes are applied to an in-memory copy, linted again, and offered as downloads. The desk lints clean here, and so does this page's own demo network.</p>
 <section class="card"><div class="row"><label for="url">Site URL</label><input id="url" size="48" placeholder="https://example.com/"><button class="pri" id="go">Lint</button></div>

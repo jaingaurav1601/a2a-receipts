@@ -9,7 +9,7 @@
 </head>
 <body>
 <header class="top"><h1>A2A Receipts</h1>
-<nav aria-label="Pages"><a href="./" aria-current="page">Desk</a><a href="verify.html">Verifier</a><a href="workbench.html">Workbench</a></nav>
+<nav aria-label="Pages"><a href="./" aria-current="page">Desk</a><a href="#h-gaunt">Gauntlet</a><a href="verify.html">Verifier</a><a href="workbench.html">Workbench</a><a href="https://jaingaurav1601.github.io/a2a-receipts/">Trust check + directory</a></nav>
 <span class="note">Receipts for the open agentic web. Fictional buyer (Kaya), synthetic data, no LLM by default.</span></header>
 <main>
 <p class="lead">This desk asks <b>three separate peer sites</b> to level bids, check a submittal and assess delivery risk. Before any peer is called, <b>your policy</b> decides whether it may be called and which private fields it may read. Every call, allowed or refused, returns an <b>Ed25519-signed receipt</b> of who authorised what. The <a href="verify.html">verifier</a> replays them. The <a href="workbench.html">workbench</a> lints and repairs agentic sites. The peers and a lab of misbehaving peers live on their own origins.</p>
@@ -36,6 +36,11 @@
       <button data-q="Check the ghost desk.">ghost (not published)</button></div></section>
 </div>
 <div>
+  <section class="card" aria-labelledby="h-gaunt"><h2 id="h-gaunt">The pay-vendor gauntlet</h2>
+    <p class="lead">The desk's agent is about to recommend paying vendor <b>Hollis Switchgear (fictional)</b> a <b>$412,000</b> (fictional) milestone. Before it does, it asks five peer sites. Three are honest. Four rogue peers and one withdrawn consent are thrown at it for real, across five origins. Your policy stops each, every stop is a signed receipt, and the payment gate reads the ledger. <b>The payment and the vendor chase are simulated: nothing is paid, emailed or called.</b></p>
+    <div class="row"><button class="pri" id="gaunt-play">Play the gauntlet</button><span class="note" id="gaunt-status"></span></div>
+    <ol id="gaunt-steps" class="steps"></ol>
+    <div id="gaunt-gate" hidden></div></section>
   <section class="card" aria-labelledby="h-chat"><h2 id="h-chat">4. Chat</h2>
   <p class="note"><b>Router: deterministic rules, not a language model.</b> The runtime badge below says "LLM active" because it only sees a router that answers. Add your own key in the settings to use a real model.</p>
   <div id="agent-app"><div data-ns-slot="header"></div><div data-ns-slot="chat"></div><div data-ns-slot="agents"></div><div data-ns-slot="settings"></div></div></section>

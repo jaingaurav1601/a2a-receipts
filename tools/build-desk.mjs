@@ -28,7 +28,7 @@ export async function buildDesk(c) {
   copyRuntime(site);
   // trust layer modules
   for (const f of fs.readdirSync(path.join(root, "src/trust"))) w(site, "trust/" + f, fs.readFileSync(path.join(root, "src/trust", f)));
-  for (const f of fs.readdirSync(path.join(root, "src/desk"))) w(site, f, fs.readFileSync(path.join(root, "src/desk", f)));
+  for (const f of fs.readdirSync(path.join(root, "src/desk"))) w(site, f, f.endsWith(".html") ? fs.readFileSync(path.join(root, "src/desk", f), "utf8").replaceAll("{{CHECK}}", O.check) : fs.readFileSync(path.join(root, "src/desk", f)));
   // case files (synthetic)
   const files = {
     sample: casefile(root, "sample", "PKG-SWGR-480", { label: "Kaya switchgear package (fictional)", ceiling: "1,150,000", contacts: "Dana Whitfield (fictional) d.whitfield@kaya.example +1 555 0100; Omar Reyes (fictional) o.reyes@kaya.example +1 555 0101" }),

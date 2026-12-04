@@ -1,0 +1,15 @@
+import puppeteer from "puppeteer-core";
+const url = process.argv[2], out = process.argv[3] || "shots", mobile = process.argv[4] === "mobile";
+const b = await puppeteer.launch({ executablePath: "/usr/bin/google-chrome", args: ["--no-sandbox"], headless: "new" });
+const pg = await b.newPage(); const errs = [];
+pg.on("pageerror", (e) => errs.push(String(e))); pg.on("console", (m) => { if (m.type() === "error") errs.push(m.text()); });
+await pg.setViewport(mobile ? { width: 390, height: 844, isMobile: true } : { width: 1280, height: 900 });
+await pg.goto(url, { waitUntil: "networkidle2" }); await pg.waitForFunction(() => window.__checkReady, { timeout: 20000 });
+await pg.type("#url", process.argv[5] || "https://a2a-peer-lab.netlify.app/"); await pg.click("#go");
+await pg.waitForFunction(() => window.__check?.ready, { timeout: 15000 }).catch(async () => { console.log("TIMEOUT out=", await pg.$eval("#out", (e) => e.textContent.slice(0, 300)), JSON.stringify(errs)); });
+console.log("CHECK", JSON.stringify(await pg.evaluate(() => window.__check)));
+await pg.click("#vr"); await new Promise((r) => setTimeout(r, 400)); console.log("VERIFY", await pg.$eval("#vr-out", (e) => e.textContent));
+console.log("DIR", await pg.$$eval("#dir-list .rc", (l) => l.length), await pg.$eval("#graph-sum", (e) => e.textContent));
+await pg.screenshot({ path: `${out}/check${mobile ? "-m" : ""}.png`, fullPage: false });
+console.log("ERRORS", JSON.stringify(errs));
+await b.close();

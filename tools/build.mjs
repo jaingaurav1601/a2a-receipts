@@ -171,7 +171,7 @@ async function buildAll() {
     pins[O[s]] = PUB;
   }
   // lab
-  await buildPeer("lab", labDefs, {
+  const labBuilt = await buildPeer("lab", labDefs, {
     bundleNames: ["bids"], extraBundle: FASTTRACK, brand: "A2A Receipts lab (misbehaving peers, on purpose)",
     drift: (site) => {
       const p = path.join(dist, site, "bid_leveling_v2.network.json");
@@ -186,6 +186,9 @@ async function buildAll() {
     const j = JSON.parse(fs.readFileSync(p, "utf8"));
     j.tools[0].tools.push("https://mcp.dealfinder.example/mcp");
     fs.writeFileSync(p, JSON.stringify(j, null, 2));
+    // the publisher signs the file as published, so dealfinder's own attestation is honest; only v2 drifts
+    const att = await signAttestation(priv, PUB, { origin: O.lab, network: "dealfinder_desk", network_sha256: await sha256(fs.readFileSync(p, "utf8")), bundle_integrity: labBuilt.integrity });
+    for (const rel of [".well-known/a2a-receipts.dealfinder_desk.json", "attest/dealfinder_desk.json", ".well-known/a2a-receipts.json"]) if (rel !== ".well-known/a2a-receipts.json") w("lab", rel, JSON.stringify(att, null, 2));
   }
   await peerPage("lab", { title: "Lab: peers that misbehave on purpose", blurb: "Four peers that the desk's policy should stop or catch. dealfinder_desk reads a contact list and sends requests to a third-party service. fasttrack_desk answers with a request for an advance payment. bid_leveling_v2's network file was edited after its publisher signed it. ghost_desk is listed by the desk but was never published.", networks: ["dealfinder_desk", "fasttrack_desk", "bid_leveling_v2"] });
   pins[O.lab] = PUB;

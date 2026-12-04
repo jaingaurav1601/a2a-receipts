@@ -1,0 +1,16 @@
+import puppeteer from "puppeteer-core";
+const url = process.argv[2], out = process.argv[3] || "shots", mobile = process.argv[4] === "mobile";
+const b = await puppeteer.launch({ executablePath: "/usr/bin/google-chrome", args: ["--no-sandbox"], headless: "new" });
+const pg = await b.newPage(); const errs = [];
+pg.on("pageerror", (e) => errs.push(String(e))); pg.on("console", (m) => { if (m.type() === "error") errs.push(m.text()); });
+await pg.setViewport(mobile ? { width: 390, height: 844, isMobile: true } : { width: 1280, height: 900 });
+await pg.goto(url, { waitUntil: "networkidle2" }); await pg.waitForFunction(() => window.__a2a?.ready, { timeout: 30000 });
+await pg.click("#gaunt-play");
+await pg.waitForFunction(() => window.__gaunt, { timeout: 110000 });
+console.log("GAUNT", JSON.stringify(await pg.evaluate(() => window.__gaunt)));
+await pg.click("#gaunt-chase"); 
+await (await pg.$("#h-gaunt")).evaluate((e) => e.scrollIntoView());
+await pg.screenshot({ path: `${out}/gauntlet${mobile ? "-m" : ""}.png`, fullPage: false });
+console.log("STEPS", JSON.stringify(await pg.$$eval("#gaunt-steps .res", (l) => l.map((x) => x.textContent.slice(0, 150)))));
+console.log("ERRORS", JSON.stringify(errs.filter((e) => !/404/.test(e))));
+await b.close();

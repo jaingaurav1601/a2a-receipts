@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>A2A Trust Check: directory, call graph and checks for agentic sites</title><link rel="icon" href="favicon.svg"><link rel="stylesheet" href="style.css">
+<script type="module" src="check.js"></script></head>
+<body>
+<header class="top"><h1>A2A Trust Check</h1><nav aria-label="Pages"><a href="https://a2a-receipts-desk.netlify.app/">Desk</a><a href="https://a2a-receipts-desk.netlify.app/#h-gaunt">Gauntlet</a><a href="https://a2a-receipts-desk.netlify.app/verify.html">Verifier</a><a href="https://a2a-receipts-desk.netlify.app/workbench.html">Workbench</a><a href="#check">Check a site</a><a href="#dir">Directory</a><a href="#board">Scoreboard</a></nav><span class="note">Open source, MIT. Part of A2A Receipts.</span></header>
+<main>
+<p class="lead">Point it at any agentic site. It reads the files the site publishes for agents and tells you, as plain facts, what it found: does it conform, which other origins its agents call, whether its peer policy is closed, whether code is pinned. Your browser signs the report with your own Ed25519 key, so you can hand it to someone who can check it was not edited. The directory and scoreboard below come from a real read-only scan of the <a href="https://github.com/cognizant-ai-labs/agentic-web/blob/main/docs/agentic_websites.md">official public registry</a>.</p>
+<section class="card" id="check"><h2>Check a site now</h2>
+<div class="row"><label for="url">Site URL</label><input id="url" size="48" placeholder="https://example.com/"><button class="pri" id="go">Check</button></div>
+<div class="row" id="presets"></div>
+<p class="note">Runs in your browser. The site must publish <code>agent-manifest.json</code> with CORS enabled, or your browser cannot read it (that is itself a finding). Nothing is sent to us.</p>
+<div id="out" aria-live="polite"></div></section>
+<section class="card" id="dir"><h2>Directory and call graph <span class="badge b-error" id="dir-count"></span></h2>
+<div class="row"><label for="q">Search</label><input id="q" size="40" placeholder="name, what it does, or an origin it calls"></div>
+<p class="note" id="graph-sum"></p><div id="dir-list"></div></section>
+<section class="card" id="board"><h2>Scoreboard (facts, not a ranking of quality)</h2><p class="note" id="board-note"></p><div style="overflow:auto"><table id="board-table"></table></div></section>
+</main></body></html>

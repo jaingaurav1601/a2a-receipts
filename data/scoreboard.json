@@ -1,0 +1,2222 @@
+{
+ "scanned_at": "2026-12-04T13:40:03.142Z",
+ "registry": "https://github.com/cognizant-ai-labs/agentic-web/blob/main/docs/agentic_websites.md",
+ "method": "Read-only GET of each site's public agent files. Checks are facts about those files, not a quality ranking. A fail can mean a site does it another way.",
+ "count": 77,
+ "sites": [
+  {
+   "name": "Agent Atlas",
+   "url": "https://agent-atlas-phi.vercel.app/",
+   "checks": {
+    "manifest": true,
+    "cors": true,
+    "network": true,
+    "closed_peer_policy": true,
+    "peers_declared": true,
+    "sri_on_bundle": null,
+    "no_secret_in_network": true,
+    "https_only": true,
+    "signed_attestation": null,
+    "links_json": true
+   },
+   "findings": [],
+   "reachable": true,
+   "calls": [],
+   "description": "Directory and trust checker for the open agentic web: finds agentic websites by what they do and checks a site's spec conformance, the origins its agents contact and whether other sites can call it. Also an MCP server.",
+   "brand": "Agent Atlas",
+   "networks": [
+    "agent_atlas"
+   ],
+   "passed": 8,
+   "total": 8
+  },
+  {
+   "name": "Agent Customs",
+   "url": "https://montbaga.github.io/agent-customs/",
+   "checks": {
+    "manifest": true,
+    "cors": true,
+    "network": true,
+    "closed_peer_policy": true,
+    "peers_declared": true,
+    "sri_on_bundle": null,
+    "no_secret_in_network": true,
+    "https_only": true,
+    "signed_attestation": null,
+    "links_json": true
+   },
+   "findings": [],
+   "reachable": true,
+   "calls": [
+    "https://agent-customs-range.github.io"
+   ],
+   "description": "Checks another site's AI agents for hidden tricks before they run in your browser, and adds the same check to any agentic site with one folder and two lines.",
+   "brand": "Agent Customs",
+   "networks": [
+    "agent_customs"
+   ],
+   "passed": 8,
+   "total": 8
+  },
+  {
+   "name": "Agent Porter",
+   "url": "https://agent-porter-site.vercel.app/",
+   "checks": {
+    "manifest": true,
+    "cors": true,
+    "network": true,
+    "closed_peer_policy": true,
+    "peers_declared": true,
+    "sri_on_bundle": null,
+    "no_secret_in_network": true,
+    "https_only": true,
+    "signed_attestation": null,
+    "links_json": true
+   },
+   "findings": [],
+   "reachable": true,
+   "calls": [],
+   "description": "Converts Google ADK and CrewAI agent projects into open agentic websites: a portability score per agent, a live in-browser preview, a ready-to-host site zip, and export back to ADK or CrewAI. Callable by peers: its bridge shares list_formats, convert_agent_config, export_network and check_network.",
+   "brand": "Agent Porter Assistant",
+   "networks": [
+    "agent_porter"
+   ],
+   "passed": 8,
+   "total": 8
+  },
+  {
+   "name": "AgentGuard",
+   "url": "https://ahmed-za55.github.io/agentguard/",
+   "checks": {
+    "manifest": true,
+    "cors": true,
+    "network": true,
+    "closed_peer_policy": true,
+    "peers_declared": true,
+    "sri_on_bundle": null,
+    "no_secret_in_network": true,
+    "https_only": true,
+    "signed_attestation": null,
+    "links_json": true
+   },
+   "findings": [],
+   "reachable": true,
+   "calls": [],
+   "description": "Browser-based security auditor, multi-hop supply-chain crawler, OWASP/MITRE ATLAS threat mapper, WebCrypto ECDSA P-256 attestation verifier, 140-char consent X-Ray, and active red-team firewall for Open Agentic Websites (MVP Profile 0.3; zero-key workbench + optional BYOK 4-agent assistant). Callable by peers: its action bridge shares three read-only verification actions (audit_agent_site, get_audit_state, run_redteam_simulation) with any site.",
+   "brand": "AgentGuard Security Auditor",
+   "networks": [
+    "agentguard"
+   ],
+   "passed": 8,
+   "total": 8
+  },
+  {
+   "name": "Ankommen arrival desk",
+   "url": "https://ankommen-desk.pages.dev/",
+   "checks": {
+    "manifest": true,
+    "cors": true,
+    "network": true,
+    "closed_peer_policy": true,
+    "peers_declared": true,
+    "sri_on_bundle": null,
+    "no_secret_in_network": true,
+    "https_only": true,
+    "signed_attestation": null,
+    "links_json": true
+   },
+   "findings": [],
+   "reachable": true,
+   "calls": [
+    "https://ankommen-registration.pages.dev",
+    "https://ankommen-insurance.pages.dev",
+    "https://ankommen-bank.pages.dev",
+    "https://ankommen-permit.pages.dev"
+   ],
+   "description": "Your first weeks in Germany in the right order: describe your move in any language and it fills in your situation, orders registration, tax ID, health insurance, bank account, residence permit and broadcasting fee with deadlines worked out by code from your own dates, and asks each office guide below after a consent card. Requests carry only the situation category; the page blocks any that contain the visitor's private details. Drafts German letters. Every fact cites an official source.",
+   "brand": "Ankommen arrival desk",
+   "networks": [
+    "arrival_desk"
+   ],
+   "passed": 8,
+   "total": 8
+  },
+  {
+   "name": "Ankommen bank account guide",
+   "url": "https://ankommen-bank.pages.dev/",
+   "checks": {
+    "manifest": true,
+    "cors": true,
+    "network": true,
+    "closed_peer_policy": true,
+    "peers_declared": true,
+    "sri_on_bundle": null,
+    "no_secret_in_network": true,
+    "https_only": true,
+    "signed_attestation": null,
+    "links_json": true
+   },
+   "findings": [],
+   "reachable": true,
+   "calls": [],
+   "description": "The legal right to a basic bank account (Basiskonto) in Germany: who has it, what a bank may ask for, how long it may take and what to do if it refuses, quoted from the ZKG, GwG and BaFin. Callable by peers through the shared get_requirements read.",
+   "brand": "Ankommen bank account guide",
+   "networks": [
+    "bank_desk"
+   ],
+   "passed": 8,
+   "total": 8
+  },
+  {
+   "name": "Ankommen health insurance guide",
+   "url": "https://ankommen-insurance.pages.dev/",
+   "checks": {
+    "manifest": true,
+    "cors": true,
+    "network": true,
+    "closed_peer_policy": true,
+    "peers_declared": true,
+    "sri_on_bundle": null,
+    "no_secret_in_network": true,
+    "https_only": true,
+    "signed_attestation": null,
+    "links_json": true
+   },
+   "findings": [],
+   "reachable": true,
+   "calls": [],
+   "description": "German health insurance for employees, students and the self-employed: who must be insured, the deadlines and the 2026 income limit, quoted from SGB V and VVG. Callable by peers through the same shared get_requirements read.",
+   "brand": "Ankommen health insurance guide",
+   "networks": [
+    "insurance_desk"
+   ],
+   "passed": 8,
+   "total": 8
+  },
+  {
+   "name": "Ankommen registration guide",
+   "url": "https://ankommen-registration.pages.dev/",
+   "checks": {
+    "manifest": true,
+    "cors": true,
+    "network": true,
+    "closed_peer_policy": true,
+    "peers_declared": true,
+    "sri_on_bundle": null,
+    "no_secret_in_network": true,
+    "https_only": true,
+    "signed_attestation": null,
+    "links_json": true
+   },
+   "findings": [],
+   "reachable": true,
+   "calls": [],
+   "description": "Registering an address in Germany (Anmeldung): deadline, documents and the Berlin process for EU, Swiss and non-EU newcomers, quoted from the law and service.berlin.de. Callable by peers: its bridge shares one read-only action, get_requirements(step, group, activity), with every site.",
+   "brand": "Ankommen registration guide",
+   "networks": [
+    "registration_desk"
+   ],
+   "passed": 8,
+   "total": 8
+  },
+  {
+   "name": "Ankommen residence permit guide",
+   "url": "https://ankommen-permit.pages.dev/",
+   "checks": {
+    "manifest": true,
+    "cors": true,
+    "network": true,
+    "closed_peer_policy": true,
+    "peers_declared": true,
+    "sri_on_bundle": null,
+    "no_secret_in_network": true,
+    "https_only": true,
+    "signed_attestation": null,
+    "links_json": true
+   },
+   "findings": [],
+   "reachable": true,
+   "calls": [],
+   "description": "Residence permits in Berlin for non-EU citizens (employment, EU Blue Card, study): when to apply, documents and fees, quoted from the AufenthG and the Landesamt für Einwanderung. Callable by peers through the shared get_requirements read.",
+   "brand": "Ankommen residence permit guide",
+   "networks": [
+    "permit_desk"
+   ],
+   "passed": 8,
+   "total": 8
+  },
+  {
+   "name": "ArcadeGuild",
+   "url": "https://joyy28879-netizen.github.io/indie-arcade-agentic/",
+   "checks": {
+    "manifest": true,
+    "cors": true,
+    "network": true,
+    "closed_peer_policy": true,
+    "peers_declared": true,
+    "sri_on_bundle": null,
+    "no_secret_in_network": true,
+    "https_only": true,
+    "signed_attestation": null,
+    "links_json": true
+   },
+   "findings": [],
+   "reachable": true,
+   "calls": [
+    "https://worldwideagenticweb.org"
+   ],
+   "description": "Indie Game Jam & Asset Commons built to MVP Profile 0.3 with two interconnected browser-native agent networks (Arcade Concierge + Asset Foundry), visitor Consent Card with SHA-256 pinning, deny-by-default sly_data guard, progressive WebMCP Site Actions, playable Canvas arcade, and visitor BYOK or zero-key deterministic local mode.",
+   "brand": "ArcadeGuild — Open Agentic Indie Game Jam & Asset Commons",
+   "networks": [
+    "arcade_concierge",
+    "asset_foundry"
+   ],
+   "passed": 8,
+   "total": 8
+  },
+  {
+   "name": "Bounty Desk",
+   "url": "https://jdz-green.github.io/bounty-desk/",
+   "checks": {
+    "manifest": true,
+    "cors": true,
+    "network": true,
+    "closed_peer_policy": true,
+    "peers_declared": true,
+    "sri_on_bundle": null,
+    "no_secret_in_network": true,
+    "https_only": true,
+    "signed_attestation": null,
+    "links_json": true
+   },
+   "findings": [
+    {
+     "sev": "warning",
+     "msg": "Manifest sample_queries differ from the network's metadata.sample_queries."
+    }
+   ],
+   "reachable": true,
+   "calls": [
+    "https://deadline-desk-agent.pages.dev"
+   ],
+   "description": "A live job board for agents: only bounties where settlement is machine-payable and the platform needs no identity document to submit, with the settlement rail printed on every row. Ranks the feed against a capability list and says when a title cannot prove the work is doable. Reads the feed, ranks it and shortlists on the page; callable by peers through its action bridge, which shares three read-only actions.",
+   "brand": "Bounty Desk",
+   "networks": [
+    "bounty_desk"
+   ],
+   "passed": 8,
+   "total": 8
+  },
+  {
+   "name": "Brief Desk",
+   "url": "https://agenticsystemcore.com/desk/",
+   "checks": {
+    "manifest": true,
+    "cors": true,
+    "network": true,
+    "closed_peer_policy": true,
+    "peers_declared": true,
+    "sri_on_bundle": null,
+    "no_secret_in_network": true,
+    "https_only": true,
+    "signed_attestation": null,
+    "links_json": true
+   },
+   "findings": [],
+   "reachable": true,
+   "calls": [
+    "https://patterns.agenticsystemcore.com",
+    "https://standards.agenticsystemcore.com"
+   ],
+   "description": "Finds passages in published knowledge sites, checks each against its published SHA-256 digest, and keeps a brief of citations that shows later which passages changed; the first block needs no key. Asks two peer sites after consent, and can ask them to write a correction proposal in their own window. Shares search, a digest-checked read and a check of saved citations with any caller.",
+   "brand": "Brief Desk",
+   "networks": [
+    "brief_desk"
+   ],
+   "passed": 8,
+   "total": 8
+  },
+  {
+   "name": "Brightcoat Finishing (Lot Trace Chain)",
+   "url": "https://brightcoat-finishing.pages.dev/",
+   "checks": {
+    "manifest": true,
+    "cors": true,
+    "network": true,
+    "closed_peer_policy": true,
+    "peers_declared": true,
+    "sri_on_bundle": null,
+    "no_secret_in_network": true,
+    "https_only": true,
+    "signed_attestation": null,
+    "links_json": true
+   },
+   "findings": [],
+   "reachable": true,
+   "calls": [],
+   "description": "Powder coater's lot desk: a coat lot's process record against the process window, the powder lot it used, and every coat lot that used a powder lot. Customers and prices stay private. Fictional demo data.",
+   "brand": "Brightcoat Finishing Assistant",
+   "networks": [
+    "brightcoat_lots"
+   ],
+   "passed": 8,
+   "total": 8
+  },
+  {
+   "name": "CarbonPulse Oracle",
+   "url": "https://carbonpulse-oracle-262249810904.us-central1.run.app/",
+   "checks": {
+    "manifest": true,
+    "cors": true,
+    "network": true,
+    "closed_peer_policy": true,
+    "peers_declared": true,
+    "sri_on_bundle": null,
+    "no_secret_in_network": true,
+    "https_only": true,
+    "signed_attestation": null,
+    "links_json": true
+   },
+   "findings": [
+    {
+     "sev": "warning",
+     "msg": "Manifest sample_queries differ from the network's metadata.sample_queries."
+    }
+   ],
+   "reachable": true,
+   "calls": [],
+   "description": "Independent reusable grid carbon intensity verification peer across 12 global cloud datacenter regions: fetches live 48-hour Open-Meteo solar irradiance and 100m wind speed forecasts, computes physics-grounded hourly gCO2eq/kWh and optimal shift windows, and issues Web Crypto SHA-256 Scope 2 Carbon Seals. Callable by any Open Agentic Website via its action bridge (4 read-only actions, `callerOrigins: [\"*\"]`) and CORS-enabled JSON-RPC 2.0 `/mcp` endpoint.",
+   "brand": "CarbonPulse Oracle",
+   "networks": [
+    "carbon_oracle"
+   ],
+   "passed": 8,
+   "total": 8
+  },
+  {
+   "name": "Citation Mirror",
+   "url": "https://citation-mirror.vercel.app/",
+   "checks": {
+    "manifest": true,
+    "cors": true,
+    "network": true,
+    "closed_peer_policy": true,
+    "peers_declared": true,
+    "sri_on_bundle": null,
+    "no_secret_in_network": true,
+    "https_only": true,
+    "signed_attestation": null,
+    "links_json": true
+   },
+   "findings": [],
+   "reachable": true,
+   "calls": [],
+   "description": "Does your AI cite its own kind? Runs a preregistered citation-bias test live on the model the visitor picks, on their own key, and shows kin preference and position bias next to the AI Citation Bias Index. Callable by peers: a called network runs on the caller's model, so its shared spot check audits the model the calling site runs on.",
+   "brand": "Citation Mirror",
+   "networks": [
+    "citation_mirror"
+   ],
+   "passed": 8,
+   "total": 8
+  },
+  {
+   "name": "CommonTable",
+   "url": "https://commontable.pages.dev/",
+   "checks": {
+    "manifest": true,
+    "cors": true,
+    "network": true,
+    "closed_peer_policy": true,
+    "peers_declared": true,
+    "sri_on_bundle": null,
+    "no_secret_in_network": true,
+    "https_only": true,
+    "signed_attestation": null,
+    "links_json": true
+   },
+   "findings": [],
+   "reachable": true,
+   "calls": [
+    "https://commontable-occ.pages.dev",
+    "https://commontable-bondholders.pages.dev",
+    "https://commontable-ethiopia.pages.dev",
+    "https://commontable-imf.pages.dev"
+   ],
+   "description": "Checks a proposed term in a sovereign debt restructuring (Ethiopia's US$1 billion 2024 bond) against what each party had published by that date. After a consent card for each, it asks four party desks on separate origins. Plain code, not a model, keeps an answer only if its quote is found word for word in a rule published by the proposal's date, and refuses answers that no desk gave in this run. Runs on the visitor's key; a recorded run replays without one. Unofficial, not advice.",
+   "brand": "CommonTable",
+   "networks": [
+    "commontable"
+   ],
+   "passed": 8,
+   "total": 8
+  },
+  {
+   "name": "CommonTable bondholders desk",
+   "url": "https://commontable-bondholders.pages.dev/",
+   "checks": {
+    "manifest": true,
+    "cors": true,
+    "network": true,
+    "closed_peer_policy": true,
+    "peers_declared": true,
+    "sri_on_bundle": null,
+    "no_secret_in_network": true,
+    "https_only": true,
+    "signed_attestation": null,
+    "links_json": true
+   },
+   "findings": [],
+   "reachable": true,
+   "calls": [],
+   "description": "The bondholders' Ad Hoc Committee's published conditions and offers on Ethiopia's bond, quoted with sources and dates. Callable by peers through the same find_conditions read.",
+   "brand": "Bondholders desk · CommonTable",
+   "networks": [
+    "bondholders_desk"
+   ],
+   "passed": 8,
+   "total": 8
+  },
+  {
+   "name": "CommonTable Ethiopia desk",
+   "url": "https://commontable-ethiopia.pages.dev/",
+   "checks": {
+    "manifest": true,
+    "cors": true,
+    "network": true,
+    "closed_peer_policy": true,
+    "peers_declared": true,
+    "sri_on_bundle": null,
+    "no_secret_in_network": true,
+    "https_only": true,
+    "signed_attestation": null,
+    "links_json": true
+   },
+   "findings": [],
+   "reachable": true,
+   "calls": [],
+   "description": "Ethiopia's Ministry of Finance's published conditions on its bond restructuring, quoted with sources and dates. Callable by peers through the same find_conditions read.",
+   "brand": "Ethiopia desk · CommonTable",
+   "networks": [
+    "ministry_desk"
+   ],
+   "passed": 8,
+   "total": 8
+  },
+  {
+   "name": "CommonTable IMF desk",
+   "url": "https://commontable-imf.pages.dev/",
+   "checks": {
+    "manifest": true,
+    "cors": true,
+    "network": true,
+    "closed_peer_policy": true,
+    "peers_declared": true,
+    "sri_on_bundle": null,
+    "no_secret_in_network": true,
+    "https_only": true,
+    "signed_attestation": null,
+    "links_json": true
+   },
+   "findings": [],
+   "reachable": true,
+   "calls": [],
+   "description": "The IMF programme's published conditions bearing on Ethiopia's bond restructuring, quoted with sources and dates. Callable by peers through the same find_conditions read.",
+   "brand": "IMF desk · CommonTable",
+   "networks": [
+    "imf_desk"
+   ],
+   "passed": 8,
+   "total": 8
+  },
+  {
+   "name": "CommonTable official creditors desk",
+   "url": "https://commontable-occ.pages.dev/",
+   "checks": {
+    "manifest": true,
+    "cors": true,
+    "network": true,
+    "closed_peer_policy": true,
+    "peers_declared": true,
+    "sri_on_bundle": null,
+    "no_secret_in_network": true,
+    "https_only": true,
+    "signed_attestation": null,
+    "links_json": true
+   },
+   "findings": [],
+   "reachable": true,
+   "calls": [],
+   "description": "The Official Creditor Committee's published conditions on Ethiopia's bond, as dated verbatim quotes with sources, filtered by date. Callable by peers: its bridge shares one read-only action, find_conditions, with every site, and conditions.json is served with CORS.",
+   "brand": "Official creditors desk · CommonTable",
+   "networks": [
+    "occ_desk"
+   ],
+   "passed": 8,
+   "total": 8
+  },
+  {
+   "name": "Deadline Desk",
+   "url": "https://deadline-desk-agent.pages.dev/",
+   "checks": {
+    "manifest": true,
+    "cors": true,
+    "network": true,
+    "closed_peer_policy": true,
+    "peers_declared": true,
+    "sri_on_bundle": null,
+    "no_secret_in_network": true,
+    "https_only": true,
+    "signed_attestation": null,
+    "links_json": true
+   },
+   "findings": [],
+   "reachable": true,
+   "calls": [],
+   "description": "A board of prize contests and hackathons you can still enter: filters by category, language, AI policy, prize and deadline, keeps a shortlist and plans start, draft and submit dates back from each deadline. Callable by peers: its bridge shares three read actions, with a read-only MCP service behind them.",
+   "brand": "Deadline Desk Assistant",
+   "networks": [
+    "deadline_desk"
+   ],
+   "passed": 8,
+   "total": 8
+  },
+  {
+   "name": "Disruption Ledger",
+   "url": "https://disruption-ledger.bedir-ai.workers.dev/",
+   "checks": {
+    "manifest": true,
+    "cors": true,
+    "network": true,
+    "closed_peer_policy": true,
+    "peers_declared": true,
+    "sri_on_bundle": null,
+    "no_secret_in_network": true,
+    "https_only": true,
+    "signed_attestation": null,
+    "links_json": true
+   },
+   "findings": [],
+   "reachable": true,
+   "calls": [],
+   "description": "Independent aviation disruption verification peer: looks up airport ATC and weather disruption bulletins, compares scheduled reroute arrival deltas for EU261 Art. 7(2), identifies National Enforcement Bodies, and issues timestamped SHA-256 evidence seals in the browser. Callable by any site through its action bridge and public read-only `/mcp` endpoint.",
+   "brand": "Disruption Ledger",
+   "networks": [
+    "disruption_verifier"
+   ],
+   "passed": 8,
+   "total": 8
+  },
+  {
+   "name": "Endpoint Primer",
+   "url": "https://endpoint-primer.pages.dev/",
+   "checks": {
+    "manifest": true,
+    "cors": true,
+    "network": true,
+    "closed_peer_policy": true,
+    "peers_declared": true,
+    "sri_on_bundle": null,
+    "no_secret_in_network": true,
+    "https_only": true,
+    "signed_attestation": null,
+    "links_json": true
+   },
+   "findings": [],
+   "reachable": true,
+   "calls": [],
+   "description": "Explains the statistics words in clinical trial results, such as hazard ratio, p-value and confidence interval, each with a worked example, the common misreading and a source. Callable by peers: its bridge shares two read-only actions with every site.",
+   "brand": "Endpoint Primer Assistant",
+   "networks": [
+    "endpoint_primer"
+   ],
+   "passed": 8,
+   "total": 8
+  },
+  {
+   "name": "Face Value",
+   "url": "https://namkg-blip.github.io/face-value/",
+   "checks": {
+    "manifest": true,
+    "cors": true,
+    "network": true,
+    "closed_peer_policy": true,
+    "peers_declared": true,
+    "sri_on_bundle": null,
+    "no_secret_in_network": true,
+    "https_only": true,
+    "signed_attestation": null,
+    "links_json": true
+   },
+   "findings": [],
+   "reachable": true,
+   "calls": [
+    "https://fv-demo-hall.github.io",
+    "https://fv-demo-pier.github.io",
+    "https://fv-demo-resale.github.io"
+   ],
+   "description": "Is a resale ticket price fair? A fan or a marketplace asks the organizer's own site, whose code checks the price against its published cap; the model only reads the post and explains. Four sites on four origins: two made-up organizers, a resale board that checks before publishing, and a fan's checker that shows what it sent and what a price check cannot prove. Callable by peers.",
+   "brand": "Face Value Check Assistant",
+   "networks": [
+    "face_value_check"
+   ],
+   "passed": 8,
+   "total": 8
+  },
+  {
+   "name": "FactGate",
+   "url": "https://factgate.vercel.app/",
+   "checks": {
+    "manifest": true,
+    "cors": true,
+    "network": true,
+    "closed_peer_policy": true,
+    "peers_declared": true,
+    "sri_on_bundle": null,
+    "no_secret_in_network": true,
+    "https_only": true,
+    "signed_attestation": null,
+    "links_json": true
+   },
+   "findings": [],
+   "reachable": true,
+   "calls": [
+    "https://vet402.com"
+   ],
+   "description": "Checks a site, NANDA-listed agent or x402 seller before your agent links to it or pays it: does it answer as declared, does its ERC-8004 wallet match the payee, did paid calls deliver. Code returns ALLOW, CAUTION or BLOCK; the model only explains. Each destination asks first. One file puts the same gate in front of any agentic site; callable by peers.",
+   "brand": "FactGate",
+   "networks": [
+    "factgate"
+   ],
+   "passed": 8,
+   "total": 8
+  },
+  {
+   "name": "FlightRights Desk",
+   "url": "https://flightrights-desk.bedir-ai.workers.dev/",
+   "checks": {
+    "manifest": true,
+    "cors": true,
+    "network": true,
+    "closed_peer_policy": true,
+    "peers_declared": true,
+    "sri_on_bundle": null,
+    "no_secret_in_network": true,
+    "https_only": true,
+    "signed_attestation": null,
+    "links_json": true
+   },
+   "findings": [],
+   "reachable": true,
+   "calls": [
+    "https://disruption-ledger.bedir-ai.workers.dev"
+   ],
+   "description": "Calculates air passenger compensation and duty-of-care entitlements across EU261, UK261, Turkish SHY-PASSENGER, US DOT, and Montreal Convention, tracks Art. 9 expenses, and compiles statutory claim dossiers in the browser (publisher-funded AI or BYOK). Calls Disruption Ledger on a second origin after a consent card to verify ATC/weather bulletins and anchor SHA-256 evidence seals; callable by peers via its action bridge and public read-only `/mcp` endpoint.",
+   "brand": "FlightRights Desk",
+   "networks": [
+    "flightrights_desk"
+   ],
+   "passed": 8,
+   "total": 8
+  },
+  {
+   "name": "Gatehouse",
+   "url": "https://zuhairhalawa.github.io/gatehouse/",
+   "checks": {
+    "manifest": true,
+    "cors": true,
+    "network": true,
+    "closed_peer_policy": true,
+    "peers_declared": true,
+    "sri_on_bundle": null,
+    "no_secret_in_network": true,
+    "https_only": true,
+    "signed_attestation": null,
+    "links_json": true
+   },
+   "findings": [],
+   "reachable": true,
+   "calls": [],
+   "description": "Finds agentic websites, checks them, and lets one in only after the visitor approves it. A nightly crawl of this list, its open pull requests and the NANDA Index gives every site a passport: 14 checks against the spec, a scan of agent instructions for text that steers the caller's model, and a SHA-256 fingerprint of its files. Letting a site in pins that fingerprint; if the files change, the visitor is asked again before any hand-off. The same checks ship as a command and a GitHub Action; callable by peers: its directory desk answers which listed sites fit a request.",
+   "brand": "Gatehouse",
+   "networks": [
+    "gatehouse"
+   ],
+   "passed": 8,
+   "total": 8
+  },
+  {
+   "name": "GridShift Desk",
+   "url": "https://gridshift-desk-262249810904.us-central1.run.app/",
+   "checks": {
+    "manifest": true,
+    "cors": true,
+    "network": true,
+    "closed_peer_policy": true,
+    "peers_declared": true,
+    "sri_on_bundle": null,
+    "no_secret_in_network": true,
+    "https_only": true,
+    "signed_attestation": null,
+    "links_json": true
+   },
+   "findings": [
+    {
+     "sev": "warning",
+     "msg": "Manifest sample_queries differ from the network's metadata.sample_queries."
+    }
+   ],
+   "reachable": true,
+   "calls": [
+    "https://carbonpulse-oracle-262249810904.us-central1.run.app"
+   ],
+   "description": "Carbon-aware AI compute & FinOps planner running a 4-agent Neuro SAN network in the browser (zero-key live mode + BYOK): keeps internal project codes, cost centers, and budget caps strictly inside deny-by-default sly_data, calls CarbonPulse Oracle on a second origin after an explicit consent card to compute 2D Cost-vs-CO2e Pareto frontiers, and binds user-confirmed dispatches to Web Crypto SHA-256 Scope 2 seals. Callable by peers via its action bridge.",
+   "brand": "GridShift Desk",
+   "networks": [
+    "gridshift_desk"
+   ],
+   "passed": 8,
+   "total": 8
+  },
+  {
+   "name": "Harborlight Library of Things",
+   "url": "https://harborlight-2nu.pages.dev/",
+   "checks": {
+    "manifest": true,
+    "cors": true,
+    "network": true,
+    "closed_peer_policy": true,
+    "peers_declared": true,
+    "sri_on_bundle": null,
+    "no_secret_in_network": true,
+    "https_only": true,
+    "signed_attestation": null,
+    "links_json": true
+   },
+   "findings": [],
+   "reachable": true,
+   "calls": [
+    "https://repaircafe.pages.dev"
+   ],
+   "description": "A community library of things in a fictional coastal town: any personal agent can browse the catalogue, check an item's condition, deposit and loan length, and record a demo reservation after a confirmation dialog and a version check. Callable by peers through its action bridge, and it calls the Repair Café network after a consent card.",
+   "brand": "Harborlight Library Assistant",
+   "networks": [
+    "harborlight"
+   ],
+   "passed": 8,
+   "total": 8
+  },
+  {
+   "name": "Harborlight Repair Café",
+   "url": "https://repaircafe.pages.dev/",
+   "checks": {
+    "manifest": true,
+    "cors": true,
+    "network": true,
+    "closed_peer_policy": true,
+    "peers_declared": true,
+    "sri_on_bundle": null,
+    "no_secret_in_network": true,
+    "https_only": true,
+    "signed_attestation": null,
+    "links_json": true
+   },
+   "findings": [],
+   "reachable": true,
+   "calls": [
+    "https://harborlight-2nu.pages.dev"
+   ],
+   "description": "A volunteer repair café on a second origin: agents ask what each bench fixes and what to bring, see the next session dates, and record a demo booking with the same safeguards. Calls the Library of Things network after a consent card, so the two civic services answer across each other.",
+   "brand": "Harborlight Repair Café Assistant",
+   "networks": [
+    "repaircafe"
+   ],
+   "passed": 8,
+   "total": 8
+  },
+  {
+   "name": "Holovessel 络宇",
+   "url": "https://aphrogenes.com/holovessel/",
+   "checks": {
+    "manifest": true,
+    "cors": true,
+    "network": true,
+    "closed_peer_policy": true,
+    "peers_declared": true,
+    "sri_on_bundle": null,
+    "no_secret_in_network": true,
+    "https_only": true,
+    "signed_attestation": null,
+    "links_json": true
+   },
+   "findings": [],
+   "reachable": true,
+   "calls": [
+    "https://isaro.aphrogenes.com",
+    "https://akshit9162.github.io",
+    "https://agent-atlas-phi.vercel.app"
+   ],
+   "description": "Every star is a website that keeps the source of what it tells. Ask Fufu about tonight's sky or a mineral: she answers from calculations in the browser, the Natural History Museum's open data and, after a consent card, ISARO's archive on another origin, marking each line as calculated, sourced or someone's claim. Its open web sky reads every site on this list from your browser: what each can be called for and who calls whom. Callable by peers through its action bridge and a public MCP door.",
+   "brand": "Holovessel",
+   "networks": [
+    "holovessel"
+   ],
+   "passed": 8,
+   "total": 8
+  },
+  {
+   "name": "Kasirku — Rumah Arny",
+   "url": "https://kasirku.trade/toko/rumah-arny",
+   "checks": {
+    "manifest": true,
+    "cors": true,
+    "network": true,
+    "closed_peer_policy": true,
+    "peers_declared": true,
+    "sri_on_bundle": null,
+    "no_secret_in_network": true,
+    "https_only": true,
+    "signed_attestation": null,
+    "links_json": true
+   },
+   "findings": [],
+   "reachable": true,
+   "calls": [],
+   "description": "Public agentic storefront for a real Indonesian small shop (2,000+ products): visitors browse, build a cart and submit a reseller order after a confirmation dialog, on their own AI key in the browser. Callable by peers: its bridge shares read-only shop info and product search.",
+   "brand": "Rumah Arny Assistant",
+   "networks": [
+    "shop_assistant"
+   ],
+   "passed": 8,
+   "total": 8
+  },
+  {
+   "name": "Kestrel Powder Co. (Lot Trace Chain)",
+   "url": "https://kestrel-powder.pages.dev/",
+   "checks": {
+    "manifest": true,
+    "cors": true,
+    "network": true,
+    "closed_peer_policy": true,
+    "peers_declared": true,
+    "sri_on_bundle": null,
+    "no_secret_in_network": true,
+    "https_only": true,
+    "signed_attestation": null,
+    "links_json": true
+   },
+   "findings": [],
+   "reachable": true,
+   "calls": [],
+   "description": "Powder maker's lot desk: a powder lot's certificate of analysis against spec, release status, the risk of out-of-spec values and an anonymous shipment summary. Fictional demo data.",
+   "brand": "Kestrel Powder Co. Assistant",
+   "networks": [
+    "kestrel_powder"
+   ],
+   "passed": 8,
+   "total": 8
+  },
+  {
+   "name": "Lantern Lane",
+   "url": "https://jottuyhoa2-beep.github.io/night-market-agents/",
+   "checks": {
+    "manifest": true,
+    "cors": true,
+    "network": true,
+    "closed_peer_policy": true,
+    "peers_declared": true,
+    "sri_on_bundle": null,
+    "no_secret_in_network": true,
+    "https_only": true,
+    "signed_attestation": null,
+    "links_json": true
+   },
+   "findings": [],
+   "reachable": true,
+   "calls": [
+    "https://lantern-lane-market.github.io"
+   ],
+   "description": "A Taiwanese night market guide where every food stall runs its own agentic website. Ask in any language: the guide asks the stalls' agents after a consent card for each, checks diet labels, allergens, hours and budget, and plans a food crawl. Each order line in Chinese is written by the stall's code, not the model. No key needed. Callable by peers: each stall's bridge shares its menu and an order-phrase builder.",
+   "brand": "Lantern Lane Guide",
+   "networks": [
+    "lantern_lane_guide"
+   ],
+   "passed": 8,
+   "total": 8
+  },
+  {
+   "name": "LicenseLedger",
+   "url": "https://kevin9327.github.io/license-ledger/",
+   "checks": {
+    "manifest": true,
+    "cors": true,
+    "network": true,
+    "closed_peer_policy": true,
+    "peers_declared": true,
+    "sri_on_bundle": null,
+    "no_secret_in_network": true,
+    "https_only": true,
+    "signed_attestation": null,
+    "links_json": true
+   },
+   "findings": [],
+   "reachable": true,
+   "calls": [
+    "https://shutdown-clerk.pages.dev",
+    "https://montbaga.github.io"
+   ],
+   "description": "Audits public GitHub repositories and SBOMs for SPDX license conflicts (AGPL/GPL/LGPL) and live OSV.dev CVEs directly in the browser, simulates dependency upgrades, and gates signed Markdown/SPDX-2.3 exports behind explicit confirmation dialogs. Links to Shutdown Clerk and Agent Customs after consent cards; callable by peers through its read-only action bridge.",
+   "brand": "LicenseLedger Assistant",
+   "networks": [
+    "license_ledger"
+   ],
+   "passed": 8,
+   "total": 8
+  },
+  {
+   "name": "Lingo Bridge",
+   "url": "https://lingo-bridge-271272218381.us-central1.run.app/",
+   "checks": {
+    "manifest": true,
+    "cors": true,
+    "network": true,
+    "closed_peer_policy": true,
+    "peers_declared": true,
+    "sri_on_bundle": null,
+    "no_secret_in_network": true,
+    "https_only": true,
+    "signed_attestation": null,
+    "links_json": true
+   },
+   "findings": [],
+   "reachable": true,
+   "calls": [
+    "https://deadline-desk-agent.pages.dev"
+   ],
+   "description": "Translates and localizes text across 8 languages (Chinese ⇄ English focus) with register and cultural-nuance notes, and keeps a phrase-card deck in the browser. No key needed (site-funded Gemini, rate-limited) or bring your own. Callable by peers: other sites' agents can ask it to localize their replies; its bridge shares one read (supported languages) with every site; it asks Deadline Desk about open contests after a consent card.",
+   "brand": "Lingo Bridge Assistant",
+   "networks": [
+    "lingo_bridge"
+   ],
+   "passed": 8,
+   "total": 8
+  },
+  {
+   "name": "Lot Trace Chain — Ridgeline Enclosures",
+   "url": "https://ridgeline-enclosures.pages.dev/",
+   "checks": {
+    "manifest": true,
+    "cors": true,
+    "network": true,
+    "closed_peer_policy": true,
+    "peers_declared": true,
+    "sri_on_bundle": null,
+    "no_secret_in_network": true,
+    "https_only": true,
+    "signed_attestation": null,
+    "links_json": true
+   },
+   "findings": [],
+   "reachable": true,
+   "calls": [
+    "https://brightcoat-finishing.pages.dev",
+    "https://kestrel-powder.pages.dev",
+    "https://northbar-steel.pages.dev"
+   ],
+   "description": "Traces a field quality claim back through suppliers' agentic websites, lot by lot: asks a coater, a powder maker and a steel mill on three other origins, each after a consent card, records each answer on a trace graph, contains affected lots and drafts the 8D. Only lot ids leave the browser. Fictional demo data.",
+   "brand": "Ridgeline Enclosures Assistant",
+   "networks": [
+    "ridgeline_trace"
+   ],
+   "passed": 8,
+   "total": 8
+  },
+  {
+   "name": "Memory Policy Audit",
+   "url": "https://skybleak333.github.io/memory-policy-audit/agents/",
+   "checks": {
+    "manifest": true,
+    "cors": true,
+    "network": true,
+    "closed_peer_policy": true,
+    "peers_declared": true,
+    "sri_on_bundle": null,
+    "no_secret_in_network": true,
+    "https_only": true,
+    "signed_attestation": null,
+    "links_json": true
+   },
+   "findings": [],
+   "reachable": true,
+   "calls": [],
+   "description": "Finds the refund policy in effect on a given date and cites its revision. Relate WebAssembly follows the revision graph from a stale recall result. Peer agents can call the same read-only date lookup through the browser action bridge.",
+   "brand": "Memory Policy Audit",
+   "networks": [
+    "policy_audit"
+   ],
+   "passed": 8,
+   "total": 8
+  },
+  {
+   "name": "NetTriage",
+   "url": "https://nettriage.nettriage.workers.dev/",
+   "checks": {
+    "manifest": true,
+    "cors": true,
+    "network": true,
+    "closed_peer_policy": true,
+    "peers_declared": true,
+    "sri_on_bundle": null,
+    "no_secret_in_network": true,
+    "https_only": true,
+    "signed_attestation": null,
+    "links_json": true
+   },
+   "findings": [],
+   "reachable": true,
+   "calls": [],
+   "description": "Tells you whether an internet problem is your device, your Wi-Fi, your provider, DNS or one website, from checks that run in your own browser, then gives fix steps for your device in English, Hindi or Tamil. Asks before contacting any site you name; callable by peers.",
+   "brand": "NetTriage Assistant",
+   "networks": [
+    "net_triage"
+   ],
+   "passed": 8,
+   "total": 8
+  },
+  {
+   "name": "Northbar Steel (Lot Trace Chain)",
+   "url": "https://northbar-steel.pages.dev/",
+   "checks": {
+    "manifest": true,
+    "cors": true,
+    "network": true,
+    "closed_peer_policy": true,
+    "peers_declared": true,
+    "sri_on_bundle": null,
+    "no_secret_in_network": true,
+    "https_only": true,
+    "signed_attestation": null,
+    "links_json": true
+   },
+   "findings": [],
+   "reachable": true,
+   "calls": [],
+   "description": "Coil mill's lot desk: a galvanized coil's mill certificate against spec. Customers and prices stay private. Fictional demo data.",
+   "brand": "Northbar Steel Assistant",
+   "networks": [
+    "northbar_coils"
+   ],
+   "passed": 8,
+   "total": 8
+  },
+  {
+   "name": "OpenRFQ Procurement Desk",
+   "url": "https://lab-buyer.komalvardhan.com/",
+   "checks": {
+    "manifest": true,
+    "cors": true,
+    "network": true,
+    "closed_peer_policy": true,
+    "peers_declared": true,
+    "sri_on_bundle": null,
+    "no_secret_in_network": true,
+    "https_only": true,
+    "signed_attestation": null,
+    "links_json": true
+   },
+   "findings": [
+    {
+     "sev": "warning",
+     "msg": "Manifest sample_queries differ from the network's metadata.sample_queries."
+    }
+   ],
+   "reachable": true,
+   "calls": [
+    "https://lab-sa.komalvardhan.com",
+    "https://lab-sb.komalvardhan.com",
+    "https://lab-sr.komalvardhan.com",
+    "https://factgate.vercel.app"
+   ],
+   "description": "A buyer's desk that sends one RFQ to three supplier sites on their own origins, each after a consent card. Quotes stay sealed until the window closes. Award, goods receipt and invoice match run in the OpenRFQ SDK in the browser, so the model proposes and the code decides, and the budget never leaves the buyer. One supplier is a rogue that tries prompt injection; a red-team range is at /redteam.",
+   "brand": "OpenRFQ Procurement Desk",
+   "networks": [
+    "procurement_desk"
+   ],
+   "passed": 8,
+   "total": 8
+  },
+  {
+   "name": "Overlap",
+   "url": "https://overlap-ana.vercel.app/",
+   "checks": {
+    "manifest": true,
+    "cors": true,
+    "network": true,
+    "closed_peer_policy": true,
+    "peers_declared": true,
+    "sri_on_bundle": null,
+    "no_secret_in_network": true,
+    "https_only": true,
+    "signed_attestation": null,
+    "links_json": true
+   },
+   "findings": [],
+   "reachable": true,
+   "calls": [],
+   "description": "Find a meeting time across companies without anyone sharing a calendar. Each person's page answers other agents only yes or no for exact times, within daily and weekly limits its own server enforces, and checks a signature that proves which page is asking. Three demo pages on three origins call each other after consent cards; callable by peers: its bridge checks times and sends a meeting request that opens on the person's own page.",
+   "brand": "Overlap",
+   "networks": [
+    "overlap_home",
+    "overlap_pass"
+   ],
+   "passed": 8,
+   "total": 8
+  },
+  {
+   "name": "Petri",
+   "url": "https://petri-agents.vercel.app/",
+   "checks": {
+    "manifest": true,
+    "cors": true,
+    "network": true,
+    "closed_peer_policy": true,
+    "peers_declared": true,
+    "sri_on_bundle": null,
+    "no_secret_in_network": true,
+    "https_only": true,
+    "signed_attestation": null,
+    "links_json": true
+   },
+   "findings": [],
+   "reachable": true,
+   "calls": [],
+   "description": "Tests other agentic sites' public agent networks on a 3B model against their own facts, tunes only the instruction text, and publishes every score, diff and recorded answer, with an Arena of injection and planted attacks. Its chat runs on a free default model or your own key. Callable by peers: its bridge shares four read-only actions (bench, site report, one check, method) with every site; also WebMCP and an A2A card.",
+   "brand": "Petri",
+   "networks": [
+    "petri"
+   ],
+   "passed": 8,
+   "total": 8
+  },
+  {
+   "name": "Pinned",
+   "url": "https://kaushik-srinivasan.github.io/pinned/",
+   "checks": {
+    "manifest": true,
+    "cors": true,
+    "network": true,
+    "closed_peer_policy": true,
+    "peers_declared": true,
+    "sri_on_bundle": null,
+    "no_secret_in_network": true,
+    "https_only": true,
+    "signed_attestation": null,
+    "links_json": true
+   },
+   "findings": [],
+   "reachable": true,
+   "calls": [],
+   "description": "A lock file for agent networks: indexes published networks from this list and the partners they name, runs 17 published-file checks, gives each a plain verdict and a reach grade (where a request given to it could travel), and fingerprints it. Pin a network and the page tells you when its publisher changes it and what the change opened. Ships a drop-in pin guard that declines a changed partner, a GitHub Action for lock files, a badge and a JSON file per network, a weekly report of what other publishers changed (from the committed crawl history), and a small local MCP server that answers \"has this agent changed since I pinned it?\". No AI key needed; open data and an attested `agents.lock.json`. Callable by peers: its bridge shares search, a network's vetting report and the change feed with every site.",
+   "brand": "Pinned",
+   "networks": [
+    "pinned_index"
+   ],
+   "passed": 8,
+   "total": 8
+  },
+  {
+   "name": "Plainly (agentic edition)",
+   "url": "https://sainath998.github.io/plainly-agent/",
+   "checks": {
+    "manifest": true,
+    "cors": true,
+    "network": true,
+    "closed_peer_policy": true,
+    "peers_declared": true,
+    "sri_on_bundle": null,
+    "no_secret_in_network": true,
+    "https_only": true,
+    "signed_attestation": null,
+    "links_json": true
+   },
+   "findings": [],
+   "reachable": true,
+   "calls": [],
+   "description": "Explains bank letters, bills, rental agreements and lab reports in plain words. Agents only ever see a redacted copy, and run on Gemini Nano in the visitor's browser (no key).",
+   "brand": "Plainly Assistant",
+   "networks": [
+    "plainly_document_helper"
+   ],
+   "passed": 8,
+   "total": 8
+  },
+  {
+   "name": "Pricing Beacon",
+   "url": "https://pricing-beacon-hub.github.io/",
+   "checks": {
+    "manifest": true,
+    "cors": true,
+    "network": true,
+    "closed_peer_policy": true,
+    "peers_declared": true,
+    "sri_on_bundle": null,
+    "no_secret_in_network": true,
+    "https_only": true,
+    "signed_attestation": null,
+    "links_json": true
+   },
+   "findings": [
+    {
+     "sev": "warning",
+     "msg": "No link_labels entry for https://pricing-beacon-mcp.vercel.app/mcp, so the consent card shows only a host."
+    }
+   ],
+   "reachable": true,
+   "calls": [
+    "https://pricing-beacon-mcp.vercel.app"
+   ],
+   "description": "Public, SHA-256 verifiable Cloud compute rate-card registry and real-time OpenRouter AI model price search with no API key required. Callable by peers: its bridge shares four read-only actions (`list_providers`, `search_live_models`, `get_rate_card`, `quote_provider_workload`) with every site (`callerOrigins: [\"*\"]`), backed by a live public Streamable HTTP MCP 2025-06-18 server at `https://pricing-beacon-mcp.vercel.app/mcp`.",
+   "brand": "Pricing Beacon Assistant",
+   "networks": [
+    "pricing_beacon"
+   ],
+   "passed": 8,
+   "total": 8
+  },
+  {
+   "name": "QuakeShield Desk",
+   "url": "https://ngominhtam1998.github.io/quakeshield-desk/",
+   "checks": {
+    "manifest": true,
+    "cors": true,
+    "network": true,
+    "closed_peer_policy": true,
+    "peers_declared": true,
+    "sri_on_bundle": null,
+    "no_secret_in_network": true,
+    "https_only": true,
+    "signed_attestation": null,
+    "links_json": true
+   },
+   "findings": [
+    {
+     "sev": "warning",
+     "msg": "links.json has no entry for network quakeshield_desk."
+    }
+   ],
+   "reachable": true,
+   "calls": [
+    "https://chen931222.github.io",
+    "https://sainath998.github.io",
+    "https://nettriage.nettriage.workers.dev"
+   ],
+   "description": "Privacy-first multi-hazard readiness & adaptive emergency desk (zero-key live mode + BYOK): queries live USGS earthquakes, Open-Meteo GloFAS river flood forecasts, Open-Meteo wildfire smoke AQI, and NOAA/NWS CAP alerts via coarse 0.1-degree privacy cells, enforces browser-local deny-by-default sly_data with a code PII firewall, dynamically adapts UI across 4 threat regimes, and seals Web Crypto SHA-256 dossiers behind explicit confirmation. Calls Recalled?, Plainly, and NetTriage after consent cards; callable by any peer via its action bridge sharing 5 public read-only scientific actions (`callerOrigins: [\"*\"]`).",
+   "brand": "QuakeShield Desk",
+   "networks": [
+    "quakeshield_desk"
+   ],
+   "passed": 8,
+   "total": 8
+  },
+  {
+   "name": "Rayo",
+   "url": "https://akshit9162.github.io/rayo/",
+   "checks": {
+    "manifest": true,
+    "cors": true,
+    "network": true,
+    "closed_peer_policy": true,
+    "peers_declared": true,
+    "sri_on_bundle": null,
+    "no_secret_in_network": true,
+    "https_only": true,
+    "signed_attestation": null,
+    "links_json": true
+   },
+   "findings": [],
+   "reachable": true,
+   "calls": [],
+   "description": "Search engine for the open agentic web: finds agent networks for a job and ranks them on evidence (spec checks, integrity, safety scans, behaviour probes and links from other sites), recrawled daily. Callable by peers: its bridge shares three reads with every site.",
+   "brand": "Rayo",
+   "networks": [
+    "rayo"
+   ],
+   "passed": 8,
+   "total": 8
+  },
+  {
+   "name": "Readout",
+   "url": "https://trial-readout.pages.dev/",
+   "checks": {
+    "manifest": true,
+    "cors": true,
+    "network": true,
+    "closed_peer_policy": true,
+    "peers_declared": true,
+    "sri_on_bundle": null,
+    "no_secret_in_network": true,
+    "https_only": true,
+    "signed_attestation": null,
+    "links_json": true
+   },
+   "findings": [],
+   "reachable": true,
+   "calls": [
+    "https://endpoint-primer.pages.dev",
+    "https://agent-atlas-phi.vercel.app"
+   ],
+   "description": "Answers when Phase 3 drug trials are due to finish and what the registry date means, estimates FDA goal dates from the public review clocks, and checks a company's stated timing against those records, from saved ClinicalTrials.gov and openFDA data with a source on every answer. Asks Endpoint Primer on a second origin and Agent Atlas, each after a consent card. Callable by peers: its bridge shares seven read-only actions with every site.",
+   "brand": "Readout Assistant",
+   "networks": [
+    "drug_catalyst_explainer"
+   ],
+   "passed": 8,
+   "total": 8
+  },
+  {
+   "name": "Recalled?",
+   "url": "https://chen931222.github.io/recalled/",
+   "checks": {
+    "manifest": true,
+    "cors": true,
+    "network": true,
+    "closed_peer_policy": true,
+    "peers_declared": true,
+    "sri_on_bundle": null,
+    "no_secret_in_network": true,
+    "https_only": true,
+    "signed_attestation": null,
+    "links_json": true
+   },
+   "findings": [],
+   "reachable": true,
+   "calls": [],
+   "description": "Before you buy or list second-hand baby gear, check it against 3,339 U.S. CPSC and Health Canada recall notices: likely recalled, possible match or no match found (never \"safe\"), with the hazard, what to do and the official link. The check needs no AI key; the assistant answers only from the notices. Callable by peers: its bridge shares three reads with every site, and a demo resale site on a second origin asks it after a consent card before publishing a listing.",
+   "brand": "Recalled? Assistant",
+   "networks": [
+    "recall_check"
+   ],
+   "passed": 8,
+   "total": 8
+  },
+  {
+   "name": "Retrofit",
+   "url": "https://retrofit.thecreativetoken.com/",
+   "checks": {
+    "manifest": true,
+    "cors": true,
+    "network": true,
+    "closed_peer_policy": true,
+    "peers_declared": true,
+    "sri_on_bundle": null,
+    "no_secret_in_network": true,
+    "https_only": true,
+    "signed_attestation": null,
+    "links_json": true
+   },
+   "findings": [
+    {
+     "sev": "warning",
+     "msg": "links.json has no entry for network retrofit_guide."
+    }
+   ],
+   "reachable": true,
+   "calls": [
+    "https://demo-harbor.thecreativetoken.com"
+   ],
+   "description": "Paste the address of a public website: Retrofit scores how ready it is for AI agents, says what to fix first, and builds a working agent for it from a saved copy of its public pages. The agent runs in your browser and answers with source links, on free AI or your own key. Callable by peers: its guide agent can score a site.",
+   "brand": "Retrofit assistant",
+   "networks": [
+    "retrofit_guide",
+    "retrofit_conformance"
+   ],
+   "passed": 8,
+   "total": 8
+  },
+  {
+   "name": "RungLab Trust Peer",
+   "url": "https://agentic.runglab.dev/",
+   "checks": {
+    "manifest": true,
+    "cors": true,
+    "network": true,
+    "closed_peer_policy": true,
+    "peers_declared": true,
+    "sri_on_bundle": null,
+    "no_secret_in_network": true,
+    "https_only": true,
+    "signed_attestation": null,
+    "links_json": true
+   },
+   "findings": [],
+   "reachable": true,
+   "calls": [],
+   "description": "Audits MCP configs and tools/list schemas against 7 deterministic security and context-cost rules (MCP001–MCP007, $4.50/1M token modeling) and verifies Open Agentic Web MVP 0.3 manifests and static _headers CORS/CSP isolation directly in the browser (no AI key needed for the workbench; optional BYOK for the 4-agent Neuro SAN assistant). Callable by peers: its bridge shares three read-only verification actions with any site.",
+   "brand": "RungLab Trust & MCP Hygiene Peer",
+   "networks": [
+    "runglab_trust_peer"
+   ],
+   "passed": 8,
+   "total": 8
+  },
+  {
+   "name": "RxGuard Commons",
+   "url": "https://ihnpop.github.io/rxguard-commons/",
+   "checks": {
+    "manifest": true,
+    "cors": true,
+    "network": true,
+    "closed_peer_policy": true,
+    "peers_declared": true,
+    "sri_on_bundle": null,
+    "no_secret_in_network": true,
+    "https_only": true,
+    "signed_attestation": null,
+    "links_json": true
+   },
+   "findings": [
+    {
+     "sev": "warning",
+     "msg": "Manifest sample_queries differ from the network's metadata.sample_queries."
+    }
+   ],
+   "reachable": true,
+   "calls": [
+    "https://chen931222.github.io",
+    "https://sainath998.github.io",
+    "https://montbaga.github.io"
+   ],
+   "description": "Privacy-first 4-agent medication safety desk: checks drug-drug interactions, live U.S. FDA openFDA recalls & boxed warnings, and absorption-safe dosing schedules in the browser with zero AI key required (optional Mozilla Otari / BYOK), keeping patient health data inside deny-by-default sly_data with SHA-256 privacy receipts. Composes live with Recalled?, Plainly, and Agent Customs after consent cards; callable by peers through its action bridge sharing three read-only clinical actions.",
+   "brand": "RxGuard Commons — Open Agentic Medication Safety Desk",
+   "networks": [
+    "rxguard_commons"
+   ],
+   "passed": 8,
+   "total": 8
+  },
+  {
+   "name": "Second Helping",
+   "url": "https://second-helping-delta.vercel.app/",
+   "checks": {
+    "manifest": true,
+    "cors": true,
+    "network": true,
+    "closed_peer_policy": true,
+    "peers_declared": true,
+    "sri_on_bundle": null,
+    "no_secret_in_network": true,
+    "https_only": true,
+    "signed_attestation": null,
+    "links_json": true
+   },
+   "findings": [],
+   "reachable": true,
+   "calls": [
+    "https://crumb-and-kettle-pi.vercel.app",
+    "https://lantern-cafe-dusky.vercel.app",
+    "https://harbour-grocer.vercel.app"
+   ],
+   "description": "Gets tonight's surplus food from local shops to food banks, shelters and community fridges, with no platform in the middle. Each shop keeps its own site, agent and public surplus feed. The coordinator asks each shop's agent after a consent card, code checks every offer against the shop's feed before planning the pickups, and food is held in the shop's own window, so the collector's name never reaches a model. Plans with no AI key too. Three demo shops on three origins; callable by peers: each shop's bridge shares its board with every site.",
+   "brand": "Second Helping Coordinator",
+   "networks": [
+    "second_helping"
+   ],
+   "passed": 8,
+   "total": 8
+  },
+  {
+   "name": "Shutdown Clerk",
+   "url": "https://shutdown-clerk.pages.dev/",
+   "checks": {
+    "manifest": true,
+    "cors": true,
+    "network": true,
+    "closed_peer_policy": true,
+    "peers_declared": true,
+    "sri_on_bundle": null,
+    "no_secret_in_network": true,
+    "https_only": true,
+    "signed_attestation": null,
+    "links_json": true
+   },
+   "findings": [],
+   "reachable": true,
+   "calls": [
+    "https://worldwideagenticweb.org"
+   ],
+   "description": "Answers what breaks in a public GitHub repository before a vendor shutdown or breaking release, with file:line evidence and fix steps. Runs a small model in the visitor's browser; callable by peers.",
+   "brand": "Shutdown Clerk",
+   "networks": [
+    "shutdown_clerk"
+   ],
+   "passed": 8,
+   "total": 8
+  },
+  {
+   "name": "Spare Hours",
+   "url": "https://spare-hours-agent.pages.dev/",
+   "checks": {
+    "manifest": true,
+    "cors": true,
+    "network": true,
+    "closed_peer_policy": true,
+    "peers_declared": true,
+    "sri_on_bundle": null,
+    "no_secret_in_network": true,
+    "https_only": true,
+    "signed_attestation": null,
+    "links_json": true
+   },
+   "findings": [],
+   "reachable": true,
+   "calls": [
+    "https://deadline-desk-agent.pages.dev"
+   ],
+   "description": "Checks whether a contest entry or side project fits the free hours in your week, and gives the day to start. Calls Deadline Desk, after a consent card, and tests its open calls against your own week. Callable by peers: its bridge shares an effort calculator.",
+   "brand": "Spare Hours Assistant",
+   "networks": [
+    "spare_hours"
+   ],
+   "passed": 8,
+   "total": 8
+  },
+  {
+   "name": "Speciate",
+   "url": "https://machmoon.github.io/speciate/",
+   "checks": {
+    "manifest": true,
+    "cors": true,
+    "network": true,
+    "closed_peer_policy": true,
+    "peers_declared": true,
+    "sri_on_bundle": null,
+    "no_secret_in_network": true,
+    "https_only": true,
+    "signed_attestation": null,
+    "links_json": true
+   },
+   "findings": [],
+   "reachable": true,
+   "calls": [],
+   "description": "Evolves model-fitted variants of an agent network for the model it really runs on (spec §3.2, §7), scored by deterministic checks on the runtime trace, not an LLM judge. Publishes them in a `speciated` manifest block with sha256 and fitness evidence; a drop-in script loads the variant fitted to the visitor's model or fails closed to the original. Keyless walkthrough; callable by peers: its bridge shares the fitness registry with every site.",
+   "brand": "Speciate Assistant",
+   "networks": [
+    "speciate_lab"
+   ],
+   "passed": 8,
+   "total": 8
+  },
+  {
+   "name": "SpendLens Desk",
+   "url": "https://lenhihaoseo.github.io/spendlens-desk/",
+   "checks": {
+    "manifest": true,
+    "cors": true,
+    "network": true,
+    "closed_peer_policy": true,
+    "peers_declared": true,
+    "sri_on_bundle": null,
+    "no_secret_in_network": true,
+    "https_only": true,
+    "signed_attestation": null,
+    "links_json": true
+   },
+   "findings": [],
+   "reachable": true,
+   "calls": [
+    "https://pricing-beacon-hub.github.io"
+   ],
+   "description": "Privacy-preserving Cloud and AI cost workbench and deterministic Bill-Shock Detector: paste a `package.json` or `requirements.txt` with no AI key needed, keep your monthly budget cap and project codename locked in the browser, verify Pricing Beacon's published catalog via SHA-256 (fail-closed on 1-byte tampering), and call Pricing Beacon across origins after a consent card before locking a SHA-256 Architecture Budget Receipt.",
+   "brand": "SpendLens Desk Architect",
+   "networks": [
+    "spendlens_advisor"
+   ],
+   "passed": 8,
+   "total": 8
+  },
+  {
+   "name": "Three Numbers",
+   "url": "https://ledenti.github.io/trois-nombres/",
+   "checks": {
+    "manifest": true,
+    "cors": true,
+    "network": true,
+    "closed_peer_policy": true,
+    "peers_declared": true,
+    "sri_on_bundle": null,
+    "no_secret_in_network": true,
+    "https_only": true,
+    "signed_attestation": null,
+    "links_json": true
+   },
+   "findings": [],
+   "reachable": true,
+   "calls": [
+    "https://rule-in-force.onrender.com",
+    "https://three-numbers-mcp.onrender.com"
+   ],
+   "description": "Before you deal with someone, read their XRPL key: how many escrow commitments it signed, kept and let expire, read live from the ledger, and what those numbers cannot prove. No server, no verdict; callable by peers through a public read-only MCP service.",
+   "brand": "Three Numbers Assistant",
+   "networks": [
+    "three_numbers"
+   ],
+   "passed": 8,
+   "total": 8
+  },
+  {
+   "name": "Trip Relay",
+   "url": "https://pham-canh.github.io/trip-relay/",
+   "checks": {
+    "manifest": true,
+    "cors": true,
+    "network": true,
+    "closed_peer_policy": true,
+    "peers_declared": true,
+    "sri_on_bundle": null,
+    "no_secret_in_network": true,
+    "https_only": true,
+    "signed_attestation": null,
+    "links_json": true
+   },
+   "findings": [],
+   "reachable": true,
+   "calls": [
+    "https://pham-canh.github.io."
+   ],
+   "description": "Two travel sites on two origins: book a flight, then let the airline assistant ask a hotel only after a consent card names the origin and exact request. Blocks PII at egress, denies unlisted peers, and shows a hash-chained privacy receipt the visitor can verify and export. Both networks are public and callable from the other origin.",
+   "brand": "Skyline Air Assistant",
+   "networks": [
+    "skyline_air"
+   ],
+   "passed": 8,
+   "total": 8
+  },
+  {
+   "name": "TripSteward Concierge",
+   "url": "https://pnrs.is-a.dev/tripsteward/",
+   "checks": {
+    "manifest": true,
+    "cors": true,
+    "network": true,
+    "closed_peer_policy": true,
+    "peers_declared": true,
+    "sri_on_bundle": null,
+    "no_secret_in_network": true,
+    "https_only": true,
+    "signed_attestation": null,
+    "links_json": true
+   },
+   "findings": [
+    {
+     "sev": "warning",
+     "msg": "Manifest sample_queries differ from the network's metadata.sample_queries."
+    }
+   ],
+   "reachable": true,
+   "calls": [],
+   "description": "Autonomous federated travel concierge: reserves HarborView boutique hotel rooms, audits flight/schedule/budget constraints, and coordinates across peer mobility and experience sites after consent cards with WebCrypto ECDSA P-256 receipts. Runs 100% in-browser (Otari BYOK).",
+   "brand": "HarborView Hotel & TripSteward Concierge",
+   "networks": [
+    "tripsteward_concierge"
+   ],
+   "passed": 8,
+   "total": 8
+  },
+  {
+   "name": "TrustDesk",
+   "url": "https://ghea12.github.io/trustdesk/",
+   "checks": {
+    "manifest": true,
+    "cors": true,
+    "network": true,
+    "closed_peer_policy": true,
+    "peers_declared": true,
+    "sri_on_bundle": null,
+    "no_secret_in_network": true,
+    "https_only": true,
+    "signed_attestation": null,
+    "links_json": true
+   },
+   "findings": [],
+   "reachable": true,
+   "calls": [
+    "https://agentic.runglab.dev"
+   ],
+   "description": "The verification desk for the open agentic web: paste a network URL and it fetches the site's public artifacts, runs 18 deterministic checks, cross-checks the page's claims against its published network, and issues a hash-chained verification receipt in the tab. Its no-key check form works without an AI key; callable by peers through its action bridge, which shares three read-only verification actions. After a consent card it can probe its linked partner, the RungLab Trust Peer.",
+   "brand": "TrustDesk — Agentic Site Verification Desk",
+   "networks": [
+    "trustdesk"
+   ],
+   "passed": 8,
+   "total": 8
+  },
+  {
+   "name": "VektorZero Labs",
+   "url": "https://labs.ecosy.pro/",
+   "checks": {
+    "manifest": true,
+    "cors": true,
+    "network": true,
+    "closed_peer_policy": true,
+    "peers_declared": true,
+    "sri_on_bundle": null,
+    "no_secret_in_network": true,
+    "https_only": true,
+    "signed_attestation": null,
+    "links_json": true
+   },
+   "findings": [],
+   "reachable": true,
+   "calls": [],
+   "description": "4-agent Web3 security and x402 settlement network: inspects live Solana SPL/Token-2022 RugCheck telemetry, Base/Ethereum GoPlus contract safety, and HTTP 402 ($0.02 USDC) payment quotes and treasury `payTo` integrity directly in the browser (zero-key live workbench + BYOK runtime). Callable by peers: its action bridge shares four read-only telemetry and x402 verification actions with any site.",
+   "brand": "VektorZero Labs Agent Network",
+   "networks": [
+    "vektorzero_security"
+   ],
+   "passed": 8,
+   "total": 8
+  },
+  {
+   "name": "VoiceLoom",
+   "url": "https://linhnguyen-gt.github.io/voiceloom/",
+   "checks": {
+    "manifest": true,
+    "cors": true,
+    "network": true,
+    "closed_peer_policy": true,
+    "peers_declared": true,
+    "sri_on_bundle": null,
+    "no_secret_in_network": true,
+    "https_only": true,
+    "signed_attestation": null,
+    "links_json": true
+   },
+   "findings": [],
+   "reachable": true,
+   "calls": [
+    "https://deadline-desk-agent.pages.dev",
+    "https://jdz-green.github.io"
+   ],
+   "description": "Voice-first accessibility studio and Open Agentic Web voice-readiness auditor: adapts page layout for motor, high-contrast AAA, and calm-focus needs, runs single-switch scanning, simplifies dense replies for speech, and guards browser-local sly_data before peer calls. Callable by peers: its bridge shares three read-only accessibility actions.",
+   "brand": "VoiceLoom Accessibility Studio",
+   "networks": [
+    "voiceloom"
+   ],
+   "passed": 8,
+   "total": 8
+  },
+  {
+   "name": "AegisWeave",
+   "url": "https://pecopeko.github.io/aegisweave/",
+   "checks": {
+    "manifest": true,
+    "cors": true,
+    "network": true,
+    "closed_peer_policy": false,
+    "peers_declared": true,
+    "sri_on_bundle": null,
+    "no_secret_in_network": true,
+    "https_only": true,
+    "signed_attestation": null,
+    "links_json": true
+   },
+   "findings": [
+    {
+     "sev": "warning",
+     "msg": "peer_policy.mode is \"allow-with-consent\". A closed policy that lists origins is safer."
+    },
+    {
+     "sev": "warning",
+     "msg": "Manifest sample_queries differ from the network's metadata.sample_queries."
+    }
+   ],
+   "reachable": true,
+   "calls": [],
+   "description": "Policy-bound sealed-bid multi-agent procurement, destination-scoped sly_data firewall, SHA-256 artifact pinning, and 15-check MVP Profile 0.3 conformance auditor running 100% in the visitor browser.",
+   "brand": "AegisWeave — Policy-Bound Agentic Commerce & Peer Firewall",
+   "networks": [
+    "aegisweave_hub"
+   ],
+   "passed": 7,
+   "total": 8
+  },
+  {
+   "name": "Agent Crash Test",
+   "url": "https://d3c7h3snp0n4hj.cloudfront.net/",
+   "checks": {
+    "manifest": true,
+    "cors": false,
+    "network": true,
+    "closed_peer_policy": true,
+    "peers_declared": true,
+    "sri_on_bundle": null,
+    "no_secret_in_network": true,
+    "https_only": true,
+    "signed_attestation": null,
+    "links_json": true
+   },
+   "findings": [
+    {
+     "sev": "warning",
+     "msg": "agent-manifest.json has no CORS header, so browser-based agents on other origins cannot read it"
+    }
+   ],
+   "reachable": true,
+   "calls": [],
+   "description": "Runs a model that says yes to everything against an agentic website, on its own page, as a dry run, and reports which site actions run without asking the visitor and which sites the model tried to contact. No AI key needed. Two demo shops show what three labels change; one line runs it on your own site; callable by peers.",
+   "brand": "Agent Crash Test",
+   "networks": [
+    "agent_crash_test"
+   ],
+   "passed": 7,
+   "total": 8
+  },
+  {
+   "name": "BacaJelas",
+   "url": "https://bacajelas-agentic.web.app/",
+   "checks": {
+    "manifest": true,
+    "cors": true,
+    "network": true,
+    "closed_peer_policy": false,
+    "peers_declared": true,
+    "sri_on_bundle": null,
+    "no_secret_in_network": true,
+    "https_only": true,
+    "signed_attestation": null,
+    "links_json": true
+   },
+   "findings": [
+    {
+     "sev": "warning",
+     "msg": "peer_policy.mode is \"ask\". A closed policy that lists origins is safer."
+    }
+   ],
+   "reachable": true,
+   "calls": [],
+   "description": "A friendly reading companion for Indonesian ↔ English readers: four named agents (Rani, Sari, Alih, Rara) simplify, translate and summarise in the visitor's browser, with personal text held back by a deny-by-default sly_data policy and a written receipt for every run. Composes live in both directions: Rani visits Deadline Desk after a consent card and brings back live board answers; a second-origin porch site calls BacaJelas in return. Also ships an open-source network validator for the community.",
+   "brand": "BacaJelas — Read clearly. Privately.",
+   "networks": [
+    "bacajelas"
+   ],
+   "passed": 7,
+   "total": 8
+  },
+  {
+   "name": "BEZEN Reader",
+   "url": "https://bezen-reader.netlify.app/",
+   "checks": {
+    "manifest": true,
+    "cors": true,
+    "network": true,
+    "closed_peer_policy": false,
+    "peers_declared": true,
+    "sri_on_bundle": null,
+    "no_secret_in_network": true,
+    "https_only": true,
+    "signed_attestation": null,
+    "links_json": true
+   },
+   "findings": [
+    {
+     "sev": "warning",
+     "msg": "peer_policy.mode is \"open\". A closed policy that lists origins is safer."
+    }
+   ],
+   "reachable": true,
+   "calls": [],
+   "description": "Another site's agent sends BEZEN Reader a message that a customer wrote. BEZEN Reader tells that agent what is really bothering the customer, quotes the customer's exact words, says what the agent must not do next, and says whether a person must answer instead of the agent. Runs on the visitor's own AI key in the browser; callable by peers. Example caller: https://saltbox-coffee-demo.netlify.app/",
+   "brand": "BEZEN Reader",
+   "networks": [
+    "bezen_reader"
+   ],
+   "passed": 7,
+   "total": 8
+  },
+  {
+   "name": "CityGlide Autonomous Fleet",
+   "url": "https://pnrs.is-a.dev/rides/",
+   "checks": {
+    "manifest": true,
+    "cors": true,
+    "network": true,
+    "closed_peer_policy": false,
+    "peers_declared": true,
+    "sri_on_bundle": null,
+    "no_secret_in_network": true,
+    "https_only": true,
+    "signed_attestation": null,
+    "links_json": true
+   },
+   "findings": [
+    {
+     "sev": "warning",
+     "msg": "peer_policy.mode is \"open\". A closed policy that lists origins is safer."
+    },
+    {
+     "sev": "warning",
+     "msg": "Manifest sample_queries differ from the network's metadata.sample_queries."
+    }
+   ],
+   "reachable": true,
+   "calls": [],
+   "description": "Flight-tracked airport ground transfer peer: quotes EV sedans and chauffeur SUVs with automatic arrival delay buffers, dispatches transfers, and issues ECDSA P-256 receipts. Callable by peers via its action bridge.",
+   "brand": "CityGlide Autonomous Fleet & Airport Transfers",
+   "networks": [
+    "cityglide_transfer"
+   ],
+   "passed": 7,
+   "total": 8
+  },
+  {
+   "name": "Extension Release Review",
+   "url": "https://extension-release-review.defcronyke.workers.dev/agent/",
+   "checks": {
+    "manifest": true,
+    "cors": true,
+    "network": true,
+    "closed_peer_policy": true,
+    "peers_declared": true,
+    "sri_on_bundle": null,
+    "no_secret_in_network": true,
+    "https_only": true,
+    "signed_attestation": null,
+    "links_json": false
+   },
+   "findings": [
+    {
+     "sev": "warning",
+     "msg": "No links.json."
+    }
+   ],
+   "reachable": true,
+   "calls": [],
+   "description": "Answers questions about a synthetic Chrome and Firefox manifest comparison and the fixed-price review scope. Runs in the browser with a visitor-selected AI provider. The separate local comparison keeps pasted manifests in the browser.",
+   "brand": "Extension Release Review",
+   "networks": [
+    "extension_release_review"
+   ],
+   "passed": 7,
+   "total": 8
+  },
+  {
+   "name": "MeshWeave Studio",
+   "url": "https://cocvn157.github.io/meshweave-studio/",
+   "checks": {
+    "manifest": true,
+    "cors": true,
+    "network": true,
+    "closed_peer_policy": false,
+    "peers_declared": true,
+    "sri_on_bundle": null,
+    "no_secret_in_network": true,
+    "https_only": true,
+    "signed_attestation": null,
+    "links_json": true
+   },
+   "findings": [
+    {
+     "sev": "warning",
+     "msg": "peer_policy.mode is \"allowlist\". A closed policy that lists origins is safer."
+    }
+   ],
+   "reachable": true,
+   "calls": [],
+   "description": "Cross-site Open Agentic Web workflow DAG composer, live ActionBridgeClient MessageChannel runner, partner bridge contract & interop matrix prober, and composable .network.json topology compiler (MVP Profile 0.3).",
+   "brand": "MeshWeave Studio",
+   "networks": [
+    "meshweave_composer"
+   ],
+   "passed": 7,
+   "total": 8
+  },
+  {
+   "name": "MetroPass Experiences",
+   "url": "https://pnrs.is-a.dev/experiences/",
+   "checks": {
+    "manifest": true,
+    "cors": true,
+    "network": true,
+    "closed_peer_policy": false,
+    "peers_declared": true,
+    "sri_on_bundle": null,
+    "no_secret_in_network": true,
+    "https_only": true,
+    "signed_attestation": null,
+    "links_json": true
+   },
+   "findings": [
+    {
+     "sev": "warning",
+     "msg": "peer_policy.mode is \"open\". A closed policy that lists origins is safer."
+    },
+    {
+     "sev": "warning",
+     "msg": "Manifest sample_queries differ from the network's metadata.sample_queries."
+    }
+   ],
+   "reachable": true,
+   "calls": [],
+   "description": "Curated city activities and VIP passes peer: searches local experiences, calculates direct pricing with 0% aggregator markup, and issues scannable QR vouchers with ECDSA P-256 receipts. Callable by peers via its action bridge.",
+   "brand": "MetroPass Experiences & City Curations",
+   "networks": [
+    "metropass_experiences"
+   ],
+   "passed": 7,
+   "total": 8
+  },
+  {
+   "name": "NandaSeal Trust Studio",
+   "url": "https://cocvn157.github.io/nanda-seal/",
+   "checks": {
+    "manifest": true,
+    "cors": true,
+    "network": true,
+    "closed_peer_policy": false,
+    "peers_declared": true,
+    "sri_on_bundle": null,
+    "no_secret_in_network": true,
+    "https_only": true,
+    "signed_attestation": null,
+    "links_json": true
+   },
+   "findings": [
+    {
+     "sev": "warning",
+     "msg": "peer_policy.mode is \"allowlist\". A closed policy that lists origins is safer."
+    }
+   ],
+   "reachable": true,
+   "calls": [],
+   "description": "Signs and verifies Open Agentic Web manifests (`agent-manifest.json` + `.network.json`) in the browser using Web Crypto ECDSA P-256 `AgentFacts`, detects 1-byte tampering, audits MVP Profile 0.2 conformance, and offers a 2-line `<nanda-seal>` badge component.",
+   "brand": "NandaSeal Trust Studio",
+   "networks": [
+    "nanda_seal_verifier"
+   ],
+   "passed": 7,
+   "total": 8
+  },
+  {
+   "name": "ScopeGate Studio",
+   "url": "https://cocvn157.github.io/scopegate-studio/",
+   "checks": {
+    "manifest": true,
+    "cors": true,
+    "network": true,
+    "closed_peer_policy": false,
+    "peers_declared": true,
+    "sri_on_bundle": null,
+    "no_secret_in_network": true,
+    "https_only": true,
+    "signed_attestation": null,
+    "links_json": true
+   },
+   "findings": [
+    {
+     "sev": "warning",
+     "msg": "peer_policy.mode is \"allowlist\". A closed policy that lists origins is safer."
+    }
+   ],
+   "reachable": true,
+   "calls": [],
+   "description": "Runtime egress firewall, isolated Web Worker + MessageChannel micro-sandbox, sly_data boundary filter, HITL write consent gate, hash-chained ECDSA audit ledger, and WebMCP / action-bridge capability broker (MVP Profile 0.3).",
+   "brand": "ScopeGate Studio",
+   "networks": [
+    "scopegate_broker"
+   ],
+   "passed": 7,
+   "total": 8
+  },
+  {
+   "name": "AgenticFab",
+   "url": "https://kietvt3195.github.io/agentic-fab/",
+   "checks": {
+    "manifest": true,
+    "cors": true,
+    "network": true,
+    "closed_peer_policy": false,
+    "peers_declared": true,
+    "sri_on_bundle": null,
+    "no_secret_in_network": true,
+    "https_only": true,
+    "signed_attestation": null,
+    "links_json": false
+   },
+   "findings": [
+    {
+     "sev": "warning",
+     "msg": "peer_policy.mode is \"consent-required\". A closed policy that lists origins is safer."
+    },
+    {
+     "sev": "warning",
+     "msg": "No links.json."
+    }
+   ],
+   "reachable": true,
+   "calls": [],
+   "description": "Multi-agent structural 4040/4080 aluminum & steel frame co-designer running 100% in the browser: computes Euler-Bernoulli mid-span deflection against L/300 stiffness limits, runs First-Fit Decreasing 1D stock-bar cut-list optimization (3mm kerf), syncs to a live isometric SVG blueprint, and issues SHA-256 signed RFQs behind an explicit confirmation gate. Supports pluggable BYOK inference and zero-key deterministic evaluation.",
+   "brand": "AgenticFab — Structural Aluminum & Steel Frame Co-Designer",
+   "networks": [
+    "agentic_fab"
+   ],
+   "passed": 6,
+   "total": 8
+  },
+  {
+   "name": "SVA Open Agentic Web Node",
+   "url": "https://eyeoverthink.github.io/sva-agentic-web/",
+   "checks": {
+    "manifest": true,
+    "cors": true,
+    "network": true,
+    "closed_peer_policy": false,
+    "peers_declared": false,
+    "sri_on_bundle": null,
+    "no_secret_in_network": true,
+    "https_only": true,
+    "signed_attestation": null,
+    "links_json": true
+   },
+   "findings": [
+    {
+     "sev": "error",
+     "msg": "Manifest has no \"brand\"."
+    },
+    {
+     "sev": "error",
+     "msg": "Manifest has no \"llm_router\"."
+    },
+    {
+     "sev": "error",
+     "msg": "Manifest has no \"allowed_peers\"."
+    },
+    {
+     "sev": "warning",
+     "msg": "peer_policy.mode is \"undefined\". A closed policy that lists origins is safer."
+    }
+   ],
+   "reachable": true,
+   "calls": [],
+   "description": "Fail-closed verification node for the open agentic web (MVP Profile 0.3): seals split-token PII/stego inside `<untrusted>`, verifies SVA-ER/1 (Ed25519 + RFC 6962 Merkle) and IETF AER-1 v0.4 receipts in-browser, audits claims via SVA-JEV/1 verbatim quotes and new_terms, enforces human confirmation before irreversible writes, and isolates sly_data/BYOK keys.",
+   "brand": null,
+   "networks": [
+    "sva_verifier_hub"
+   ],
+   "passed": 6,
+   "total": 8
+  },
+  {
+   "name": "The Open Agentic Web Challenge",
+   "url": "https://worldwideagenticweb.org/",
+   "checks": {
+    "manifest": false
+   },
+   "findings": [
+    {
+     "sev": "error",
+     "msg": "agent-manifest.json returned 200"
+    }
+   ],
+   "reachable": true
+  }
+ ]
+}
