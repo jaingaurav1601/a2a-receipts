@@ -1,0 +1,16 @@
+{
+  "prod": {
+    "desk": "https://a2a-receipts-desk.netlify.app",
+    "bids": "https://a2a-peer-bids.netlify.app",
+    "spec": "https://a2a-peer-spec.netlify.app",
+    "delivery": "https://a2a-peer-delivery.netlify.app",
+    "lab": "https://a2a-peer-lab.netlify.app"
+  },
+  "local": {
+    "desk": "http://localhost:9100",
+    "bids": "http://localhost:9101",
+    "spec": "http://localhost:9102",
+    "delivery": "http://localhost:9103",
+    "lab": "http://localhost:9104"
+  }
+}

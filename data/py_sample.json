@@ -1,0 +1,989 @@
+{
+  "specialist": "conductor",
+  "version": "0.1.0",
+  "package_id": "PKG-SWGR-480",
+  "findings": [],
+  "result": {
+    "headline": [
+      "Fully scoped bids: FICT-C.",
+      "Submittal: 3 deviation(s), 3 item(s) need review. Do not approve as submitted.",
+      "Delivery: 2 PO(s) late, 0 at risk on history, 0 with thin float.",
+      "Award recommendation: FICT-C (person to confirm)."
+    ],
+    "specialists": [
+      {
+        "specialist": "bid_leveling",
+        "version": "0.1.0",
+        "package_id": "PKG-SWGR-480",
+        "findings": [
+          {
+            "id": "FICT-A-excl-S6",
+            "statement": "Alder Electric (fictional) excludes S6 (Installation supervision by manufacturer technician (3 days)). Price is not comparable until this is priced.",
+            "sources": [
+              {
+                "document": "FICT-A.txt",
+                "locator": "line 17 (Exclusions)",
+                "quote": "Installation supervision (S6)"
+              },
+              {
+                "document": "rfq_scope.csv",
+                "locator": "S6",
+                "quote": "Installation supervision by manufacturer technician (3 days)"
+              }
+            ],
+            "confidence": 0.95,
+            "needs_human": false
+          },
+          {
+            "id": "FICT-A-excl-S7",
+            "statement": "Alder Electric (fictional) excludes S7 (Spare parts kit (breaker trip units x2, fuses x12)). Price is not comparable until this is priced.",
+            "sources": [
+              {
+                "document": "FICT-A.txt",
+                "locator": "line 18 (Exclusions)",
+                "quote": "Spare parts (S7)"
+              },
+              {
+                "document": "rfq_scope.csv",
+                "locator": "S7",
+                "quote": "Spare parts kit (breaker trip units x2, fuses x12)"
+              }
+            ],
+            "confidence": 0.95,
+            "needs_human": false
+          },
+          {
+            "id": "FICT-A-excl-S9",
+            "statement": "Alder Electric (fictional) excludes S9 (Training for 6 operators (1 day)). Price is not comparable until this is priced.",
+            "sources": [
+              {
+                "document": "FICT-A.txt",
+                "locator": "line 19 (Exclusions)",
+                "quote": "Training (S9)"
+              },
+              {
+                "document": "rfq_scope.csv",
+                "locator": "S9",
+                "quote": "Training for 6 operators (1 day)"
+              }
+            ],
+            "confidence": 0.95,
+            "needs_human": false
+          },
+          {
+            "id": "FICT-A-term-2",
+            "statement": "Alder Electric (fictional) commercial term affects scope: work left to others.",
+            "sources": [
+              {
+                "document": "FICT-A.txt",
+                "locator": "line 23 (Commercial conditions)",
+                "quote": "Offloading by others if crane required"
+              }
+            ],
+            "confidence": 0.9,
+            "needs_human": false
+          },
+          {
+            "id": "FICT-B-excl-S3",
+            "statement": "Birchline Power (fictional) excludes S3 (Integrated power metering on every feeder). Price is not comparable until this is priced.",
+            "sources": [
+              {
+                "document": "FICT-B.txt",
+                "locator": "line 15 (Exclusions)",
+                "quote": "Power metering (S3) by others"
+              },
+              {
+                "document": "rfq_scope.csv",
+                "locator": "S3",
+                "quote": "Integrated power metering on every feeder"
+              }
+            ],
+            "confidence": 0.95,
+            "needs_human": false
+          },
+          {
+            "id": "FICT-B-excl-S7",
+            "statement": "Birchline Power (fictional) excludes S7 (Spare parts kit (breaker trip units x2, fuses x12)). Price is not comparable until this is priced.",
+            "sources": [
+              {
+                "document": "FICT-B.txt",
+                "locator": "line 17 (Exclusions)",
+                "quote": "Spare parts (S7)"
+              },
+              {
+                "document": "rfq_scope.csv",
+                "locator": "S7",
+                "quote": "Spare parts kit (breaker trip units x2, fuses x12)"
+              }
+            ],
+            "confidence": 0.95,
+            "needs_human": false
+          },
+          {
+            "id": "FICT-B-excl-S8",
+            "statement": "Birchline Power (fictional) excludes S8 (Seismic anchorage certification, Zone 4). Price is not comparable until this is priced.",
+            "sources": [
+              {
+                "document": "FICT-B.txt",
+                "locator": "line 16 (Exclusions)",
+                "quote": "Seismic certification (S8) not included"
+              },
+              {
+                "document": "rfq_scope.csv",
+                "locator": "S8",
+                "quote": "Seismic anchorage certification, Zone 4"
+              }
+            ],
+            "confidence": 0.95,
+            "needs_human": false
+          },
+          {
+            "id": "FICT-B-silent-S6",
+            "statement": "Birchline Power (fictional) does not mention S6 (Installation supervision by manufacturer technician (3 days)), neither included nor excluded. Ask in an RFI.",
+            "sources": [
+              {
+                "document": "FICT-B.txt",
+                "locator": "Scope included list (absent)"
+              },
+              {
+                "document": "rfq_scope.csv",
+                "locator": "S6",
+                "quote": "Installation supervision by manufacturer technician (3 days)"
+              }
+            ],
+            "confidence": 0.7,
+            "needs_human": true,
+            "human_reason": "Silent omission: the bidder may have forgotten it or priced it elsewhere."
+          },
+          {
+            "id": "FICT-B-silent-S9",
+            "statement": "Birchline Power (fictional) does not mention S9 (Training for 6 operators (1 day)), neither included nor excluded. Ask in an RFI.",
+            "sources": [
+              {
+                "document": "FICT-B.txt",
+                "locator": "Scope included list (absent)"
+              },
+              {
+                "document": "rfq_scope.csv",
+                "locator": "S9",
+                "quote": "Training for 6 operators (1 day)"
+              }
+            ],
+            "confidence": 0.7,
+            "needs_human": true,
+            "human_reason": "Silent omission: the bidder may have forgotten it or priced it elsewhere."
+          },
+          {
+            "id": "FICT-B-term-1",
+            "statement": "Birchline Power (fictional) commercial term affects price: price excludes freight/tax/insurance.",
+            "sources": [
+              {
+                "document": "FICT-B.txt",
+                "locator": "line 20 (Commercial conditions)",
+                "quote": "Price excludes freight insurance"
+              }
+            ],
+            "confidence": 0.9,
+            "needs_human": false
+          },
+          {
+            "id": "FICT-B-term-2",
+            "statement": "Birchline Power (fictional) commercial term affects quality: witness attendance limited.",
+            "sources": [
+              {
+                "document": "FICT-B.txt",
+                "locator": "line 21 (Commercial conditions)",
+                "quote": "FAT witness limited to 1 attendee"
+              }
+            ],
+            "confidence": 0.9,
+            "needs_human": false
+          },
+          {
+            "id": "FICT-B-term-3",
+            "statement": "Birchline Power (fictional) commercial term affects price: price escalation clause.",
+            "sources": [
+              {
+                "document": "FICT-B.txt",
+                "locator": "line 22 (Commercial conditions)",
+                "quote": "Prices subject to copper index adjustment at shipment"
+              }
+            ],
+            "confidence": 0.9,
+            "needs_human": false
+          },
+          {
+            "id": "FICT-C-term-1",
+            "statement": "Cobalt Switchgear (fictional) commercial term affects cash flow: advance payment.",
+            "sources": [
+              {
+                "document": "FICT-C.txt",
+                "locator": "line 23 (Commercial conditions)",
+                "quote": "50% advance payment required"
+              }
+            ],
+            "confidence": 0.9,
+            "needs_human": false
+          },
+          {
+            "id": "FICT-C-term-2",
+            "statement": "Cobalt Switchgear (fictional) commercial term affects schedule: delivery contingent on buyer action.",
+            "sources": [
+              {
+                "document": "FICT-C.txt",
+                "locator": "line 24 (Commercial conditions)",
+                "quote": "Delivery date contingent on receipt of approved drawings within 10 days of order"
+              }
+            ],
+            "confidence": 0.9,
+            "needs_human": false
+          },
+          {
+            "id": "cheapest-not-comparable",
+            "statement": "Lowest quote FICT-B (Birchline Power (fictional), $378,500) covers 5/10 scope items. It is not the lowest price for the full scope. No unit prices were given, so the gap cannot be priced here.",
+            "sources": [
+              {
+                "document": "FICT-B.txt",
+                "locator": "Total price and scope list"
+              }
+            ],
+            "confidence": 0.9,
+            "needs_human": false
+          },
+          {
+            "id": "award-recommendation",
+            "statement": "Recommend FICT-C (Cobalt Switchgear (fictional)) subject to negotiating its conditions. It costs 20.2% more than the lowest quote (FICT-B, $378,500), which covers only 5/10 items. The premium is not a like-for-like gap because the missing items were not priced.",
+            "sources": [
+              {
+                "document": "FICT-A.txt",
+                "locator": "Total price and scope list"
+              },
+              {
+                "document": "FICT-B.txt",
+                "locator": "Total price and scope list"
+              },
+              {
+                "document": "FICT-C.txt",
+                "locator": "Total price and scope list"
+              }
+            ],
+            "confidence": 0.8,
+            "needs_human": true,
+            "human_reason": "Award is a person's decision; confirm conditions and the unpriced scope of cheaper bids."
+          }
+        ],
+        "result": {
+          "recommendation": {
+            "award": "FICT-C",
+            "reasons": [
+              "FICT-C covers all 10 scope items; no exclusions or silent gaps.",
+              "It costs 20.2% more than the lowest quote (FICT-B, $378,500), which covers only 5/10 items. The premium is not a like-for-like gap because the missing items were not priced.",
+              "Negotiate before award: advance payment (50% advance payment required).",
+              "Negotiate before award: delivery contingent on buyer action (Delivery date contingent on receipt of approved drawings within 10 days of order)."
+            ],
+            "ranking": [
+              "FICT-C",
+              "FICT-A",
+              "FICT-B"
+            ]
+          },
+          "scope_items": 10,
+          "bids": [
+            {
+              "bid": "FICT-A",
+              "vendor": "Alder Electric (fictional)",
+              "price_usd": 412000.0,
+              "lead_weeks": 26,
+              "scope_covered": 7,
+              "scope_total": 10,
+              "coverage_pct": 70.0,
+              "missing_scope": [
+                "S6",
+                "S7",
+                "S9"
+              ],
+              "terms": [
+                {
+                  "term": "price validity",
+                  "impact": "price",
+                  "text": "Price valid 30 days"
+                },
+                {
+                  "term": "work left to others",
+                  "impact": "scope",
+                  "text": "Offloading by others if crane required"
+                }
+              ],
+              "comparable_as_quoted": false
+            },
+            {
+              "bid": "FICT-B",
+              "vendor": "Birchline Power (fictional)",
+              "price_usd": 378500.0,
+              "lead_weeks": 34,
+              "scope_covered": 5,
+              "scope_total": 10,
+              "coverage_pct": 50.0,
+              "missing_scope": [
+                "S3",
+                "S6",
+                "S7",
+                "S8",
+                "S9"
+              ],
+              "terms": [
+                {
+                  "term": "price excludes freight/tax/insurance",
+                  "impact": "price",
+                  "text": "Price excludes freight insurance"
+                },
+                {
+                  "term": "witness attendance limited",
+                  "impact": "quality",
+                  "text": "FAT witness limited to 1 attendee"
+                },
+                {
+                  "term": "price escalation clause",
+                  "impact": "price",
+                  "text": "Prices subject to copper index adjustment at shipment"
+                }
+              ],
+              "comparable_as_quoted": false
+            },
+            {
+              "bid": "FICT-C",
+              "vendor": "Cobalt Switchgear (fictional)",
+              "price_usd": 455000.0,
+              "lead_weeks": 22,
+              "scope_covered": 10,
+              "scope_total": 10,
+              "coverage_pct": 100.0,
+              "missing_scope": [],
+              "terms": [
+                {
+                  "term": "advance payment",
+                  "impact": "cash flow",
+                  "text": "50% advance payment required"
+                },
+                {
+                  "term": "delivery contingent on buyer action",
+                  "impact": "schedule",
+                  "text": "Delivery date contingent on receipt of approved drawings within 10 days of order"
+                }
+              ],
+              "comparable_as_quoted": true
+            }
+          ],
+          "fully_scoped_bids": [
+            "FICT-C"
+          ],
+          "lowest_fully_scoped": "FICT-C",
+          "note": "Scope gaps are not priced: bids carry no unit prices, so adjustments would be guesses."
+        },
+        "model": "rules-v0.1 (deterministic, no LLM)",
+        "run_cost_usd": 0.0,
+        "latency_s": 0.0004
+      },
+      {
+        "specialist": "spec_compliance",
+        "version": "0.1.0",
+        "package_id": "PKG-SWGR-480",
+        "findings": [
+          {
+            "id": "spec-2.1.1",
+            "statement": "Clause 2.1.1 is not addressed in the submittal.",
+            "sources": [
+              {
+                "document": "spec_26_24_13.txt",
+                "locator": "clause 2.1.1",
+                "quote": "Voltage: 480V, 3-phase, 3-wire plus ground."
+              }
+            ],
+            "confidence": 0.85,
+            "needs_human": true,
+            "human_reason": "Submittal is silent on a spec requirement."
+          },
+          {
+            "id": "spec-2.1.2",
+            "statement": "Main bus material is aluminum in the submittal but the spec requires copper.",
+            "sources": [
+              {
+                "document": "spec_26_24_13.txt",
+                "locator": "clause 2.1.2",
+                "quote": "Main bus: 3200A minimum, copper."
+              },
+              {
+                "document": "submittal_C_revA.txt",
+                "locator": "item 1",
+                "quote": "Main bus: aluminum, rated 3200A."
+              }
+            ],
+            "confidence": 0.97,
+            "needs_human": false
+          },
+          {
+            "id": "spec-2.2.2",
+            "statement": "Ground-fault protection is offered on the main only; the spec requires it on feeders at or above the stated rating too.",
+            "sources": [
+              {
+                "document": "spec_26_24_13.txt",
+                "locator": "clause 2.2.2",
+                "quote": "Ground-fault protection shall be provided on all feeders of 1000A and above and on the main."
+              },
+              {
+                "document": "submittal_C_revA.txt",
+                "locator": "item 3",
+                "quote": "Feeder breakers: molded-case, 800A. Ground-fault protection: main only."
+              }
+            ],
+            "confidence": 0.93,
+            "needs_human": false
+          },
+          {
+            "id": "spec-2.3.1",
+            "statement": "Metering accuracy is class 1; the spec requires class 0.5 or better (lower is more accurate).",
+            "sources": [
+              {
+                "document": "spec_26_24_13.txt",
+                "locator": "clause 2.3.1",
+                "quote": "Each feeder shall have revenue-grade metering, accuracy class 0.5 or better."
+              },
+              {
+                "document": "submittal_C_revA.txt",
+                "locator": "item 4",
+                "quote": "Metering: class 1.0 on each feeder."
+              }
+            ],
+            "confidence": 0.96,
+            "needs_human": false
+          },
+          {
+            "id": "spec-2.4.1",
+            "statement": "Submittal adds rear access where the spec calls for front-accessible equipment. Rear access can change room clearances and layout.",
+            "sources": [
+              {
+                "document": "spec_26_24_13.txt",
+                "locator": "clause 2.4.1",
+                "quote": "NEMA 1 enclosure, front-accessible."
+              },
+              {
+                "document": "submittal_C_revA.txt",
+                "locator": "item 5",
+                "quote": "Enclosure: NEMA 1, front and rear access."
+              }
+            ],
+            "confidence": 0.6,
+            "needs_human": true,
+            "human_reason": "Needs an engineer to confirm the electrical room can take rear access."
+          },
+          {
+            "id": "spec-2.6.1",
+            "statement": "Factory witness test is offered. Attendance is limited to 1; the spec sets no limit, so ask whether that suits the owner and engineer.",
+            "sources": [
+              {
+                "document": "spec_26_24_13.txt",
+                "locator": "clause 2.6.1",
+                "quote": "Factory witness testing is required before shipment."
+              },
+              {
+                "document": "submittal_C_revA.txt",
+                "locator": "item 7",
+                "quote": "Factory witness test: offered, 1 attendee."
+              }
+            ],
+            "confidence": 0.7,
+            "needs_human": true,
+            "human_reason": "Attendance limit is a commercial point for the owner."
+          }
+        ],
+        "result": {
+          "clauses_checked": 9,
+          "compliant": 3,
+          "deviations": 3,
+          "needs_review": 3,
+          "clauses": [
+            {
+              "clause": "2.1.1",
+              "topic": "voltage",
+              "status": "not_addressed"
+            },
+            {
+              "clause": "2.1.2",
+              "topic": "bus",
+              "status": "deviation",
+              "submittal_item": "1"
+            },
+            {
+              "clause": "2.1.3",
+              "topic": "sccr",
+              "status": "ok",
+              "submittal_item": "2"
+            },
+            {
+              "clause": "2.2.1",
+              "topic": "breaker",
+              "status": "ok",
+              "submittal_item": "3"
+            },
+            {
+              "clause": "2.2.2",
+              "topic": "ground_fault",
+              "status": "deviation",
+              "submittal_item": "3"
+            },
+            {
+              "clause": "2.3.1",
+              "topic": "metering",
+              "status": "deviation",
+              "submittal_item": "4"
+            },
+            {
+              "clause": "2.4.1",
+              "topic": "enclosure",
+              "status": "unclear",
+              "submittal_item": "5"
+            },
+            {
+              "clause": "2.5.1",
+              "topic": "seismic",
+              "status": "ok",
+              "submittal_item": "6"
+            },
+            {
+              "clause": "2.6.1",
+              "topic": "witness",
+              "status": "unclear",
+              "submittal_item": "7"
+            }
+          ],
+          "recommendation": "Do not approve as submitted."
+        },
+        "model": "rules-v0.1 (deterministic, no LLM)",
+        "run_cost_usd": 0.0,
+        "latency_s": 0.0003
+      },
+      {
+        "specialist": "delivery_risk",
+        "version": "0.1.0",
+        "package_id": "PKG-SWGR-480",
+        "findings": [
+          {
+            "id": "PO-1002-late",
+            "statement": "PO-1002 Transformers is expected 2027-11-30 (46 weeks from order) but is needed 2027-06-30: 153 days late. Downstream work affected: T07 Transformer delivery. Suggested: ask FICT-A for an expedited slot or partial shipment to recover 153 days.",
+            "sources": [
+              {
+                "document": "purchase_orders.csv",
+                "locator": "row 3 (PO-1002)",
+                "quote": "quoted_lead_weeks=46; order 2027-01-12; needed 2027-06-30"
+              },
+              {
+                "document": "schedule.csv",
+                "locator": "task T06",
+                "quote": "Order transformers 2027-01-10 to 2027-01-12"
+              },
+              {
+                "document": "schedule.csv",
+                "locator": "task T07",
+                "quote": "Transformer delivery 2027-01-13 to 2027-06-30"
+              }
+            ],
+            "confidence": 0.93,
+            "needs_human": false
+          },
+          {
+            "id": "PO-1004-late",
+            "statement": "PO-1004 Generators is expected 2027-10-25 (38 weeks from order) but is needed 2027-08-10: 76 days late. Downstream work affected: T10 Generator hookup. Suggested: ask FICT-A for an expedited slot or partial shipment to recover 76 days.",
+            "sources": [
+              {
+                "document": "purchase_orders.csv",
+                "locator": "row 5 (PO-1004)",
+                "quote": "quoted_lead_weeks=38; order 2027-02-01; needed 2027-08-10"
+              },
+              {
+                "document": "schedule.csv",
+                "locator": "task T09",
+                "quote": "Generators delivery 2027-02-01 to 2027-08-10"
+              }
+            ],
+            "confidence": 0.93,
+            "needs_human": false
+          },
+          {
+            "id": "sched-T07",
+            "statement": "Schedule task T07 (Transformer delivery) finishes 2027-06-30, but the PO lead time implies 2027-11-30. The schedule is optimistic.",
+            "sources": [
+              {
+                "document": "schedule.csv",
+                "locator": "task T07",
+                "quote": "finish 2027-06-30"
+              },
+              {
+                "document": "purchase_orders.csv",
+                "locator": "PO-1002",
+                "quote": "quoted_lead_weeks=46"
+              }
+            ],
+            "confidence": 0.9,
+            "needs_human": false
+          },
+          {
+            "id": "sched-T09",
+            "statement": "Schedule task T09 (Generators delivery) finishes 2027-08-10, but the PO lead time implies 2027-10-25. The schedule is optimistic.",
+            "sources": [
+              {
+                "document": "schedule.csv",
+                "locator": "task T09",
+                "quote": "finish 2027-08-10"
+              },
+              {
+                "document": "purchase_orders.csv",
+                "locator": "PO-1004",
+                "quote": "quoted_lead_weeks=38"
+              }
+            ],
+            "confidence": 0.9,
+            "needs_human": false
+          }
+        ],
+        "result": {
+          "pos_checked": 4,
+          "late": 2,
+          "thin": 0,
+          "at_risk": 0,
+          "ranking": [
+            "PO-1002",
+            "PO-1004"
+          ],
+          "pos": [
+            {
+              "po": "PO-1002",
+              "item": "Transformers",
+              "vendor": "FICT-A",
+              "value_usd": 610000.0,
+              "order_date": "2027-01-12",
+              "lead_weeks": 46,
+              "expected_arrival": "2027-11-30",
+              "needed_on_site": "2027-06-30",
+              "float_days": -153,
+              "status": "late",
+              "p50_arrival": "2028-02-08",
+              "p90_arrival": "2028-04-23",
+              "p90_float_days": -298,
+              "downstream": [
+                "T07"
+              ],
+              "priority_score": 596,
+              "suggested_actions": [
+                "ask FICT-A for an expedited slot or partial shipment to recover 153 days",
+                "request a quote from a second source with a shorter lead time",
+                "re-baseline the need date or resequence the 1 dependent task(s)"
+              ]
+            },
+            {
+              "po": "PO-1004",
+              "item": "Generators",
+              "vendor": "FICT-A",
+              "value_usd": 720000.0,
+              "order_date": "2027-02-01",
+              "lead_weeks": 38,
+              "expected_arrival": "2027-10-25",
+              "needed_on_site": "2027-08-10",
+              "float_days": -76,
+              "status": "late",
+              "p50_arrival": "2027-12-10",
+              "p90_arrival": "2028-02-04",
+              "p90_float_days": -178,
+              "downstream": [
+                "T10"
+              ],
+              "priority_score": 356,
+              "suggested_actions": [
+                "ask FICT-A for an expedited slot or partial shipment to recover 76 days",
+                "request a quote from a second source with a shorter lead time",
+                "re-baseline the need date or resequence the 1 dependent task(s)"
+              ]
+            },
+            {
+              "po": "PO-1001",
+              "item": "Switchgear 480V",
+              "vendor": "FICT-C",
+              "value_usd": 455000.0,
+              "order_date": "2027-01-30",
+              "lead_weeks": 22,
+              "expected_arrival": "2027-07-03",
+              "needed_on_site": "2027-08-20",
+              "float_days": 48,
+              "status": "ok",
+              "p50_arrival": "2027-07-13",
+              "p90_arrival": "2027-07-30",
+              "p90_float_days": 21
+            },
+            {
+              "po": "PO-1003",
+              "item": "Cable and tray",
+              "vendor": "FICT-B",
+              "value_usd": 180000.0,
+              "order_date": "2027-05-01",
+              "lead_weeks": 8,
+              "expected_arrival": "2027-06-26",
+              "needed_on_site": "2027-08-15",
+              "float_days": 50,
+              "status": "ok",
+              "p50_arrival": "2027-06-26",
+              "p90_arrival": "2027-07-05",
+              "p90_float_days": 41
+            }
+          ],
+          "assumption": "Lead time counted in calendar weeks from PO order date; delay is not modelled beyond that."
+        },
+        "model": "rules-v0.1 (deterministic, no LLM)",
+        "run_cost_usd": 0.0,
+        "latency_s": 0.0005
+      },
+      {
+        "specialist": "lead_time_forecast",
+        "version": "0.1.0",
+        "package_id": "PKG-SWGR-480",
+        "findings": [
+          {
+            "id": "lt-Switchgear 480V",
+            "statement": "Switchgear 480V: quoted 22 weeks, history suggests 19.9 to 25.9 weeks (median 23.5) from 30 records (category). Typical slip is 1.5 weeks over the quote.",
+            "sources": [
+              {
+                "document": "lead_time_history.csv",
+                "locator": "30 records, category switchgear"
+              }
+            ],
+            "confidence": 0.85,
+            "needs_human": false
+          },
+          {
+            "id": "lt-Transformers",
+            "statement": "Transformers: quoted 46 weeks, history suggests 43.6 to 66.8 weeks (median 56.0) from 30 records (category). Typical slip is 10.0 weeks over the quote.",
+            "sources": [
+              {
+                "document": "lead_time_history.csv",
+                "locator": "30 records, category transformer"
+              }
+            ],
+            "confidence": 0.85,
+            "needs_human": false
+          },
+          {
+            "id": "lt-Cable and tray",
+            "statement": "Cable and tray: quoted 8 weeks, history suggests 8.0 to 9.3 weeks (median 8.0) from 30 records (category).",
+            "sources": [
+              {
+                "document": "lead_time_history.csv",
+                "locator": "30 records, category cable"
+              }
+            ],
+            "confidence": 0.85,
+            "needs_human": false
+          },
+          {
+            "id": "lt-Generators",
+            "statement": "Generators: quoted 38 weeks, history suggests 34.7 to 52.6 weeks (median 44.7) from 30 records (category). Typical slip is 6.7 weeks over the quote.",
+            "sources": [
+              {
+                "document": "lead_time_history.csv",
+                "locator": "30 records, category generator"
+              }
+            ],
+            "confidence": 0.85,
+            "needs_human": false
+          }
+        ],
+        "result": {
+          "forecasts": [
+            {
+              "item": "Switchgear 480V",
+              "category": "switchgear",
+              "basis": "category",
+              "samples": 30,
+              "quoted_weeks": 22.0,
+              "p10_weeks": 19.9,
+              "p50_weeks": 23.5,
+              "p90_weeks": 25.9
+            },
+            {
+              "item": "Transformers",
+              "category": "transformer",
+              "basis": "category",
+              "samples": 30,
+              "quoted_weeks": 46.0,
+              "p10_weeks": 43.6,
+              "p50_weeks": 56.0,
+              "p90_weeks": 66.8
+            },
+            {
+              "item": "Cable and tray",
+              "category": "cable",
+              "basis": "category",
+              "samples": 30,
+              "quoted_weeks": 8.0,
+              "p10_weeks": 8.0,
+              "p50_weeks": 8.0,
+              "p90_weeks": 9.3
+            },
+            {
+              "item": "Generators",
+              "category": "generator",
+              "basis": "category",
+              "samples": 30,
+              "quoted_weeks": 38.0,
+              "p10_weeks": 34.7,
+              "p50_weeks": 44.7,
+              "p90_weeks": 52.6
+            }
+          ],
+          "method": "Empirical 10th/50th/90th percentile of actual/quoted ratio, scaled to the quote.",
+          "limit": "Ranges describe the history file supplied. They do not model the specific vendor, season or market."
+        },
+        "model": "rules-v0.1 (deterministic, no LLM)",
+        "run_cost_usd": 0.0,
+        "latency_s": 0.0002
+      }
+    ],
+    "cross_findings": [
+      {
+        "id": "cross-bid-submittal",
+        "statement": "FICT-C (Cobalt Switchgear (fictional)) is the fully scoped bid, but its own submittal has 3 deviation(s) from the spec. Its price is only valid for the compliant design; get a priced revised submittal before award.",
+        "sources": [
+          {
+            "document": "FICT-C.txt",
+            "locator": "Scope list"
+          },
+          {
+            "document": "submittal_C_revA.txt",
+            "locator": "Whole submittal"
+          }
+        ],
+        "confidence": 0.85,
+        "needs_human": false
+      }
+    ],
+    "human_handoff": [
+      {
+        "id": "FICT-B-silent-S6",
+        "statement": "Birchline Power (fictional) does not mention S6 (Installation supervision by manufacturer technician (3 days)), neither included nor excluded. Ask in an RFI.",
+        "sources": [
+          {
+            "document": "FICT-B.txt",
+            "locator": "Scope included list (absent)"
+          },
+          {
+            "document": "rfq_scope.csv",
+            "locator": "S6",
+            "quote": "Installation supervision by manufacturer technician (3 days)"
+          }
+        ],
+        "confidence": 0.7,
+        "needs_human": true,
+        "human_reason": "Silent omission: the bidder may have forgotten it or priced it elsewhere.",
+        "specialist": "bid_leveling"
+      },
+      {
+        "id": "FICT-B-silent-S9",
+        "statement": "Birchline Power (fictional) does not mention S9 (Training for 6 operators (1 day)), neither included nor excluded. Ask in an RFI.",
+        "sources": [
+          {
+            "document": "FICT-B.txt",
+            "locator": "Scope included list (absent)"
+          },
+          {
+            "document": "rfq_scope.csv",
+            "locator": "S9",
+            "quote": "Training for 6 operators (1 day)"
+          }
+        ],
+        "confidence": 0.7,
+        "needs_human": true,
+        "human_reason": "Silent omission: the bidder may have forgotten it or priced it elsewhere.",
+        "specialist": "bid_leveling"
+      },
+      {
+        "id": "award-recommendation",
+        "statement": "Recommend FICT-C (Cobalt Switchgear (fictional)) subject to negotiating its conditions. It costs 20.2% more than the lowest quote (FICT-B, $378,500), which covers only 5/10 items. The premium is not a like-for-like gap because the missing items were not priced.",
+        "sources": [
+          {
+            "document": "FICT-A.txt",
+            "locator": "Total price and scope list"
+          },
+          {
+            "document": "FICT-B.txt",
+            "locator": "Total price and scope list"
+          },
+          {
+            "document": "FICT-C.txt",
+            "locator": "Total price and scope list"
+          }
+        ],
+        "confidence": 0.8,
+        "needs_human": true,
+        "human_reason": "Award is a person's decision; confirm conditions and the unpriced scope of cheaper bids.",
+        "specialist": "bid_leveling"
+      },
+      {
+        "id": "spec-2.1.1",
+        "statement": "Clause 2.1.1 is not addressed in the submittal.",
+        "sources": [
+          {
+            "document": "spec_26_24_13.txt",
+            "locator": "clause 2.1.1",
+            "quote": "Voltage: 480V, 3-phase, 3-wire plus ground."
+          }
+        ],
+        "confidence": 0.85,
+        "needs_human": true,
+        "human_reason": "Submittal is silent on a spec requirement.",
+        "specialist": "spec_compliance"
+      },
+      {
+        "id": "spec-2.4.1",
+        "statement": "Submittal adds rear access where the spec calls for front-accessible equipment. Rear access can change room clearances and layout.",
+        "sources": [
+          {
+            "document": "spec_26_24_13.txt",
+            "locator": "clause 2.4.1",
+            "quote": "NEMA 1 enclosure, front-accessible."
+          },
+          {
+            "document": "submittal_C_revA.txt",
+            "locator": "item 5",
+            "quote": "Enclosure: NEMA 1, front and rear access."
+          }
+        ],
+        "confidence": 0.6,
+        "needs_human": true,
+        "human_reason": "Needs an engineer to confirm the electrical room can take rear access.",
+        "specialist": "spec_compliance"
+      },
+      {
+        "id": "spec-2.6.1",
+        "statement": "Factory witness test is offered. Attendance is limited to 1; the spec sets no limit, so ask whether that suits the owner and engineer.",
+        "sources": [
+          {
+            "document": "spec_26_24_13.txt",
+            "locator": "clause 2.6.1",
+            "quote": "Factory witness testing is required before shipment."
+          },
+          {
+            "document": "submittal_C_revA.txt",
+            "locator": "item 7",
+            "quote": "Factory witness test: offered, 1 attendee."
+          }
+        ],
+        "confidence": 0.7,
+        "needs_human": true,
+        "human_reason": "Attendance limit is a commercial point for the owner.",
+        "specialist": "spec_compliance"
+      }
+    ],
+    "handoff_count": 6,
+    "findings_total": 31
+  },
+  "model": "rules-v0.1 (deterministic, no LLM)",
+  "run_cost_usd": 0.0,
+  "latency_s": 0.0016
+}
