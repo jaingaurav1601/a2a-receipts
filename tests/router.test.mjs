@@ -1,0 +1,13 @@
+import assert from "node:assert/strict";
+import { route, buildStream } from "../src/trust/rules-router.js";
+const tools = ["bid_leveling","spec_compliance","delivery_risk","dealfinder_desk"].map((n)=>({function:{name:n}}));
+let d = route({ messages:[{role:"system",content:"s"},{role:"user",content:"Do a full review"}], tools });
+assert.deepEqual(d.toolCalls.map(c=>c.name), ["bid_leveling","spec_compliance","delivery_risk"]);
+d = route({ messages:[{role:"user",content:"find me a cheaper deal"}], tools });
+assert.ok(d.toolCalls.map(c=>c.name).includes("dealfinder_desk"));
+d = route({ messages:[{role:"user",content:"hi"}], tools:[{function:{name:"run_x"}}] });
+assert.equal(d.toolCalls[0].name,"run_x");
+assert.ok(buildStream(d).endsWith("[DONE]\n\n"));
+d = route({ messages:[{role:"user",content:"hi"},{role:"assistant",tool_calls:[{function:{name:"run_x"}}]},{role:"tool",content:JSON.stringify({ok:false,error:"Missing input: spec_text"})}], tools:[{function:{name:"run_x"}}] });
+assert.match(d.content,/could not run/);
+console.log("router ok");
