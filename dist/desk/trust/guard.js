@@ -95,7 +95,7 @@ export function attachGuard(engine, { ledger, getPolicy, getSly, onResult, onEve
     const hoconUrl = (session.fetchedUrls?.hocon || "").split("?")[0];
     const network_sha256 = netHash.get(hoconUrl) || null;
     let att = null;
-    try { const r = await realFetch(`${origin}/.well-known/a2a-receipts.${network}.json`, { cache: "no-store" }); if (r.ok) att = await r.json(); } catch { /* none */ }
+    try { const r = await realFetch(`${origin}/attest/${network}.json`, { cache: "no-store" }); if (r.ok) att = await r.json(); } catch { /* none */ }
     const pins = engine.top?.manifest?.a2a_receipts?.pinned_peer_keys || {};
     const attestation = await checkAttestation(att, { pinnedKey: pins[origin], network_sha256, bundle_integrity: session.integrity, network });
     session.__a2a = {

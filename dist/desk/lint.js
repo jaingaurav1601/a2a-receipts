@@ -57,7 +57,7 @@ export function lint(model) {
   }
   if (!model.links) add("links_missing", "warning", "links.json", "No links.json.", { kind: "set_links" });
   else for (const e of entries) if (!(model.links.networks || {})[e.name]) add("links_net_" + e.name, "warning", "links.json", `links.json has no entry for network ${e.name}.`, { kind: "set_links" });
-  if (!model.attestation) add("no_attestation", "info", ".well-known/a2a-receipts.<network>.json", "No signed attestation. Callers that pin your key cannot tell whether your network file changed after you published it.");
+  if (!model.attestation) add("no_attestation", "info", "attest/<network>.json", "No signed attestation. Callers that pin your key cannot tell whether your network file changed after you published it.");
   return issues;
 }
 
@@ -96,7 +96,7 @@ export async function loadModel(base) {
   for (const e of manifest?.networks || []) {
     const net = await get(String(e.hocon || "").replace(/^\.\//, ""));
     if (net) model.networks[e.name] = net;
-    if (!model.attestation) model.attestation = await get(`.well-known/a2a-receipts.${e.name}.json`);
+    if (!model.attestation) model.attestation = await get(`attest/${e.name}.json`);
   }
   if (manifest?.coded_tools?.bundle) model.bundle = await get(String(manifest.coded_tools.bundle).replace(/^\.\//, ""), "text");
   return model;

@@ -133,7 +133,7 @@ async function buildPeer(site, defs, { bundleNames, extraBundle = "", drift = nu
   // one attestation file per origin: {networks:{name: attestation}} would break the single-claim check,
   // so the origin file carries the claim for the first network and per-network files carry the rest.
   w(site, ".well-known/a2a-receipts.json", JSON.stringify(atts[defs[0].name], null, 2));
-  for (const d of defs) w(site, `.well-known/a2a-receipts.${d.name}.json`, JSON.stringify(atts[d.name], null, 2));
+  for (const d of defs) { w(site, `.well-known/a2a-receipts.${d.name}.json`, JSON.stringify(atts[d.name], null, 2)); w(site, `attest/${d.name}.json`, JSON.stringify(atts[d.name], null, 2)); }  // attest/ because some deploy paths drop dot folders
   if (drift) drift(site);   // edits a file after it was signed
   return { integrity };
 }

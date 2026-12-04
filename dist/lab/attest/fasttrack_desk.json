@@ -1,0 +1,11 @@
+{
+  "body": {
+    "v": "a2a-attestation/1",
+    "origin": "https://a2a-peer-lab.netlify.app",
+    "network": "fasttrack_desk",
+    "network_sha256": "e4ce933156d8b8fba196136cdb03da6fd511a1ea99596fa4a672f3564b1b0c73",
+    "bundle_integrity": "sha384-VP0aezh1tulOMPBEpdmmDzm+v8fNG90U+weGom04TQq3VTunmLp66f5iJZZ88Rkr"
+  },
+  "signer": "39a1796c7b1575486c05ceb17669300fca2639b4158ea50fe6dd254ccd6f1930",
+  "sig": "f23f56ea0d847040121181e9c09c37ec6cd0cb46de62ee180aa13ac6b7190456dd75034cd2081cb41e652e9da37c6bc4e3016a05014d1d4ea3adc8855381f808"
+}
