@@ -1,0 +1,12 @@
+import assert from "node:assert/strict";
+import { PROVIDERS, defaultProvider, RealCallProvider, SimulatedCallProvider } from "../src/desk/calling.js";
+let fetched = 0; globalThis.fetch = async () => { fetched++; throw new Error("no network in this test"); };
+assert.equal(PROVIDERS.filter((p) => p.enabled).length, 1);
+assert.ok(defaultProvider() instanceof SimulatedCallProvider);
+const ctx = { vendorName: "Vendor (fictional)", packageId: "PKG-1", issues: ["A revised submittal."] };
+const sim = await defaultProvider().place(ctx, "Ships 14 Jan.");
+assert.equal(sim.simulated, true); assert.equal(sim.transcript.at(-1).who, "Vendor (fictional) (simulated)");
+await assert.rejects(() => new RealCallProvider().place(ctx), /disabled/);
+assert.equal(new RealCallProvider().plan(ctx).script.length, 3);
+assert.equal(fetched, 0);
+console.log("calling tests passed");

@@ -28,3 +28,4 @@ pre{white-space:pre-wrap;word-break:break-word;background:#0f1720;color:#dbe7f3;
 .steps{padding-left:20px}.steps li{margin:8px 0}.steps li.done{border-left:3px solid #2e7d32;padding-left:8px;margin-left:-11px}.steps .res{margin-top:3px;color:var(--ink)}
 .steps,.steps li,.rc,.rc .why,.mono,code,pre{overflow-wrap:anywhere}pre{white-space:pre-wrap}header.top nav{display:flex;flex-wrap:wrap;gap:4px 14px}header.top nav a{margin-right:0}
 input,select{max-width:100%;box-sizing:border-box}input[size]{width:100%;max-width:520px}#board-table{font-size:.8rem}
+.ns-llmbadge{display:none !important}

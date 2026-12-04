@@ -12,6 +12,7 @@ console.log("GAUNT", JSON.stringify(await pg.evaluate(() => window.__gaunt)));
 await pg.click("#id-revoke"); console.log("REVOKED", await pg.$$eval("#id-table .cons", (l) => l.map((x) => x.textContent).join(",")));
 await pg.click("#id-restore"); console.log("RESTORED", await pg.$$eval("#id-table .cons", (l) => l.map((x) => x.textContent).join(",")));
 await pg.click("#gaunt-chase"); 
+await pg.click("#call-place"); await pg.select("#prov", "real"); await pg.click("#call-place"); console.log("CALL real", JSON.stringify(await pg.evaluate(() => window.__call)), await pg.$eval("#call-out", (e) => e.textContent.slice(0, 80))); await pg.select("#prov", "simulated"); await pg.click("#call-place"); console.log("CALL sim", JSON.stringify(await pg.evaluate(() => window.__call)));
 await pg.click("#vend-ok"); await pg.click("#vend-bec"); await new Promise((r) => setTimeout(r, 500)); console.log("VENDOR", JSON.stringify(await pg.evaluate(() => window.__vendor)), "LEDGER", await pg.evaluate(() => window.__ledger.receipts.length), "VERIFY", await pg.evaluate(async () => { const m = await import("./trust/trust.js"); return (await m.verifyBundle(window.__ledger.export())).ok; }));
 await (await pg.$("#h-gaunt")).evaluate((e) => e.scrollIntoView());
 await pg.screenshot({ path: `${out}/gauntlet${mobile ? "-m" : ""}.png`, fullPage: false });

@@ -26,7 +26,7 @@
     <div id="policy-sum" class="note"></div>
     <details><summary>Policy JSON (what each receipt hashes)</summary><pre id="policy-json"></pre></details></section>
   <section class="card" aria-labelledby="h-key"><h2 id="h-key">3. Your signing key</h2>
-    <div class="note">Ed25519, made in this browser by WebCrypto. The private key is not extractable. Public key:</div><code id="pubkey">…</code></section>
+    <div class="note">Ed25519, made in this browser by WebCrypto. The private key is not extractable. Public key (hex):</div><code id="pubkey">generating your key…</code></section>
   <section class="card" aria-labelledby="h-try"><h2 id="h-try">Try it</h2>
     <div class="row"><button class="pri" data-q="Please do a full review of the package.">Full review (3 peers)</button></div>
     <div class="note">Lab peers that should be stopped or caught:</div>
@@ -47,7 +47,7 @@
     <ol id="gaunt-steps" class="steps"></ol>
     <div id="gaunt-gate" hidden></div></section>
   <section class="card" aria-labelledby="h-chat"><h2 id="h-chat">4. Chat</h2>
-  <p class="note"><b>Router: deterministic rules, not a language model.</b> The runtime badge below says "LLM active" because it only sees a router that answers. Add your own key in the settings to use a real model.</p>
+  <p class="note"><span class="badge b-ok">Rules router, no LLM</span> <b>Replies here come from deterministic rules, not a language model.</b> The runtime's own "LLM" badge is hidden because it did not describe this router. Peer names below are read from each peer's network file; vendors and people in the demo data are fictional.</p>
   <div id="agent-app"><div data-ns-slot="header"></div><div data-ns-slot="chat"></div><div data-ns-slot="agents"></div><div data-ns-slot="settings"></div></div></section>
   <section class="card" aria-labelledby="h-led"><h2 id="h-led">5. Receipts ledger <span id="led-count" class="badge b-error">0</span></h2>
     <div class="row"><button id="dl">Download receipts (.json)</button><button id="verify">Open in verifier</button><button id="clear">Clear</button></div>
