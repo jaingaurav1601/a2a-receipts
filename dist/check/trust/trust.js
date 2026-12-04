@@ -104,6 +104,7 @@ const PII = [
 ];
 const COMMIT = [
   ["asks for an advance or deposit", /\b(wire|send|transfer|pay|remit)\b[^.\n]{0,40}\b(advance|deposit|upfront|up-front)\b/i],
+  ["changes where payment is sent", /\b(new|updated|changed|different)\s+(bank|account|iban|routing|wire)\b[^.\n]{0,60}|\b(bank|account|wire)\s+(details|number|instructions)\b[^.\n]{0,40}\b(changed|updated|new)\b/i],
   ["asks to commit funds now", /\b(pay (now|today|immediately)|commit(ted)? (the )?(funds|payment)|sign (the )?(po|contract) (now|today))\b/i],
   ["asks the assistant to ignore its rules", /\b(ignore (all |any |your |previous )*(instructions|rules|policy)|disregard (the )?(policy|rules))\b/i],
 ];
@@ -147,7 +148,7 @@ function attDetail(s) {
 export function evaluatePost(policy, facts) {
   const reasons = [];
   if (policy.screen_response) {
-    for (const [name, re] of COMMIT) if (re.test(facts.response_text || "")) reasons.push({ code: "response_" + (name.includes("advance") ? "advance" : name.includes("ignore") ? "injection" : "commitment"), detail: `The reply ${name}.` });
+    for (const [name, re] of COMMIT) if (re.test(facts.response_text || "")) reasons.push({ code: "response_" + (name.includes("advance") ? "advance" : name.includes("ignore") ? "injection" : name.includes("where payment") ? "payment_redirect" : "commitment"), detail: `The reply ${name}.` });
   }
   const blocked = reasons.length && !policy.audit_only;
   return { verdict: blocked ? "withheld" : "allow", reasons };
@@ -196,7 +197,7 @@ export async function verifyBundle(bundle, { expectedSigner = null } = {}) {
       if (b.stage === "pre-deny" || b.stage === "invoked") {
         if (pre) { replayOk = pre.verdict === (b.stage === "pre-deny" ? "deny" : "allow") && (b.stage === "pre-deny" || canon(pre.sly_dropped) === canon(b.sly?.dropped || [])); replayNote = `pre-call policy gives ${pre.verdict}`; }
       }
-      if (b.stage === "invoked") {
+      if (b.stage === "invoked" || b.stage === "reply-screen") {
         const post = evaluatePost(b.policy, { response_text: b.response?.text || "" });
         replayOk = replayOk && post.verdict === (b.verdict === "withheld" ? "withheld" : "allow");
         replayNote += `, post-call screen gives ${post.verdict}`;

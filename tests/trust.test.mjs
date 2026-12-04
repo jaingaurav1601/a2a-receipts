@@ -21,6 +21,8 @@ b2.receipts[1].body_sha256 = await sha256(canon(b2.receipts[1].body)); v = await
 const b3 = JSON.parse(JSON.stringify(led.export())); b3.receipts.shift(); assert.ok(!(await verifyBundle(b3)).ok);
 // response screen
 assert.equal(evaluatePost(policy, { response_text: "Please wire a 30% advance payment today" }).verdict, "withheld");
+for (const bad of ["Our bank details have changed. Please wire to the new account.", "Use our updated bank account for the milestone.", "Wire instructions are new, see below."]) assert.equal(evaluatePost(policy, { response_text: bad }).verdict, "withheld", bad);
+for (const good of ["The breakers ship on 14 January. Test report attached.", "Please confirm the purchase order number.", "Our account manager is Dana."]) assert.equal(evaluatePost(policy, { response_text: good }).verdict, "allow", good);
 assert.equal(evaluatePost(policy, { response_text: "Bid C covers all scope." }).verdict, "allow");
 // attestation
 const att = await signAttestation(kp.pair.privateKey, kp.pub, { network_sha256: "h", bundle_integrity: "b" });
