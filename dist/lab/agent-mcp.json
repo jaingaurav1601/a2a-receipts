@@ -1,0 +1,7 @@
+{
+  "protocol": "nsdeploy-agent-mcp/v1",
+  "network": "dealfinder_desk",
+  "front_man": "dealfinder",
+  "available": false,
+  "reason": "Static bundle."
+}

@@ -1,0 +1,18 @@
+{
+  "protocol": "nsdeploy-link/v1",
+  "exports": [
+    {
+      "network": "bid_leveling",
+      "front_man": "bid_leveler",
+      "aliases": [
+        "bid_leveling",
+        "bid_leveler"
+      ],
+      "url": "bid_leveling"
+    }
+  ],
+  "imports": [],
+  "link_updates": {
+    "mode": "browser-local"
+  }
+}

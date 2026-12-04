@@ -1,0 +1,11 @@
+{
+  "body": {
+    "v": "a2a-attestation/1",
+    "origin": "http://localhost:9103",
+    "network": "delivery_risk",
+    "network_sha256": "28c18ad900162eb0222750588649931d5497e5f78a1a5d9990b48abc240dc677",
+    "bundle_integrity": "sha384-VC4qUohiZpuJiXdliyPGlHfeX7G160P7XdKaQl0Tk53OGSnRQJDDuZI1BkvWJ7pb"
+  },
+  "signer": "39a1796c7b1575486c05ceb17669300fca2639b4158ea50fe6dd254ccd6f1930",
+  "sig": "6aa246a35044e812dd9370bad443cbff03ae30fe405f5b07ae28cf792e9fae76f6d268e395e969003a0de3cbbdc0f09c5113bea5572269d041fe56d19aac4108"
+}

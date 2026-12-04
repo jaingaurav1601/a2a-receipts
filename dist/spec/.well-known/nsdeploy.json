@@ -1,0 +1,18 @@
+{
+  "protocol": "nsdeploy-link/v1",
+  "exports": [
+    {
+      "network": "spec_compliance",
+      "front_man": "spec_checker",
+      "aliases": [
+        "spec_compliance",
+        "spec_checker"
+      ],
+      "url": "spec_compliance"
+    }
+  ],
+  "imports": [],
+  "link_updates": {
+    "mode": "browser-local"
+  }
+}

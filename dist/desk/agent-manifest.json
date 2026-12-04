@@ -1,0 +1,86 @@
+{
+  "brand": "A2A Receipts Desk",
+  "networks": [
+    {
+      "name": "procurement_desk",
+      "front_man": "desk_assistant",
+      "hocon": "./procurement_desk.network.json",
+      "description": "A buyer's desk that asks peer agent sites to level bids, check a submittal and assess delivery risk. Your policy is checked before each call and every call returns a signed receipt.",
+      "tags": [
+        "agentified-website",
+        "a2a-receipts"
+      ],
+      "sample_queries": [
+        "Do a full review of the package.",
+        "Ask the dealfinder desk for cheaper options.",
+        "Please rush the fasttrack desk.",
+        "Use the v2 leveler for a second opinion.",
+        "Check the ghost desk."
+      ]
+    }
+  ],
+  "llm_router": {
+    "base_url": "http://localhost:9100/rules/v1",
+    "mock": false,
+    "publisher_funded": true,
+    "byok_router": "https://openrouter.ai/api/v1"
+  },
+  "allowed_peers": [
+    "http://localhost:9101",
+    "http://localhost:9102",
+    "http://localhost:9103",
+    "http://localhost:9104"
+  ],
+  "peer_policy": {
+    "mode": "closed",
+    "deny_origins": [],
+    "note": "Calls only the listed peer sites, and only when the visitor's policy allows it."
+  },
+  "agent_mcp": {
+    "protocol": "nsdeploy-agent-mcp/v1",
+    "network": "procurement_desk",
+    "front_man": "desk_assistant",
+    "available": false,
+    "reason": "Static bundle."
+  },
+  "theme": {
+    "primary": "#1f4e79"
+  },
+  "linking": {
+    "protocol": "nsdeploy-link/v1",
+    "exports": [
+      {
+        "network": "procurement_desk",
+        "front_man": "desk_assistant",
+        "aliases": [
+          "procurement_desk",
+          "desk_assistant"
+        ],
+        "url": "procurement_desk"
+      }
+    ],
+    "imports": [],
+    "link_updates": {
+      "mode": "browser-local"
+    }
+  },
+  "deployment": {
+    "mode": "static",
+    "self_contained_runtime": true,
+    "browser_mock": false,
+    "direct_byok": true,
+    "direct_mcp_requires_cors": true,
+    "public_mcp_facade": false
+  },
+  "a2a_receipts": {
+    "v": 1,
+    "default_policy": "standard",
+    "pinned_peer_keys": {
+      "http://localhost:9101": "39a1796c7b1575486c05ceb17669300fca2639b4158ea50fe6dd254ccd6f1930",
+      "http://localhost:9102": "39a1796c7b1575486c05ceb17669300fca2639b4158ea50fe6dd254ccd6f1930",
+      "http://localhost:9103": "39a1796c7b1575486c05ceb17669300fca2639b4158ea50fe6dd254ccd6f1930",
+      "http://localhost:9104": "39a1796c7b1575486c05ceb17669300fca2639b4158ea50fe6dd254ccd6f1930"
+    },
+    "note": "Peer attestation keys are pinned here. A peer whose network file changed after it was signed is flagged as hash_drift."
+  }
+}

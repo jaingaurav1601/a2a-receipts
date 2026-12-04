@@ -1,0 +1,18 @@
+{
+  "protocol": "nsdeploy-link/v1",
+  "exports": [
+    {
+      "network": "procurement_desk",
+      "front_man": "desk_assistant",
+      "aliases": [
+        "procurement_desk",
+        "desk_assistant"
+      ],
+      "url": "procurement_desk"
+    }
+  ],
+  "imports": [],
+  "link_updates": {
+    "mode": "browser-local"
+  }
+}

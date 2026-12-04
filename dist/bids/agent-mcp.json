@@ -1,0 +1,7 @@
+{
+  "protocol": "nsdeploy-agent-mcp/v1",
+  "network": "bid_leveling",
+  "front_man": "bid_leveler",
+  "available": false,
+  "reason": "Static bundle."
+}

@@ -1,0 +1,7 @@
+{
+  "protocol": "nsdeploy-agent-mcp/v1",
+  "network": "delivery_risk",
+  "front_man": "delivery_risk_analyst",
+  "available": false,
+  "reason": "Static bundle."
+}

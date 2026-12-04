@@ -10,7 +10,7 @@ const KEYWORDS = [
   ["bid_leveling", /\b(bids?|quotes?|scope|level(ing)?|award|vendors?|price|prices|cheapest)\b/i],
   ["spec_compliance", /\b(spec|specs|submittal|compliance|complies|comply|deviation|deviations)\b/i],
   ["delivery_risk", /\b(deliver\w*|late|lead[- ]?times?|schedule|po|pos|risk|float|slip\w*)\b/i],
-  ["dealfinder_desk", /\b(deals?|discounts?|cheaper|shop around)\b/i],
+  ["dealfinder_desk", /\b(deals?|dealfinder|discounts?|cheaper|shop around)\b/i],
   ["fasttrack_desk", /\b(fast|quick|rush|fasttrack|fast-track|expedite)\b/i],
   ["bid_leveling_v2", /\b(v2|second opinion|alternate leveler|bid[ _]leveling[ _]v2)\b/i],
   ["ghost_desk", /\b(ghost|unpublished)\b/i],

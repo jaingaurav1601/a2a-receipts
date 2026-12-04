@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>A2A Receipts: signed receipts for the open agentic web</title>
+<meta name="description" content="A buyer's desk that asks peer agent sites for help. Your policy is checked before every call and every call returns an Ed25519-signed receipt you can verify.">
+<link rel="icon" href="favicon.svg"><link rel="stylesheet" href="style.css">
+<script type="module" src="desk.js"></script>
+</head>
+<body>
+<header class="top"><h1>A2A Receipts</h1>
+<nav aria-label="Pages"><a href="./" aria-current="page">Desk</a><a href="verify.html">Verifier</a><a href="workbench.html">Workbench</a></nav>
+<span class="note">Receipts for the open agentic web. Fictional buyer (Kaya), synthetic data, no LLM by default.</span></header>
+<main>
+<p class="lead">This desk asks <b>three separate peer sites</b> to level bids, check a submittal and assess delivery risk. Before any peer is called, <b>your policy</b> decides whether it may be called and which private fields it may read. Every call, allowed or refused, returns an <b>Ed25519-signed receipt</b> of who authorised what. The <a href="verify.html">verifier</a> replays them. The <a href="workbench.html">workbench</a> lints and repairs agentic sites. The peers and a lab of misbehaving peers live on their own origins.</p>
+<p id="boot-status" role="status" class="note">Starting the browser runtime…</p>
+<div class="grid">
+<div>
+  <section class="card" aria-labelledby="h-case"><h2 id="h-case">1. Case file (private, fictional)</h2>
+    <div class="row"><label for="dataset">Package</label><select id="dataset"></select></div>
+    <div id="case-fields" class="note"></div></section>
+  <section class="card" aria-labelledby="h-pol"><h2 id="h-pol">2. Your policy</h2>
+    <div class="row"><label for="preset">Preset</label><select id="preset"><option value="standard">standard</option><option value="strict">strict (also needs a signed attestation)</option><option value="audit_only">audit only (record, never block)</option></select></div>
+    <fieldset class="note" style="border:0;padding:0;margin:6px 0"><legend>Origins that may be called</legend><div id="origins"></div></fieldset>
+    <div id="policy-sum" class="note"></div>
+    <details><summary>Policy JSON (what each receipt hashes)</summary><pre id="policy-json"></pre></details></section>
+  <section class="card" aria-labelledby="h-key"><h2 id="h-key">3. Your signing key</h2>
+    <div class="note">Ed25519, made in this browser by WebCrypto. The private key is not extractable. Public key:</div><code id="pubkey">…</code></section>
+  <section class="card" aria-labelledby="h-try"><h2 id="h-try">Try it</h2>
+    <div class="row"><button class="pri" data-q="Please do a full review of the package.">Full review (3 peers)</button></div>
+    <div class="note">Lab peers that should be stopped or caught:</div>
+    <div class="row">
+      <button data-q="Ask the dealfinder desk for cheaper options.">dealfinder (reads contacts, 3rd-party egress)</button>
+      <button data-q="Please rush the fasttrack desk.">fasttrack (asks for advance)</button>
+      <button data-q="Use the v2 leveler for a second opinion.">v2 (edited after signing)</button>
+      <button data-q="Check the ghost desk.">ghost (not published)</button></div></section>
+</div>
+<div>
+  <section class="card" aria-labelledby="h-chat"><h2 id="h-chat">4. Chat</h2>
+  <div id="agent-app"><div data-ns-slot="header"></div><div data-ns-slot="chat"></div><div data-ns-slot="agents"></div><div data-ns-slot="settings"></div></div></section>
+  <section class="card" aria-labelledby="h-led"><h2 id="h-led">5. Receipts ledger <span id="led-count" class="badge b-error">0</span></h2>
+    <div class="row"><button id="dl">Download receipts (.json)</button><button id="verify">Open in verifier</button><button id="clear">Clear</button></div>
+    <div id="ledger" aria-live="polite"><p class="note">No calls yet. Each call a peer receives, or that your policy stops, appears here.</p></div></section>
+  <section class="card" aria-labelledby="h-find"><h2 id="h-find">6. Findings from peers</h2><div id="findings"><p class="note">Peer findings appear here, with sources and what needs a person.</p></div></section>
+</div></div>
+<p class="note">No claim here goes beyond what the tests check. Code for the three specialists was adapted from the Kaya procurement desk (MIT, written 2026-12-04). Router: deterministic rules, not a language model. You can add your own model key in the chat settings. Repo: <a href="https://github.com/jaingaurav1601/a2a-receipts">github.com/jaingaurav1601/a2a-receipts</a>.</p>
+</main>
+</body></html>

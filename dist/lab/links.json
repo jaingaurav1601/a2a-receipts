@@ -1,0 +1,8 @@
+{
+  "version": 1,
+  "networks": {
+    "dealfinder_desk": {},
+    "fasttrack_desk": {},
+    "bid_leveling_v2": {}
+  }
+}

@@ -219,8 +219,9 @@ export async function signAttestation(privateKey, pub, claim) {
   const body = { v: "a2a-attestation/1", ...claim };
   return { body, signer: pub, sig: await signText(privateKey, canon(body)) };
 }
-export async function checkAttestation(att, { pinnedKey, network_sha256, bundle_integrity }) {
+export async function checkAttestation(att, { pinnedKey, network_sha256, bundle_integrity, network = null }) {
   if (!att || !att.body) return "missing";
+  if (network && att.body.network && att.body.network !== network) return "missing";
   if (!(await verifyText(att.signer || "", canon(att.body), att.sig || ""))) return "bad_signature";
   if (!pinnedKey || att.signer !== pinnedKey) return "key_mismatch";
   if (att.body.network_sha256 !== network_sha256) return "hash_drift";

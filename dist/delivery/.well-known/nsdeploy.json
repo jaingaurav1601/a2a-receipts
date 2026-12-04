@@ -1,0 +1,18 @@
+{
+  "protocol": "nsdeploy-link/v1",
+  "exports": [
+    {
+      "network": "delivery_risk",
+      "front_man": "delivery_risk_analyst",
+      "aliases": [
+        "delivery_risk",
+        "delivery_risk_analyst"
+      ],
+      "url": "delivery_risk"
+    }
+  ],
+  "imports": [],
+  "link_updates": {
+    "mode": "browser-local"
+  }
+}

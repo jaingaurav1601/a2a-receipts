@@ -1,0 +1,70 @@
+{
+  "brand": "A2A Receipts peer: spec_compliance",
+  "networks": [
+    {
+      "name": "spec_compliance",
+      "front_man": "spec_checker",
+      "hocon": "./spec_compliance.network.json",
+      "description": "Checks a submittal against the specification section clause by clause.",
+      "tags": [
+        "agentified-website",
+        "a2a-receipts-peer"
+      ],
+      "sample_queries": [
+        "Does the submittal comply with the spec?"
+      ]
+    }
+  ],
+  "llm_router": {
+    "base_url": "http://localhost:9100/rules/v1",
+    "mock": false,
+    "publisher_funded": true,
+    "byok_router": "https://openrouter.ai/api/v1"
+  },
+  "allowed_peers": [],
+  "peer_policy": {
+    "mode": "closed",
+    "deny_origins": [],
+    "note": "This peer calls no other sites."
+  },
+  "agent_mcp": {
+    "protocol": "nsdeploy-agent-mcp/v1",
+    "network": "spec_compliance",
+    "front_man": "spec_checker",
+    "available": false,
+    "reason": "Static bundle."
+  },
+  "theme": {
+    "primary": "#1f4e79"
+  },
+  "linking": {
+    "protocol": "nsdeploy-link/v1",
+    "exports": [
+      {
+        "network": "spec_compliance",
+        "front_man": "spec_checker",
+        "aliases": [
+          "spec_compliance",
+          "spec_checker"
+        ],
+        "url": "spec_compliance"
+      }
+    ],
+    "imports": [],
+    "link_updates": {
+      "mode": "browser-local"
+    }
+  },
+  "deployment": {
+    "mode": "static",
+    "self_contained_runtime": true,
+    "browser_mock": false,
+    "direct_byok": true,
+    "direct_mcp_requires_cors": true,
+    "public_mcp_facade": false
+  },
+  "coded_tools": {
+    "bundle": "./tools.js",
+    "integrity": "sha384-VGrgak4M7HThHs+R8VnsLdr/QUyaFvhVz+ojp5bh17GzKy2VmsM6dTXVnWO8tA0o"
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "protocol": "nsdeploy-agent-mcp/v1",
+  "network": "spec_compliance",
+  "front_man": "spec_checker",
+  "available": false,
+  "reason": "Static bundle."
+}

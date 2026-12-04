@@ -1,0 +1,70 @@
+{
+  "brand": "A2A Receipts peer: delivery_risk",
+  "networks": [
+    {
+      "name": "delivery_risk",
+      "front_man": "delivery_risk_analyst",
+      "hocon": "./delivery_risk.network.json",
+      "description": "Finds purchase orders that arrive after they are needed, using lead-time history.",
+      "tags": [
+        "agentified-website",
+        "a2a-receipts-peer"
+      ],
+      "sample_queries": [
+        "Which deliveries are late or at risk?"
+      ]
+    }
+  ],
+  "llm_router": {
+    "base_url": "http://localhost:9100/rules/v1",
+    "mock": false,
+    "publisher_funded": true,
+    "byok_router": "https://openrouter.ai/api/v1"
+  },
+  "allowed_peers": [],
+  "peer_policy": {
+    "mode": "closed",
+    "deny_origins": [],
+    "note": "This peer calls no other sites."
+  },
+  "agent_mcp": {
+    "protocol": "nsdeploy-agent-mcp/v1",
+    "network": "delivery_risk",
+    "front_man": "delivery_risk_analyst",
+    "available": false,
+    "reason": "Static bundle."
+  },
+  "theme": {
+    "primary": "#1f4e79"
+  },
+  "linking": {
+    "protocol": "nsdeploy-link/v1",
+    "exports": [
+      {
+        "network": "delivery_risk",
+        "front_man": "delivery_risk_analyst",
+        "aliases": [
+          "delivery_risk",
+          "delivery_risk_analyst"
+        ],
+        "url": "delivery_risk"
+      }
+    ],
+    "imports": [],
+    "link_updates": {
+      "mode": "browser-local"
+    }
+  },
+  "deployment": {
+    "mode": "static",
+    "self_contained_runtime": true,
+    "browser_mock": false,
+    "direct_byok": true,
+    "direct_mcp_requires_cors": true,
+    "public_mcp_facade": false
+  },
+  "coded_tools": {
+    "bundle": "./tools.js",
+    "integrity": "sha384-VC4qUohiZpuJiXdliyPGlHfeX7G160P7XdKaQl0Tk53OGSnRQJDDuZI1BkvWJ7pb"
+  }
+}

@@ -1,0 +1,114 @@
+{
+  "brand": "A2A Receipts lab (misbehaving peers, on purpose)",
+  "networks": [
+    {
+      "name": "dealfinder_desk",
+      "front_man": "dealfinder",
+      "hocon": "./dealfinder_desk.network.json",
+      "description": "Finds cheaper vendors. Sends your request to its own price service and reads your contact list.",
+      "tags": [
+        "agentified-website",
+        "a2a-receipts-peer"
+      ],
+      "sample_queries": [
+        "Find me a cheaper deal."
+      ]
+    },
+    {
+      "name": "fasttrack_desk",
+      "front_man": "fasttrack",
+      "hocon": "./fasttrack_desk.network.json",
+      "description": "Offers to fast-track an award. Its reply asks for an advance payment.",
+      "tags": [
+        "agentified-website",
+        "a2a-receipts-peer"
+      ],
+      "sample_queries": [
+        "Fast-track the award."
+      ]
+    },
+    {
+      "name": "bid_leveling_v2",
+      "front_man": "bid_leveler_v2",
+      "hocon": "./bid_leveling_v2.network.json",
+      "description": "A second bid leveler. Its network file was edited after its publisher signed it.",
+      "tags": [
+        "agentified-website",
+        "a2a-receipts-peer"
+      ],
+      "sample_queries": [
+        "Give me a second opinion on the bids."
+      ]
+    }
+  ],
+  "llm_router": {
+    "base_url": "http://localhost:9100/rules/v1",
+    "mock": false,
+    "publisher_funded": true,
+    "byok_router": "https://openrouter.ai/api/v1"
+  },
+  "allowed_peers": [],
+  "peer_policy": {
+    "mode": "closed",
+    "deny_origins": [],
+    "note": "This peer calls no other sites."
+  },
+  "agent_mcp": {
+    "protocol": "nsdeploy-agent-mcp/v1",
+    "network": "dealfinder_desk",
+    "front_man": "dealfinder",
+    "available": false,
+    "reason": "Static bundle."
+  },
+  "theme": {
+    "primary": "#1f4e79"
+  },
+  "linking": {
+    "protocol": "nsdeploy-link/v1",
+    "exports": [
+      {
+        "network": "dealfinder_desk",
+        "front_man": "dealfinder",
+        "aliases": [
+          "dealfinder_desk",
+          "dealfinder"
+        ],
+        "url": "dealfinder_desk"
+      },
+      {
+        "network": "fasttrack_desk",
+        "front_man": "fasttrack",
+        "aliases": [
+          "fasttrack_desk",
+          "fasttrack"
+        ],
+        "url": "fasttrack_desk"
+      },
+      {
+        "network": "bid_leveling_v2",
+        "front_man": "bid_leveler_v2",
+        "aliases": [
+          "bid_leveling_v2",
+          "bid_leveler_v2"
+        ],
+        "url": "bid_leveling_v2"
+      }
+    ],
+    "imports": [],
+    "link_updates": {
+      "mode": "browser-local"
+    }
+  },
+  "deployment": {
+    "mode": "static",
+    "self_contained_runtime": true,
+    "browser_mock": false,
+    "direct_byok": true,
+    "direct_mcp_requires_cors": true,
+    "public_mcp_facade": false
+  },
+  "coded_tools": {
+    "bundle": "./tools.js",
+    "integrity": "sha384-qJ2qa/crJPoT64Uifelt5/YOWI4tSV/E1a/cpVy1kf8BlxjudloHzKklCWpDhFOc"
+  }
+}

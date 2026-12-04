@@ -1,0 +1,10 @@
+{
+  "env": "local",
+  "pins": {
+    "http://localhost:9101": "39a1796c7b1575486c05ceb17669300fca2639b4158ea50fe6dd254ccd6f1930",
+    "http://localhost:9102": "39a1796c7b1575486c05ceb17669300fca2639b4158ea50fe6dd254ccd6f1930",
+    "http://localhost:9103": "39a1796c7b1575486c05ceb17669300fca2639b4158ea50fe6dd254ccd6f1930",
+    "http://localhost:9104": "39a1796c7b1575486c05ceb17669300fca2639b4158ea50fe6dd254ccd6f1930"
+  },
+  "publisher": "39a1796c7b1575486c05ceb17669300fca2639b4158ea50fe6dd254ccd6f1930"
+}

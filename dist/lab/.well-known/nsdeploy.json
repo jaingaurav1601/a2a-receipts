@@ -1,0 +1,36 @@
+{
+  "protocol": "nsdeploy-link/v1",
+  "exports": [
+    {
+      "network": "dealfinder_desk",
+      "front_man": "dealfinder",
+      "aliases": [
+        "dealfinder_desk",
+        "dealfinder"
+      ],
+      "url": "dealfinder_desk"
+    },
+    {
+      "network": "fasttrack_desk",
+      "front_man": "fasttrack",
+      "aliases": [
+        "fasttrack_desk",
+        "fasttrack"
+      ],
+      "url": "fasttrack_desk"
+    },
+    {
+      "network": "bid_leveling_v2",
+      "front_man": "bid_leveler_v2",
+      "aliases": [
+        "bid_leveling_v2",
+        "bid_leveler_v2"
+      ],
+      "url": "bid_leveling_v2"
+    }
+  ],
+  "imports": [],
+  "link_updates": {
+    "mode": "browser-local"
+  }
+}

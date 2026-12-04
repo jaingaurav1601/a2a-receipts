@@ -1,0 +1,71 @@
+{
+  "brand": "A2A Receipts peer: bid_leveling",
+  "networks": [
+    {
+      "name": "bid_leveling",
+      "front_man": "bid_leveler",
+      "hocon": "./bid_leveling.network.json",
+      "description": "Levels competing bids against the RFQ scope and flags gaps, exclusions and risky terms.",
+      "tags": [
+        "agentified-website",
+        "a2a-receipts-peer"
+      ],
+      "sample_queries": [
+        "Level the bids for the Kaya package.",
+        "Which bid covers the full scope?"
+      ]
+    }
+  ],
+  "llm_router": {
+    "base_url": "http://localhost:9100/rules/v1",
+    "mock": false,
+    "publisher_funded": true,
+    "byok_router": "https://openrouter.ai/api/v1"
+  },
+  "allowed_peers": [],
+  "peer_policy": {
+    "mode": "closed",
+    "deny_origins": [],
+    "note": "This peer calls no other sites."
+  },
+  "agent_mcp": {
+    "protocol": "nsdeploy-agent-mcp/v1",
+    "network": "bid_leveling",
+    "front_man": "bid_leveler",
+    "available": false,
+    "reason": "Static bundle."
+  },
+  "theme": {
+    "primary": "#1f4e79"
+  },
+  "linking": {
+    "protocol": "nsdeploy-link/v1",
+    "exports": [
+      {
+        "network": "bid_leveling",
+        "front_man": "bid_leveler",
+        "aliases": [
+          "bid_leveling",
+          "bid_leveler"
+        ],
+        "url": "bid_leveling"
+      }
+    ],
+    "imports": [],
+    "link_updates": {
+      "mode": "browser-local"
+    }
+  },
+  "deployment": {
+    "mode": "static",
+    "self_contained_runtime": true,
+    "browser_mock": false,
+    "direct_byok": true,
+    "direct_mcp_requires_cors": true,
+    "public_mcp_facade": false
+  },
+  "coded_tools": {
+    "bundle": "./tools.js",
+    "integrity": "sha384-Meu/a+6wiuqt+ASQLBgKUmdkTmgHb5cPLD+HXblpPkEX0ORBrHvud5xY3Z8tp97m"
+  }
+}

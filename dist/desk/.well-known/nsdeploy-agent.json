@@ -1,0 +1,7 @@
+{
+  "protocol": "nsdeploy-agent-mcp/v1",
+  "network": "procurement_desk",
+  "front_man": "desk_assistant",
+  "available": false,
+  "reason": "Static bundle."
+}

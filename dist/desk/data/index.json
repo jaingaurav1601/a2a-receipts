@@ -1,0 +1,1 @@
+{"datasets":[{"id":"sample","label":"Kaya switchgear package (fictional)"},{"id":"unseen","label":"Kaya panelboard package (fictional, unseen)"}],"sly_fields":["package_id","rfq_scope","bids","spec_name","spec_text","submittal_name","submittal_text","purchase_orders","schedule","history","internal_budget_note","contacts"]}
