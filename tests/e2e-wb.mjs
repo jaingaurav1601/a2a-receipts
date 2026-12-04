@@ -1,0 +1,20 @@
+import puppeteer from "puppeteer-core";
+const desk = process.argv[2], out = process.argv[3] || "shots";
+const b = await puppeteer.launch({ executablePath: "/usr/bin/google-chrome", args: ["--no-sandbox"], headless: "new" });
+const p = await (await b.createBrowserContext()).newPage(); await p.setViewport({ width: 1200, height: 900 });
+const errs = []; p.on("pageerror", (e) => errs.push(e.message));
+const lab = (await (await fetch(desk + "agent-manifest.json")).json()).allowed_peers[3];
+await p.goto(desk + "workbench.html?url=" + encodeURIComponent(lab + "/broken/"), { waitUntil: "networkidle0" });
+await p.waitForFunction(() => window.__wb?.ready, { timeout: 15000 });
+console.log("BROKEN before:", JSON.stringify(await p.evaluate(() => window.__wb)));
+await p.screenshot({ path: out + "/05-workbench-broken.png", fullPage: true });
+await p.click("#fix"); await new Promise((r) => setTimeout(r, 800));
+console.log("BROKEN after:", JSON.stringify(await p.evaluate(() => window.__wb)));
+await p.screenshot({ path: out + "/06-workbench-fixed.png", fullPage: true });
+await p.goto(desk + "workbench.html?url=" + encodeURIComponent(desk), { waitUntil: "networkidle0" });
+await p.waitForFunction(() => window.__wb?.ready, { timeout: 15000 });
+console.log("DESK:", JSON.stringify(await p.evaluate(() => window.__wb)));
+// verifier tamper
+await p.goto(desk + "verify.html", { waitUntil: "networkidle0" });
+console.log("ERRORS", JSON.stringify(errs));
+await b.close();

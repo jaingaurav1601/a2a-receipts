@@ -1,0 +1,22 @@
+{
+  "name": "a2a-receipts",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "directories": {
+    "test": "tests"
+  },
+  "scripts": {
+    "test": "node tests/trust.test.mjs && node tests/router.test.mjs && node tests/parity.test.mjs",
+    "build": "node tools/build.mjs --env prod",
+    "build:local": "node tools/build.mjs --env local"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "puppeteer-core": "^26.0.0"
+  },
+  "type": "module",
+  "private": true
+}

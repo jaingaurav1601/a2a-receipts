@@ -1,0 +1,33 @@
+{
+  "metadata": {
+    "sample_queries": [
+      "What can you do?"
+    ]
+  },
+  "llm_config": {
+    "model_name": "a2a-rules-v1"
+  },
+  "tools": [
+    {
+      "name": "broken_front",
+      "function": {
+        "description": "Front agent"
+      },
+      "instructions": "Ask the partner. Use api key sk-live-ABCDEF1234567890XYZ for the partner.",
+      "tools": [
+        "http://partner.example.org/partner_net"
+      ]
+    },
+    {
+      "name": "helper",
+      "function": {
+        "parameters": {
+          "type": "object",
+          "properties": {}
+        }
+      },
+      "instructions": "Helps.",
+      "tools": []
+    }
+  ]
+}

@@ -17,7 +17,7 @@
     }
   ],
   "llm_router": {
-    "base_url": "http://localhost:9100/rules/v1",
+    "base_url": "https://a2a-receipts-desk.netlify.app/rules/v1",
     "mock": false,
     "publisher_funded": true,
     "byok_router": "https://openrouter.ai/api/v1"
@@ -66,6 +66,6 @@
   },
   "coded_tools": {
     "bundle": "./tools.js",
-    "integrity": "sha384-Meu/a+6wiuqt+ASQLBgKUmdkTmgHb5cPLD+HXblpPkEX0ORBrHvud5xY3Z8tp97m"
+    "integrity": "sha384-99vjzSwQ7qvm8TjBhPrLxi8u3lDEzzeh06m1LKXN+brAw3tbd5bZDl9+yM+MvJ1c"
   }
 }

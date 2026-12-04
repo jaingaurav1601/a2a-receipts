@@ -1,11 +1,11 @@
 {
   "body": {
     "v": "a2a-attestation/1",
-    "origin": "http://localhost:9101",
+    "origin": "https://a2a-peer-bids.netlify.app",
     "network": "bid_leveling",
     "network_sha256": "63e4514cf4d08806b446c92ac7665930511cb4da6f205435b30f3f2f7ba4ac24",
-    "bundle_integrity": "sha384-Meu/a+6wiuqt+ASQLBgKUmdkTmgHb5cPLD+HXblpPkEX0ORBrHvud5xY3Z8tp97m"
+    "bundle_integrity": "sha384-99vjzSwQ7qvm8TjBhPrLxi8u3lDEzzeh06m1LKXN+brAw3tbd5bZDl9+yM+MvJ1c"
   },
   "signer": "39a1796c7b1575486c05ceb17669300fca2639b4158ea50fe6dd254ccd6f1930",
-  "sig": "046da347030dc94c0c87a64875c2d9acb310148d023912b2ece293f9f1366429cae88916ba2a00d5ca0a32d187437033d901ee389f7debf88642e70808d1fb09"
+  "sig": "7de09175eaa71fbe3f40b022f53090a75f88a99ae91a17f73797e9c019324a71b06233787715a9776f148b3176f2c46238be57d2688c29491ad2c42e03b1ff02"
 }

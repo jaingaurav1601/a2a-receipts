@@ -1,11 +1,11 @@
 {
   "body": {
     "v": "a2a-attestation/1",
-    "origin": "http://localhost:9102",
+    "origin": "https://a2a-peer-spec.netlify.app",
     "network": "spec_compliance",
     "network_sha256": "6dec45a72757871b34870c34330ce0eec86c26dd630ef6cd777695cd58baf78c",
-    "bundle_integrity": "sha384-VGrgak4M7HThHs+R8VnsLdr/QUyaFvhVz+ojp5bh17GzKy2VmsM6dTXVnWO8tA0o"
+    "bundle_integrity": "sha384-FmF1+zpi9fSsqu1GXlg7x3F0tvlZZY6J1nvOqKfyhGMMJyeWMM1BoveErX/jFJKM"
   },
   "signer": "39a1796c7b1575486c05ceb17669300fca2639b4158ea50fe6dd254ccd6f1930",
-  "sig": "388cfb5fdd1794d37d1557bcdc924474f3f7466a51362efacba97b834a1a67c04c241a3017324db70c07fcf0af97f1ee81526234d46a26b1f4f0921f3fbbc60b"
+  "sig": "97de7da16b41f926f48ed4e552ce5a3a874d504efb2fc4f4353c5c8350d6c5b7864ee534e4193e6500f68f299197f738de6d5d398855c52e4d98271ec5aa4300"
 }

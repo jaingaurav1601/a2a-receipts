@@ -1,0 +1,18 @@
+{
+  "brand": "Broken demo",
+  "networks": [
+    {
+      "name": "broken_demo",
+      "front_man": "broken_front",
+      "hocon": "./broken_demo.network.json",
+      "description": "Deliberately broken.",
+      "sample_queries": [
+        "old query"
+      ]
+    }
+  ],
+  "coded_tools": {
+    "bundle": "./tools.js"
+  },
+  "allowed_peers": []
+}

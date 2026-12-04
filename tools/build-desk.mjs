@@ -61,7 +61,7 @@ export async function buildDesk(c) {
   const manifest = manifestBase("A2A Receipts Desk", [network], {
     allowed_peers: allowed,
     peer_policy: { mode: "closed", deny_origins: [], note: "Calls only the listed peer sites, and only when the visitor's policy allows it." },
-    a2a_receipts: { v: 1, default_policy: "standard", pinned_peer_keys: Object.fromEntries(allowed.map((o) => [o, PUB])), note: "Peer attestation keys are pinned here. A peer whose network file changed after it was signed is flagged as hash_drift." },
+    a2a_receipts: { v: 1, default_policy: "strict", pinned_peer_keys: Object.fromEntries(allowed.map((o) => [o, PUB])), note: "Peer attestation keys are pinned here. A peer whose network file changed after it was signed is flagged as hash_drift." },
   });
   manifest.agent_mcp.reason = "Static bundle.";
   w(site, "agent-manifest.json", JSON.stringify(manifest, null, 2));

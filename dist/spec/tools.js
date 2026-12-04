@@ -71,6 +71,24 @@ function need(sly, names) {
     missing,
   } : null;
 }
+function minBy(arr, key) {
+  let best = null, bk = null;
+  for (const x of arr) {
+    const k = key(x);
+    if (best === null || cmpKey(k, bk) < 0) { best = x; bk = k; }
+  }
+  return best;
+}
+function cmpKey(a, b) {
+  if (!Array.isArray(a)) return a < b ? -1 : a > b ? 1 : 0;
+  for (let i = 0; i < a.length; i++) { if (a[i] < b[i]) return -1; if (a[i] > b[i]) return 1; }
+  return 0;
+}
+function sortedBy(arr, key) {
+  return arr.map((x, i) => [x, i]).sort((p, q) => cmpKey(key(p[0]), key(q[0])) || p[1] - q[1]).map((p) => p[0]);
+}
+
+function g(n) { return String(parseFloat(n.toPrecision(6))); }
 const CLAUSE = /^\s*(\d+(?:\.\d+){2,})\s+(.+?)\s*$/;
 const ITEM = /^\s*(\d+)[.)]\s+(.+?)\s*$/;
 
@@ -107,7 +125,6 @@ function num(pattern, t) {
   const m = new RegExp(pattern, "i").exec(t);
   return m ? parseFloat(m[1]) : null;
 }
-function g(n) { return String(parseFloat(n.toPrecision(6))); }
 function topicOf(text) {
   const t = text.toLowerCase();
   if ((t.includes("bus") && material(t) !== null) || t.includes("main bus")) return "bus";

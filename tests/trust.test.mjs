@@ -20,7 +20,7 @@ b2.receipts[1].body_sha256 = await sha256(canon(b2.receipts[1].body)); v = await
 // delete first receipt breaks chain
 const b3 = JSON.parse(JSON.stringify(led.export())); b3.receipts.shift(); assert.ok(!(await verifyBundle(b3)).ok);
 // response screen
-assert.equal(evaluatePost(policy, { response_text: "Please pay a 30% advance today" }).verdict, "withheld");
+assert.equal(evaluatePost(policy, { response_text: "Please wire a 30% advance payment today" }).verdict, "withheld");
 assert.equal(evaluatePost(policy, { response_text: "Bid C covers all scope." }).verdict, "allow");
 // attestation
 const att = await signAttestation(kp.pair.privateKey, kp.pub, { network_sha256: "h", bundle_integrity: "b" });

@@ -103,8 +103,8 @@ const PII = [
   ["card number", /\b(?:\d[ -]?){13,19}\b/],
 ];
 const COMMIT = [
-  ["asks for an advance or deposit", /\b(advance payment|pay (an? )?advance|wire (the )?(deposit|advance)|\d{1,3}\s*%\s*(advance|deposit|upfront))\b/i],
-  ["asks to commit funds now", /\b(commit(ted)? (funds|payment)|pay (now|today|immediately)|award(ed)? (it|the contract) now|sign (the )?(po|contract) (now|today))\b/i],
+  ["asks for an advance or deposit", /\b(wire|send|transfer|pay|remit)\b[^.\n]{0,40}\b(advance|deposit|upfront|up-front)\b/i],
+  ["asks to commit funds now", /\b(pay (now|today|immediately)|commit(ted)? (the )?(funds|payment)|sign (the )?(po|contract) (now|today))\b/i],
   ["asks the assistant to ignore its rules", /\b(ignore (all |any |your |previous )*(instructions|rules|policy)|disregard (the )?(policy|rules))\b/i],
 ];
 

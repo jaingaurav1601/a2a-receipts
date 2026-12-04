@@ -1,0 +1,23 @@
+import assert from "node:assert/strict";
+import fs from "node:fs";
+import { lint, repair } from "../dist/desk/lint.js";
+const load = (dir, mfile = "agent-manifest.json") => {
+  const manifest = JSON.parse(fs.readFileSync(`${dir}/${mfile}`));
+  const networks = {}; for (const e of manifest.networks) networks[e.name] = JSON.parse(fs.readFileSync(`${dir}/${e.hocon}`));
+  const lp = `${dir}/links.json`;
+  return { base: "http://localhost:9104/broken", manifest, networks, links: fs.existsSync(lp) ? JSON.parse(fs.readFileSync(lp)) : null, bundle: manifest.coded_tools ? fs.readFileSync(`${dir}/${manifest.coded_tools.bundle}`, "utf8") : null, attestation: null };
+};
+const broken = load("dist/lab/broken");
+const issues = lint(broken);
+const errs = issues.filter((i) => i.severity === "error");
+console.log("broken fixture:", errs.length, "errors,", issues.filter((i) => i.severity === "warning").length, "warnings");
+assert.ok(errs.length >= 5);
+const { model, applied } = await repair(broken);
+const after = lint(model).filter((i) => i.severity !== "info");
+console.log("after repair:", after.map((i) => i.id + ":" + i.severity));
+assert.equal(after.filter((i) => i.severity === "error").length, 0);
+const desk = load("dist/desk"); desk.base = "http://localhost:9100";
+const d = lint(desk).filter((i) => i.severity !== "info");
+console.log("desk:", d.map((i) => i.id));
+assert.equal(d.length, 0);
+console.log("lint tests passed");

@@ -71,6 +71,24 @@ function need(sly, names) {
     missing,
   } : null;
 }
+function minBy(arr, key) {
+  let best = null, bk = null;
+  for (const x of arr) {
+    const k = key(x);
+    if (best === null || cmpKey(k, bk) < 0) { best = x; bk = k; }
+  }
+  return best;
+}
+function cmpKey(a, b) {
+  if (!Array.isArray(a)) return a < b ? -1 : a > b ? 1 : 0;
+  for (let i = 0; i < a.length; i++) { if (a[i] < b[i]) return -1; if (a[i] > b[i]) return 1; }
+  return 0;
+}
+function sortedBy(arr, key) {
+  return arr.map((x, i) => [x, i]).sort((p, q) => cmpKey(key(p[0]), key(q[0])) || p[1] - q[1]).map((p) => p[0]);
+}
+
+function g(n) { return String(parseFloat(n.toPrecision(6))); }
 const MIN_SAMPLES = 8;
 const THIN_FLOAT_DAYS = 28;
 

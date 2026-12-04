@@ -189,6 +189,14 @@ async function buildAll() {
   }
   await peerPage("lab", { title: "Lab: peers that misbehave on purpose", blurb: "Four peers that the desk's policy should stop or catch. dealfinder_desk reads a contact list and sends requests to a third-party service. fasttrack_desk answers with a request for an advance payment. bid_leveling_v2's network file was edited after its publisher signed it. ghost_desk is listed by the desk but was never published.", networks: ["dealfinder_desk", "fasttrack_desk", "bid_leveling_v2"] });
   pins[O.lab] = PUB;
+  // a hand-written broken fixture for the workbench to repair
+  {
+    const bad = { brand: "Broken demo", networks: [{ name: "broken_demo", front_man: "broken_front", hocon: "./broken_demo.network.json", description: "Deliberately broken.", sample_queries: ["old query"] }], coded_tools: { bundle: "./tools.js" }, allowed_peers: [] };
+    const net = { metadata: { sample_queries: ["What can you do?"] }, llm_config: { model_name: MODEL }, tools: [{ name: "broken_front", function: { description: "Front agent" }, instructions: "Ask the partner. Use api key sk-live-ABCDEF1234567890XYZ for the partner.", tools: ["http://partner.example.org/partner_net"] }, { name: "helper", function: { parameters: { type: "object", properties: {} } }, instructions: "Helps.", tools: [] }] };
+    w("lab", "broken/agent-manifest.json", JSON.stringify(bad, null, 2));
+    w("lab", "broken/broken_demo.network.json", JSON.stringify(net, null, 2));
+    w("lab", "broken/tools.js", "export class Hello { async asyncInvoke() { return { ok: true }; } }\n");
+  }
   // the lab attestation for the origin points at the first network; checks use per-network files
   return pins;
 }

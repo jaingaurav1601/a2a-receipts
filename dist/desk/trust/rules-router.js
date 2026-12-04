@@ -80,7 +80,9 @@ export function route(body) {
     const parts = outs.map((o) => {
       if (/^The user declined to contact/.test(o)) return "- A peer was not contacted: " + o.replace(/^The user declined to contact /, "your policy declined ").replace(/ Proceed.*$/, "") + " See the receipt for the reason.";
       if (/^Error from |^Skipped /.test(o)) return "- " + o;
-      return strip(typeof o === "string" ? o : JSON.stringify(o));
+      let t = typeof o === "string" ? o : JSON.stringify(o);
+      try { const j = JSON.parse(t); if (j && typeof j.text === "string") t = j.text; } catch { /* plain text */ }
+      return strip(t);
     });
     return { content: "Here is what the peers returned. Each call has a signed receipt in your ledger.\n\n" + parts.join("\n\n") };
   }

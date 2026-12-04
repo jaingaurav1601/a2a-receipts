@@ -17,13 +17,13 @@
     "version": 1
   },
   "link_labels": {
-    "http://localhost:9101/bid_leveling": "Bid leveling peer",
-    "http://localhost:9102/spec_compliance": "Spec compliance peer",
-    "http://localhost:9103/delivery_risk": "Delivery risk peer",
-    "http://localhost:9104/dealfinder_desk": "Lab: dealfinder",
-    "http://localhost:9104/fasttrack_desk": "Lab: fasttrack",
-    "http://localhost:9104/bid_leveling_v2": "Lab: bid leveler v2",
-    "http://localhost:9104/ghost_desk": "Lab: ghost desk"
+    "https://a2a-peer-bids.netlify.app/bid_leveling": "Bid leveling peer",
+    "https://a2a-peer-spec.netlify.app/spec_compliance": "Spec compliance peer",
+    "https://a2a-peer-delivery.netlify.app/delivery_risk": "Delivery risk peer",
+    "https://a2a-peer-lab.netlify.app/dealfinder_desk": "Lab: dealfinder",
+    "https://a2a-peer-lab.netlify.app/fasttrack_desk": "Lab: fasttrack",
+    "https://a2a-peer-lab.netlify.app/bid_leveling_v2": "Lab: bid leveler v2",
+    "https://a2a-peer-lab.netlify.app/ghost_desk": "Lab: ghost desk"
   },
   "tools": [
     {
@@ -63,13 +63,13 @@
         }
       },
       "tools": [
-        "http://localhost:9101/bid_leveling",
-        "http://localhost:9102/spec_compliance",
-        "http://localhost:9103/delivery_risk",
-        "http://localhost:9104/dealfinder_desk",
-        "http://localhost:9104/fasttrack_desk",
-        "http://localhost:9104/bid_leveling_v2",
-        "http://localhost:9104/ghost_desk"
+        "https://a2a-peer-bids.netlify.app/bid_leveling",
+        "https://a2a-peer-spec.netlify.app/spec_compliance",
+        "https://a2a-peer-delivery.netlify.app/delivery_risk",
+        "https://a2a-peer-lab.netlify.app/dealfinder_desk",
+        "https://a2a-peer-lab.netlify.app/fasttrack_desk",
+        "https://a2a-peer-lab.netlify.app/bid_leveling_v2",
+        "https://a2a-peer-lab.netlify.app/ghost_desk"
       ]
     }
   ]

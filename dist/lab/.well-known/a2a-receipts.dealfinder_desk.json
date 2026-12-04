@@ -1,11 +1,11 @@
 {
   "body": {
     "v": "a2a-attestation/1",
-    "origin": "http://localhost:9104",
+    "origin": "https://a2a-peer-lab.netlify.app",
     "network": "dealfinder_desk",
     "network_sha256": "df2d715c8a03f18a3e838685a568fab11a8c58be0b027b233dbaa87526e02ca0",
-    "bundle_integrity": "sha384-qJ2qa/crJPoT64Uifelt5/YOWI4tSV/E1a/cpVy1kf8BlxjudloHzKklCWpDhFOc"
+    "bundle_integrity": "sha384-VP0aezh1tulOMPBEpdmmDzm+v8fNG90U+weGom04TQq3VTunmLp66f5iJZZ88Rkr"
   },
   "signer": "39a1796c7b1575486c05ceb17669300fca2639b4158ea50fe6dd254ccd6f1930",
-  "sig": "c7ebe6b8895bd5f6045236627bae315923e897e20d53e94dd950cf844cc32b955adf04e86f178a75a2a3d3b6119bdcb13aa8bfccae63671f4d4174f700d4d50f"
+  "sig": "b844e33e2512dbc4c3530a65ac4669c4074f2948d8800d9025c5c65669751f358918ba6ad5f42ddfec9646ad246e0ae56195cf0ee214f7552b8e605b49cef100"
 }

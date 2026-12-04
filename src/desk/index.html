@@ -20,7 +20,7 @@
     <div class="row"><label for="dataset">Package</label><select id="dataset"></select></div>
     <div id="case-fields" class="note"></div></section>
   <section class="card" aria-labelledby="h-pol"><h2 id="h-pol">2. Your policy</h2>
-    <div class="row"><label for="preset">Preset</label><select id="preset"><option value="standard">standard</option><option value="strict">strict (also needs a signed attestation)</option><option value="audit_only">audit only (record, never block)</option></select></div>
+    <div class="row"><label for="preset">Preset</label><select id="preset"><option value="strict">strict (needs a signed attestation)</option><option value="standard">standard</option><option value="audit_only">audit only (record, never block)</option></select></div>
     <fieldset class="note" style="border:0;padding:0;margin:6px 0"><legend>Origins that may be called</legend><div id="origins"></div></fieldset>
     <div id="policy-sum" class="note"></div>
     <details><summary>Policy JSON (what each receipt hashes)</summary><pre id="policy-json"></pre></details></section>
@@ -37,6 +37,7 @@
 </div>
 <div>
   <section class="card" aria-labelledby="h-chat"><h2 id="h-chat">4. Chat</h2>
+  <p class="note"><b>Router: deterministic rules, not a language model.</b> The runtime badge below says "LLM active" because it only sees a router that answers. Add your own key in the settings to use a real model.</p>
   <div id="agent-app"><div data-ns-slot="header"></div><div data-ns-slot="chat"></div><div data-ns-slot="agents"></div><div data-ns-slot="settings"></div></div></section>
   <section class="card" aria-labelledby="h-led"><h2 id="h-led">5. Receipts ledger <span id="led-count" class="badge b-error">0</span></h2>
     <div class="row"><button id="dl">Download receipts (.json)</button><button id="verify">Open in verifier</button><button id="clear">Clear</button></div>

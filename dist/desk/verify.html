@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>A2A Receipts verifier</title><link rel="icon" href="favicon.svg"><link rel="stylesheet" href="style.css">
+<script type="module" src="verify.js"></script></head>
+<body>
+<header class="top"><h1>A2A Receipts</h1><nav aria-label="Pages"><a href="./">Desk</a><a href="verify.html" aria-current="page">Verifier</a><a href="workbench.html">Workbench</a></nav><span class="note">Verifier</span></header>
+<main>
+<p class="lead">Paste or load a receipt bundle. The verifier runs in your browser and checks, for every receipt: the body hash, the Ed25519 signature, the chain to the previous receipt, the policy hash, the request and response hashes, and a <b>replay</b> of the policy on the recorded facts to see that it gives the verdict that was signed. It can also fetch each peer's network file now and say whether it changed since the call.</p>
+<section class="card"><div class="row">
+<label for="file">Bundle file</label><input type="file" id="file" accept="application/json">
+<button id="last">Load the last run from the desk</button><button id="sample">Load the sample bundle</button></div>
+<div class="row"><button id="t1">Tamper: flip a verdict</button><button id="t2">Tamper: edit the request text</button><button id="t3">Tamper: delete the first receipt</button><button id="t4">Tamper: change a verdict and re-hash it</button><button id="reset">Reset</button></div>
+<p class="note" id="src">No bundle loaded.</p></section>
+<section class="card" aria-live="polite"><h2>Result</h2><div id="result"><p class="note">Nothing verified yet.</p></div></section>
+<section class="card"><h2>Peers now</h2><div class="row"><button id="drift">Re-fetch peer network files and compare</button></div><div id="drift-out" class="note"></div></section>
+</main></body></html>

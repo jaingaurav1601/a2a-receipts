@@ -20,16 +20,16 @@
     }
   ],
   "llm_router": {
-    "base_url": "http://localhost:9100/rules/v1",
+    "base_url": "https://a2a-receipts-desk.netlify.app/rules/v1",
     "mock": false,
     "publisher_funded": true,
     "byok_router": "https://openrouter.ai/api/v1"
   },
   "allowed_peers": [
-    "http://localhost:9101",
-    "http://localhost:9102",
-    "http://localhost:9103",
-    "http://localhost:9104"
+    "https://a2a-peer-bids.netlify.app",
+    "https://a2a-peer-spec.netlify.app",
+    "https://a2a-peer-delivery.netlify.app",
+    "https://a2a-peer-lab.netlify.app"
   ],
   "peer_policy": {
     "mode": "closed",
@@ -74,12 +74,12 @@
   },
   "a2a_receipts": {
     "v": 1,
-    "default_policy": "standard",
+    "default_policy": "strict",
     "pinned_peer_keys": {
-      "http://localhost:9101": "39a1796c7b1575486c05ceb17669300fca2639b4158ea50fe6dd254ccd6f1930",
-      "http://localhost:9102": "39a1796c7b1575486c05ceb17669300fca2639b4158ea50fe6dd254ccd6f1930",
-      "http://localhost:9103": "39a1796c7b1575486c05ceb17669300fca2639b4158ea50fe6dd254ccd6f1930",
-      "http://localhost:9104": "39a1796c7b1575486c05ceb17669300fca2639b4158ea50fe6dd254ccd6f1930"
+      "https://a2a-peer-bids.netlify.app": "39a1796c7b1575486c05ceb17669300fca2639b4158ea50fe6dd254ccd6f1930",
+      "https://a2a-peer-spec.netlify.app": "39a1796c7b1575486c05ceb17669300fca2639b4158ea50fe6dd254ccd6f1930",
+      "https://a2a-peer-delivery.netlify.app": "39a1796c7b1575486c05ceb17669300fca2639b4158ea50fe6dd254ccd6f1930",
+      "https://a2a-peer-lab.netlify.app": "39a1796c7b1575486c05ceb17669300fca2639b4158ea50fe6dd254ccd6f1930"
     },
     "note": "Peer attestation keys are pinned here. A peer whose network file changed after it was signed is flagged as hash_drift."
   }
