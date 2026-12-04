@@ -4,8 +4,8 @@
     "origin": "https://a2a-peer-delivery.netlify.app",
     "network": "delivery_risk",
     "network_sha256": "28c18ad900162eb0222750588649931d5497e5f78a1a5d9990b48abc240dc677",
-    "bundle_integrity": "sha384-p5BpM68uz30cuOFBtTu65I9YPpVucHM7yHpKs9YelLnx6QNHeeu3bd84TqEsnq+6"
+    "bundle_integrity": "sha384-g+DXdOzpkcI/BlVD7ZQwEYr5Hg4E7ucXkjvKVPaAhdTUcSpicDx9jmgLErfgRb8b"
   },
   "signer": "39a1796c7b1575486c05ceb17669300fca2639b4158ea50fe6dd254ccd6f1930",
-  "sig": "91abe71627862a88b563d4cefb1f2c5976337682382dd72c3ccff41ab04d46cc8fb7b17b92a6fbc5fd40bf356bc93105ce0a7b236b941f655d13f8f55628e204"
+  "sig": "6eb25db6f7daf3592eadc065a4e52a9a3027f7484f5210a611a02be1d31456c5f31bf0342a0e9773aed042571fcc183d6f4ebc9f0b574a04bb4e710ed2b27103"
 }

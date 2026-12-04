@@ -65,6 +65,6 @@
   },
   "coded_tools": {
     "bundle": "./tools.js",
-    "integrity": "sha384-p5BpM68uz30cuOFBtTu65I9YPpVucHM7yHpKs9YelLnx6QNHeeu3bd84TqEsnq+6"
+    "integrity": "sha384-g+DXdOzpkcI/BlVD7ZQwEYr5Hg4E7ucXkjvKVPaAhdTUcSpicDx9jmgLErfgRb8b"
   }
 }

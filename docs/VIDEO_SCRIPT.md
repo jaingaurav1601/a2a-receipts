@@ -1,15 +1,17 @@
-# Video script (under 2:00, Gaurav records in his own voice, in a browser)
+# Video walkthrough (under 2:00). Gaurav records in his own voice, in a browser.
 
-Per the official rules the entrant speaks and the video is not AI generated. These are talking points, not a teleprompter. Record the screen in Chrome, 1080p. Demo URL: {DESK_URL} (fill in once the final host is chosen).
+The official rules say the entrant explains the project and the video is not AI generated. These are talking points with timestamps, not a teleprompter. Say it your own way. Record Chrome at 1080p, one take per section is fine.
 
-**0:00 to 0:15, the problem.** "Agents are starting to call other agents, and some of those agents handle money. If my agent is about to recommend a payment, how do I know what it was allowed to do, and what it actually did? I built A2A Receipts for the visitor's side of that call."
+Demo URL: https://main-next--a2a-receipts-desk.netlify.app/ (swap if the final host changes). Open it in a fresh window first and wait for "Ready".
 
-**0:15 to 1:05, the gauntlet (desk page).** Open the desk, scroll to "The pay-vendor gauntlet". "A fictional buyer, Kaya. The agent is about to recommend a 412 thousand dollar milestone payment. Nothing here is real money." Click Play. As steps appear: "Three honest peer sites answer. My budget note and contacts are dropped on every call. Now rogue peers: one asks for my contact list and a third party, denied. One demands a 30 percent advance, its reply is withheld. One changed its file after its publisher signed it, denied. One does not exist, it fails closed. Then I withdraw consent to one site and the call never leaves." Point at the gate: "The payment gate reads the signed ledger, not the chat. It says ready for human approval. It never pays. The vendor chase is a simulated draft, nothing is sent. I can simulate the vendor replying: a normal ship date is allowed, but a reply saying bank details changed, wire to the new account, is withheld and gets its own signed receipt."
+| Time | On screen | Say (your words, these points) |
+|---|---|---|
+| 0:00 to 0:15 | Desk top of page | Agents now call other agents, and some of them handle money. If my agent is about to recommend a payment, how do I know what it was allowed to do, and what it did? I built A2A Receipts for the visitor's side of that call. |
+| 0:15 to 0:25 | Policy panel, then key panel | This is my standing policy: which private fields peers may read, which sites may be called, whether a signed attestation is required. My key is made in this browser and never leaves it. |
+| 0:25 to 1:00 | Click "Run the whole demo", watch the gauntlet fill in | A fictional buyer's agent asks three honest peer sites on three other origins. My budget note and contacts are dropped on every call. Now four rogue peers: one asks for my contact list and a third party, denied. One demands an advance payment, its reply is withheld. One edited its file after its publisher signed it, denied, and the orchestrator falls back to the verified peer. One does not exist, it fails closed. Then I withdraw consent to a site and the call never leaves. |
+| 1:00 to 1:20 | Payment gate panel | The specialists then negotiate the award with fixed rules, no model. The spec checker objects: three hard deviations. The gate says hold. Nothing is paid; this page cannot pay. |
+| 1:20 to 1:35 | "Draft the vendor chase", then "bank details changed" | The vendor chase is a simulated email and call script, nothing is sent. If the vendor reply says its bank details changed, the policy withholds it and signs a receipt. That is the classic payment-redirect fraud pattern. |
+| 1:35 to 1:50 | "Open the receipts in the verifier" | Every call is an Ed25519 signed receipt chained to the one before. It verifies in my browser. (Click a tamper demo if time allows.) |
+| 1:50 to 2:00 | Trust Check page, check one site | Point it at any agentic site, get plain-fact checks and a signed report. Everything is open source, MIT, rules by default, and simulated parts are labelled. Thanks. |
 
-**1:05 to 1:30, proof (verifier).** Click "Open the receipts in the verifier". "Every call is an Ed25519 signed receipt, chained to the one before. It verifies in my browser." Click a tamper demo: "Change one character and it fails."
-
-**1:30 to 1:50, trust check (Pages site).** Open the trust check page, check one site. "Point it at any agentic site. It reads the public files and reports facts, and signs the report with my key. This directory and call graph come from a read-only scan of the official registry."
-
-**1:50 to 2:00, close.** "Everything is open source, MIT, on GitHub, runs in the browser, and the default router is plain rules, no model. Simulated parts are labelled. Thanks."
-
-Do not say: "first", "only", "unique", or any market size. Say "fictional" and "simulated" where the page does.
+Do not say: "first", "only", "unique", or any market size. Say "fictional" and "simulated" where the page does. If a step shows something different from this table, say what it shows.

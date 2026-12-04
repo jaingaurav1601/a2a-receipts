@@ -630,10 +630,11 @@ export class DeliveryRisk {
       "lead_time_history.csv", sly.history || null);
     let lead = null;
     if (sly.history) {
-      const items = parseCsv(sly.purchase_orders).map((r) => ({ item: r.item, quoted_weeks: parseInt(/(\d+)/.exec(r.lead_note)[1], 10) }));
+      const items = parseCsv(sly.purchase_orders).flatMap((r) => { const m = /(\d+)/.exec(r.lead_note || ""); return m ? [{ item: r.item, quoted_weeks: parseInt(m[1], 10) }] : []; });
       lead = forecastLeadTimes(pid, "lead_time_history.csv", sly.history, items);
     }
     return { specialists: lead ? [risk, lead] : [risk] };
   }
 }
 //#endregion delivery
+export const parseCsvForTests = parseCsv;

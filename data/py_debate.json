@@ -1,0 +1,141 @@
+{
+ "py_sample": {
+  "candidate": "FICT-C",
+  "positions": [
+   {
+    "agent": "bid_leveling",
+    "stance": "PROPOSE",
+    "claim": "Award FICT-C. FICT-C covers all 10 scope items; no exclusions or silent gaps.",
+    "confidence": 0.8,
+    "evidence": [
+     {
+      "document": "FICT-C.txt",
+      "locator": "Scope list"
+     }
+    ]
+   },
+   {
+    "agent": "spec_compliance",
+    "stance": "OBJECT",
+    "claim": "FICT-C's own submittal fails the spec: 3 hard deviation(s) from the spec: clause 2.1.2 (bus), clause 2.2.2 (ground_fault), clause 2.3.1 (metering).",
+    "confidence": 0.9,
+    "evidence": [
+     {
+      "document": "spec_26_24_13.txt",
+      "locator": "clause 2.1.2",
+      "quote": "Main bus: 3200A minimum, copper."
+     },
+     {
+      "document": "submittal_C_revA.txt",
+      "locator": "item 1",
+      "quote": "Main bus: aluminum, rated 3200A."
+     },
+     {
+      "document": "spec_26_24_13.txt",
+      "locator": "clause 2.2.2",
+      "quote": "Ground-fault protection shall be provided on all feeders of 1000A and above and on the main."
+     }
+    ]
+   },
+   {
+    "agent": "lead_time_forecast",
+    "stance": "CONDITION",
+    "claim": "Switchgear 480V: quoted 22 weeks, history suggests 20 to 26 weeks (median 24).",
+    "confidence": 0.8,
+    "evidence": []
+   },
+   {
+    "agent": "delivery_risk",
+    "stance": "SUPPORT",
+    "claim": "No late POs for FICT-C on the current schedule.",
+    "confidence": 0.8,
+    "evidence": []
+   },
+   {
+    "agent": "bid_leveling",
+    "stance": "CONDITION",
+    "claim": "Negotiate before award: 50% advance payment required; Delivery date contingent on receipt of approved drawings within 10 days of order.",
+    "confidence": 0.8,
+    "evidence": [
+     {
+      "document": "FICT-C.txt",
+      "locator": "Commercial conditions",
+      "quote": "50% advance payment required"
+     }
+    ]
+   }
+  ],
+  "conflicts": [
+   "spec_compliance objects to the award that bid_leveling proposes"
+  ],
+  "resolution": {
+   "rule": "gate G1-G7",
+   "decision": "HOLD",
+   "verdict": "HOLD the award to FICT-C. The agents block it and chase a revised submittal and the failed criteria, then re-run the gate.",
+   "rules_hit": [
+    "G1",
+    "G5"
+   ]
+  },
+  "note": "Positions come from each specialist's own findings. The conductor resolves with fixed, listed rules, not a model."
+ },
+ "py_unseen": {
+  "candidate": "FICT-E",
+  "positions": [
+   {
+    "agent": "bid_leveling",
+    "stance": "PROPOSE",
+    "claim": "Award FICT-E. FICT-E covers all 7 scope items; no exclusions or silent gaps.",
+    "confidence": 0.8,
+    "evidence": [
+     {
+      "document": "FICT-E.txt",
+      "locator": "Scope list"
+     }
+    ]
+   },
+   {
+    "agent": "spec_compliance",
+    "stance": "OBJECT",
+    "claim": "FICT-E's own submittal fails the spec: 2 hard deviation(s) from the spec: clause 2.3.1 (enclosure), clause 2.4.1 (seismic).",
+    "confidence": 0.9,
+    "evidence": [
+     {
+      "document": "spec.txt",
+      "locator": "clause 2.3.1",
+      "quote": "NEMA 3R enclosure, front-accessible."
+     },
+     {
+      "document": "submittal.txt",
+      "locator": "item 4",
+      "quote": "Enclosure: NEMA 1, front access."
+     },
+     {
+      "document": "spec.txt",
+      "locator": "clause 2.4.1",
+      "quote": "Seismic certification to Zone 4."
+     }
+    ]
+   },
+   {
+    "agent": "delivery_risk",
+    "stance": "SUPPORT",
+    "claim": "No late POs for FICT-E on the current schedule.",
+    "confidence": 0.8,
+    "evidence": []
+   }
+  ],
+  "conflicts": [
+   "spec_compliance objects to the award that bid_leveling proposes"
+  ],
+  "resolution": {
+   "rule": "gate G1-G7",
+   "decision": "HOLD",
+   "verdict": "HOLD the award to FICT-E. The agents block it and chase a revised submittal and the failed criteria, then re-run the gate.",
+   "rules_hit": [
+    "G1"
+   ]
+  },
+  "note": "Positions come from each specialist's own findings. The conductor resolves with fixed, listed rules, not a model."
+ }
+}

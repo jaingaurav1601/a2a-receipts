@@ -16,5 +16,6 @@ await pg.click("#vend-ok"); await pg.click("#vend-bec"); await new Promise((r) =
 await (await pg.$("#h-gaunt")).evaluate((e) => e.scrollIntoView());
 await pg.screenshot({ path: `${out}/gauntlet${mobile ? "-m" : ""}.png`, fullPage: false });
 console.log("STEPS", JSON.stringify(await pg.$$eval("#gaunt-steps .res", (l) => l.map((x) => x.textContent.slice(0, 150)))));
+await (await pg.$("#gaunt-gate")).screenshot({ path: `${out}/gate${mobile ? "-m" : ""}.png` });
 console.log("ERRORS", JSON.stringify(errs.filter((e) => !/404/.test(e))));
 await b.close();

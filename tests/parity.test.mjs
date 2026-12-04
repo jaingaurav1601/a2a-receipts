@@ -1,6 +1,6 @@
 import fs from "node:fs";
 import assert from "node:assert/strict";
-import { levelBids, checkSubmittal, assessDelivery, forecastLeadTimes } from "../src/specialists/procurement.js";
+import { levelBids, checkSubmittal, assessDelivery, forecastLeadTimes, parseCsvForTests as parseCsv } from "../src/specialists/procurement.js";
 const rd = (p) => fs.readFileSync(new URL("../data/" + p, import.meta.url), "utf8");
 const strip = (o) => { o = JSON.parse(JSON.stringify(o)); delete o.latency_s; return o; };
 function run(dir, pid, spec, sub, hist) {
@@ -12,9 +12,9 @@ function run(dir, pid, spec, sub, hist) {
   const c = assessDelivery(pid, "purchase_orders.csv", rd(`${dir}/schedule/purchase_orders.csv`), "schedule.csv", rd(`${dir}/schedule/schedule.csv`), "lead_time_history.csv", h);
   const parts = [a, b, c];
   if (h) {
-    const items = rd(`${dir}/schedule/purchase_orders.csv`).trim().split("\n").slice(1);
-    // reuse the bundle path for lead time items
-    parts.push(null);
+    const rows = parseCsv(rd(`${dir}/schedule/purchase_orders.csv`));
+    const items = rows.flatMap((r) => { const m = /(\d+)/.exec(r.lead_note || ""); return m ? [{ item: r.item, quoted_weeks: parseInt(m[1], 10) }] : []; });
+    parts.push(forecastLeadTimes(pid, "lead_time_history.csv", h, items));
   }
   return parts;
 }
