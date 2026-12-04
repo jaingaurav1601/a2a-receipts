@@ -191,8 +191,8 @@ Agent: I will not discuss pricing or our budget. I will note your answer and pas
   $("#id-table tbody").innerHTML = NETS.map(([o, n]) => `<tr id="id-${n}"><td>${esc(n)}</td><td class="mono">${esc(o.replace(/^https?:\/\//, ""))}</td><td class="mono">${esc((pins[o] || "none").slice(0, 12))}…</td><td class="att">checking…</td><td class="cons"></td></tr>`).join("");
   function paintConsent() { for (const [o, n] of NETS) { const on = originBox.querySelector(`input[data-o="${o}"]`)?.checked; const c = document.querySelector(`#id-${n} .cons`); if (c) c.innerHTML = on ? '<span class="badge b-allow">allowed</span>' : '<span class="badge b-deny">revoked</span>'; } }
   originBox.addEventListener("change", paintConsent); paintConsent();
-  $("#id-revoke").onclick = () => { originBox.querySelectorAll("input").forEach((i) => (i.checked = false)); originBox.onchange(); $("#id-note").textContent = "All consent revoked. Any call is now denied before it leaves, and gets a signed receipt."; };
-  $("#id-restore").onclick = () => { originBox.querySelectorAll("input").forEach((i) => (i.checked = true)); originBox.onchange(); $("#id-note").textContent = "Consent restored."; };
+  $("#id-revoke").onclick = () => { originBox.querySelectorAll("input").forEach((i) => (i.checked = false)); originBox.onchange(); paintConsent(); $("#id-note").textContent = "All consent revoked. Any call is now denied before it leaves, and gets a signed receipt."; };
+  $("#id-restore").onclick = () => { originBox.querySelectorAll("input").forEach((i) => (i.checked = true)); originBox.onchange(); paintConsent(); $("#id-note").textContent = "Consent restored."; };
   (async () => {
     const { checkAttestation, sha256: sh } = await import("./trust/trust.js");
     const res = {};
