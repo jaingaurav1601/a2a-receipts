@@ -51,3 +51,10 @@ node tests/e2e.mjs http://localhost:9100/ shots            # clean-browser run, 
 ## Layout
 
 `src/trust` trust layer, guard, router · `src/specialists` ported specialists · `src/desk` desk, verifier, workbench · `tools/build.mjs` builds `dist/` · `data/` synthetic data and Python reference output · `vendor/` reference runtime.
+
+## More
+
+- Context and sources: [docs/MARKET.md](docs/MARKET.md)
+- Video talking points: [docs/VIDEO_SCRIPT.md](docs/VIDEO_SCRIPT.md)
+- Devpost text draft: [docs/DEVPOST.md](docs/DEVPOST.md)
+- Trust Check, directory and scoreboard (static, `dist/check`, published on GitHub Pages): https://jaingaurav1601.github.io/a2a-receipts/ . Regenerate the scan with `node tools/scan.mjs > data/scoreboard.json`.

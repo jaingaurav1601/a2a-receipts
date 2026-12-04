@@ -42,8 +42,9 @@ $("#presets").onclick = (e) => { if (e.target.dataset.u) run(e.target.dataset.u)
 const listDir = (q = "") => {
   q = q.toLowerCase();
   const rows = sb.sites.filter((s) => !q || (s.name + " " + (s.description || "") + " " + (s.calls || []).join(" ")).toLowerCase().includes(q));
-  $("#dir-list").innerHTML = rows.map((s) => `<div class="rc"><b><a href="${esc(s.url)}">${esc(s.name)}</a></b> <small class="mono">${esc(host(s.url))}</small><div class="why">${esc((s.description || "").slice(0, 220))}</div>${(s.calls || []).length ? `<small>calls:</small> ${s.calls.map((c) => `<code>${esc(host(c))}</code>`).join(" ")}` : ""}${(calledBy[s.url.replace(/\/$/, "")] || []).length ? ` <small>called by:</small> ${calledBy[s.url.replace(/\/$/, "")].map(esc).join(", ")}` : ""}</div>`).join("") || '<p class="note">No match.</p>';
+  $("#dir-list").innerHTML = rows.map((s) => `<div class="rc"><b><a href="${esc(s.url)}">${esc(s.name)}</a></b> <small class="mono">${esc(host(s.url))}</small> <button class="chk-btn" data-check="${esc(s.url)}">Check now</button><div class="why">${esc((s.description || "").slice(0, 220))}</div>${(s.calls || []).length ? `<small>calls:</small> ${s.calls.map((c) => `<code>${esc(host(c))}</code>`).join(" ")}` : ""}${(calledBy[s.url.replace(/\/$/, "")] || []).length ? ` <small>called by:</small> ${calledBy[s.url.replace(/\/$/, "")].map(esc).join(", ")}` : ""}</div>`).join("") || '<p class="note">No match.</p>';
 };
+$("#dir-list").onclick = (e) => { const u = e.target.dataset.check; if (u) { run(u); $("#check").scrollIntoView(); } };
 $("#q").oninput = (e) => listDir(e.target.value);
 const callers = sb.sites.filter((s) => (s.calls || []).length).length;
 $("#dir-count").textContent = sb.count;
