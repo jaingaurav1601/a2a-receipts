@@ -31,7 +31,7 @@ One entry, three parts, one story: a buyer's desk (fictional buyer "Kaya") that 
 
 ## Honest labelling
 
-- **No language model by default.** The default router is a deterministic rules router (`src/trust/rules-router.js`) that picks tools by keyword and copies facts from tool results. The runtime badge says "LLM active" because it only sees a router that answers. A visitor can add their own key.
+- **No language model by default.** The default router is a deterministic rules router (`src/trust/rules-router.js`) that picks tools by keyword and copies facts from tool results. The desk and verifier pages label this "Rules router, no LLM" and hide the runtime's own "LLM" badge, which could not tell a rules router from a model. A visitor can add their own key.
 - **Synthetic data.** Everything about Kaya, its vendors and its documents is invented and marked "(fictional)".
 - **Adapted code.** The three specialists are a JavaScript port of the Python specialists in [a2a-procurement-desk](https://github.com/jaingaurav1601/a2a-procurement-desk) (MIT, written 2026-12-04, after the challenge period began on 2026-11-11). They are new work adapted for this entry. `tests/parity.test.mjs` compares the port with the Python output on the sample and an unseen package.
 - **Runtime.** `vendor/agentify-website` is the reference runtime from the agentic-web repo (Apache-2.0, see its LICENSE.txt), used unchanged. The desk wraps three engine hooks (`requestConsent`, `resolveRemote`, `Session.invoke`) and `runTurn`; it edits no runtime file.
