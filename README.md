@@ -1,5 +1,7 @@
 # A2A Receipts
 
+[![SPONSORED BY E2B FOR STARTUPS](https://img.shields.io/badge/SPONSORED%20BY-E2B%20FOR%20STARTUPS-ff3001?style=for-the-badge&labelColor=black)](https://e2b.dev/startups)
+
 Receipts for the open agentic web. A trust layer that runs in the browser runtime of the [agentic web profile](https://github.com/cognizant-ai-labs/agentic-web): a visitor's policy is checked before any peer agent site is called, and every call returns an Ed25519-signed receipt of who authorised what.
 
 Built for the [Open Agentic Web Challenge](https://cognizant-agenticweb.devpost.com/).
